@@ -405,6 +405,10 @@ RELATED_TOPICS = {'frontend': [{'related_id': 'typescript', 'related_name': 'Typ
 PRIMARY_TRACKS = list(TRACK_FRAMEWORKS.keys())
 CACHE_DIR = Path(__file__).resolve().parent.parent / "json" / ".cache_roadmaps"
 IDS_DIR = Path(__file__).resolve().parent.parent / "IDs"
+if str(IDS_DIR) not in sys.path:
+    sys.path.insert(0, str(IDS_DIR))
+from skill_key_merger import merge_duplicate_skill_keys
+
 SKILLS_IDS_FILE = IDS_DIR / "skills_ids.json"
 TRACKS_IDS_FILE = IDS_DIR / "tracks_ids.json"
 
@@ -417,7 +421,10 @@ def load_canonical_ids():
         try:
             with open(SKILLS_IDS_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
-                SKILL_ID_MAP = {" ".join(s["skill_name"].strip().split()).lower(): s["skill_id"] for s in data}
+                SKILL_ID_MAP = {}
+                for s in data:
+                    k = s.get("lookup_key") or " ".join(s["skill_name"].strip().split()).lower()
+                    SKILL_ID_MAP[k] = s["skill_id"]
         except Exception:
             pass
     if TRACKS_IDS_FILE.exists():
@@ -430,10 +437,23 @@ def load_canonical_ids():
 
 load_canonical_ids()
 
-def get_canonical_skill_id(name, fallback_id):
+GENERIC_HEADINGS = {
+    "introduction", "learn the basics", "basic syntax", "basics", "overview",
+    "getting started", "more exercises", "exercises", "questions to ask",
+    "guidelines", "fundamentals", "prerequisites", "summary", "next steps",
+    "what is it?", "what is this?", "how to learn", "pick a language",
+    "pick a backend language",
+}
+
+def get_canonical_skill_id(name, context, fallback_id, contextual_heading=False):
     if not name:
         return fallback_id
-    key = " ".join(name.strip().split()).lower()
+    clean = " ".join(name.strip().split())
+    lower = clean.lower()
+    if (lower in GENERIC_HEADINGS or contextual_heading) and context:
+        key = f"{lower} ({context.lower()})"
+    else:
+        key = lower
     return SKILL_ID_MAP.get(key, fallback_id)
 
 def get_canonical_track_id(track_name, fallback_id):
@@ -932,7 +952,7 @@ def sort_sub_skills(members, edges=(), stats=None):
 
 # ---------- BUILDING THE OUTPUT ----------
 
-def build_skill(node, files, extra_links=()):
+def build_skill(node, files, extra_links=(), context=None, contextual_heading=False):
     node_id = node["id"]
     name = node_label(node)
 
@@ -960,7 +980,7 @@ def build_skill(node, files, extra_links=()):
             unique_resources.append(resource)
     rsc = unique_resources
 
-    canonical_id = get_canonical_skill_id(name, node_id)
+    canonical_id = get_canonical_skill_id(name, context, node_id, contextual_heading)
 
     return {
         "skill_id": canonical_id,
@@ -968,6 +988,12 @@ def build_skill(node, files, extra_links=()):
         "skill_content": description,
         "rsc": rsc,
     }
+
+
+def set_track_id_recursive(skill, track_id):
+    skill["track_id"] = track_id
+    for sub in skill.get("sub_skills", []):
+        set_track_id_recursive(sub, track_id)
 
 
 def normalize_topic_name(value):
@@ -988,7 +1014,10 @@ def extract_framework_content(framework, roadmaps_dir, json_dir):
     candidates = []
     for node in roadmap.get("nodes", []):
         if normalize_topic_name(node_label(node)) in wanted and node.get("id") in files:
-            candidates.append(build_skill(node, files))
+            candidates.append(build_skill(
+                node, files,
+                context=framework.get("framework_name", framework.get("framework_id")),
+            ))
     if not candidates:
         return []
 
@@ -1011,14 +1040,14 @@ def extract_framework_content(framework, roadmaps_dir, json_dir):
         "sub_skills": [],
     }]
 
-def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=None):
+def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=None, skill_context=None, contextualize_containers=False):
     """Builds an ordered track with skills, sub-skills, and embedded frameworks."""
     if visited is None:
         visited = set()
     if slug in visited:
         return {"track_id": slug, "track_name": slug, "skills": []}
 
-    cache_key = (slug, embed_frameworks)
+    cache_key = (slug, embed_frameworks, skill_context, contextualize_containers)
     if cache_key in TRACK_CACHE:
         return copy.deepcopy(TRACK_CACHE[cache_key])
 
@@ -1062,9 +1091,20 @@ def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=Non
             "reason": "Roadmap dependencies form a cycle; pedagogical priority and diagram position break the tie.",
         })
 
+    title = roadmap.get("title") or {}
+    track_name = (
+        (title.get("page") or title.get("card")) if isinstance(title, dict) else title
+    ) or slug.replace("-", " ").title()
+    context = skill_context or track_name
+    canonical_track_id = get_canonical_track_id(track_name, slug)
+
     skills = []
     for order, (_, node, members) in enumerate(ordered_top_level, start=1):
-        skill = build_skill(node, files, owners.get(node["id"], ()))
+        contextual_heading = contextualize_containers and bool(members)
+        skill = build_skill(
+            node, files, owners.get(node["id"], ()), context=context,
+            contextual_heading=contextual_heading,
+        )
         skill["skill_order_in_track"] = order
         skill["sub_skills"] = []
 
@@ -1077,18 +1117,25 @@ def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=Non
                 "reason": "Sub-skill dependencies form a cycle; learning priority and diagram position break the tie.",
             })
         for sub_order, sub in enumerate(ordered_members, start=1):
-            sub_skill = build_skill(sub, files, owners.get(sub["id"], ()))
+            sub_skill = build_skill(sub, files, owners.get(sub["id"], ()), context=context)
             sub_skill["skill_order_in_parent"] = sub_order
             skill["sub_skills"].append(sub_skill)
 
         skills.append(skill)
 
-    title = roadmap.get("title") or {}
-    track_name = (
-        (title.get("page") or title.get("card")) if isinstance(title, dict) else title
-    ) or slug.replace("-", " ").title()
-
-    canonical_track_id = get_canonical_track_id(track_name, slug)
+    for s in skills:
+        s["parent_id"] = canonical_track_id
+        s["skill_display_name"] = f"{s['skill_name']} in {context}"
+        contextual_heading = contextualize_containers and bool(s.get("sub_skills"))
+        s["skill_id"] = get_canonical_skill_id(
+            s["skill_name"], context, s["skill_id"], contextual_heading
+        )
+        set_track_id_recursive(s, canonical_track_id)
+        parent_sid = s.get("skill_id")
+        for sub in s.get("sub_skills", []):
+            sub["parent_id"] = parent_sid
+            sub["skill_display_name"] = f"{sub['skill_name']} in {context}"
+            sub["skill_id"] = get_canonical_skill_id(sub["skill_name"], context, sub["skill_id"])
 
     track = {
         "track_id": canonical_track_id,
@@ -1104,12 +1151,14 @@ def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=Non
     if embed_frameworks:
         next_visited = visited | {slug}
         for fw in TRACK_FRAMEWORKS.get(slug, []):
+            fw_name = fw.get("framework_name", fw["framework_id"])
             fw_skills = []
             if fw["source_roadmap"]:
                 try:
                     fw_track = build_track(
                         fw["source_roadmap"], roadmaps_dir, json_dir,
-                        embed_frameworks=False, visited=next_visited
+                        embed_frameworks=False, visited=next_visited,
+                        skill_context=fw_name, contextualize_containers=True,
                     )
                     fw_skills = fw_track["skills"]
                     if not fw_skills:
@@ -1127,6 +1176,21 @@ def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=Non
                     message = f"{slug}/{fw['framework_id']}: {err}"
                     BUILD_ERRORS.append(message)
                     print(f"WARN {message}")
+            fw_id = fw["framework_id"]
+            for s in fw_skills:
+                s["parent_id"] = fw_id
+                s["skill_display_name"] = f"{s['skill_name']} in {fw_name}"
+                contextual_heading = bool(s.get("sub_skills"))
+                s["skill_id"] = get_canonical_skill_id(
+                    s["skill_name"], fw_name, s["skill_id"], contextual_heading
+                )
+                set_track_id_recursive(s, canonical_track_id)
+                parent_sid = s.get("skill_id")
+                for sub in s.get("sub_skills", []):
+                    sub["parent_id"] = parent_sid
+                    sub["skill_display_name"] = f"{sub['skill_name']} in {fw_name}"
+                    sub["skill_id"] = get_canonical_skill_id(sub["skill_name"], fw_name, sub["skill_id"])
+
             frameworks.append({**fw, "content_source_roadmap": fw.get("content_source_roadmap"), "skills": fw_skills})
 
     track["frameworks"] = frameworks
@@ -1135,11 +1199,13 @@ def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=Non
     if embed_frameworks:
         next_visited = visited | {slug}
         for related in RELATED_TOPICS.get(slug, []):
+            rt_name = related.get("related_name", related["related_id"])
             related_skills = []
             try:
                 related_track = build_track(
                     related["source_roadmap"], roadmaps_dir, json_dir,
-                    embed_frameworks=False, visited=next_visited
+                    embed_frameworks=False, visited=next_visited,
+                    skill_context=rt_name, contextualize_containers=True,
                 )
                 related_skills = related_track["skills"]
                 if related.get("source_roadmap") and not related_skills:
@@ -1148,8 +1214,24 @@ def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=Non
                 message = f"{slug}/{related['related_id']}: {err}"
                 BUILD_ERRORS.append(message)
                 print(f"WARN {message}")
+            rt_id = related["related_id"]
+            for s in related_skills:
+                s["parent_id"] = rt_id
+                s["skill_display_name"] = f"{s['skill_name']} in {rt_name}"
+                contextual_heading = bool(s.get("sub_skills"))
+                s["skill_id"] = get_canonical_skill_id(
+                    s["skill_name"], rt_name, s["skill_id"], contextual_heading
+                )
+                set_track_id_recursive(s, canonical_track_id)
+                parent_sid = s.get("skill_id")
+                for sub in s.get("sub_skills", []):
+                    sub["parent_id"] = parent_sid
+                    sub["skill_display_name"] = f"{sub['skill_name']} in {rt_name}"
+                    sub["skill_id"] = get_canonical_skill_id(sub["skill_name"], rt_name, sub["skill_id"])
+
             related_topics.append({**related, "skills": related_skills})
     track["related_topics"] = related_topics
+    merge_duplicate_skill_keys(track)
 
     TRACK_CACHE[cache_key] = track
     return copy.deepcopy(track)

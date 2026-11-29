@@ -46,6 +46,7 @@ h2{margin:0 0 6px}h3{margin:0 0 8px}
 .resource-actions a,.resource-actions button{display:inline-block;border:0;border-radius:7px;padding:7px 10px;background:#edf2ff;color:#405eaf;text-decoration:none;font-size:12px;font-weight:600;cursor:pointer}
 .kids{display:grid;gap:6px}.kid{text-align:left;border:1px solid var(--line);background:#fbfcff;border-radius:9px;padding:9px 11px;cursor:pointer;font-size:13.5px;color:var(--ink)}
 .kid:hover{background:var(--soft)}.kid small{color:var(--muted);margin-left:6px}
+.audit-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}.audit{width:100%;border-collapse:collapse;font-size:12px;min-width:800px}.audit th,.audit td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}.audit th{background:#f7f8fb;position:sticky;top:0}.audit-status{font-weight:700;white-space:nowrap}.audit-status.match{color:#9a5d00}.audit-status.unique{color:#16794b}.audit-status.missing{color:#b42318}
 .conf{border:1px solid var(--line);border-radius:10px;padding:11px;margin:8px 0;font-size:13px;line-height:1.5}
 details.raw summary{cursor:pointer;font-size:13px;color:var(--muted);margin:10px 0 6px}
 @media(max-width:900px){main{grid-template-columns:1fr}.side{min-height:auto}.tree{max-height:50vh}.stats{grid-template-columns:1fr 1fr}}
@@ -57,6 +58,9 @@ details.raw summary{cursor:pointer;font-size:13px;color:var(--muted);margin:10px
 <div class="toolbar">
 <label class="small"><b>1) Select a track JSON file</b></label>
 <input type="file" id="file" accept=".json,application/json">
+<label class="small"><b>2) Audit repeated IDs across JSON files</b></label>
+<input type="file" id="auditFiles" accept=".json,application/json" multiple>
+<button class="btn secondary" id="auditBtn">Audit skill_id + parent_id</button>
 <input id="search" placeholder="Search name, ID, content, resource…" disabled>
 <select id="filter" disabled>
 <option value="all">All records</option>
@@ -76,14 +80,14 @@ details.raw summary{cursor:pointer;font-size:13px;color:var(--muted);margin:10px
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const fileInput=$('file'),tree=$('tree'),details=$('details'),search=$('search'),filter=$('filter'),clearBtn=$('clear'),homeBtn=$('home'),foot=$('foot');
+const fileInput=$('file'),auditFiles=$('auditFiles'),auditBtn=$('auditBtn'),tree=$('tree'),details=$('details'),search=$('search'),filter=$('filter'),clearBtn=$('clear'),homeBtn=$('home'),foot=$('foot');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LEVELS={1:'Skill',2:'Subskill',3:'Sub-subskill'};
 let data=null,sections=[],byKey=new Map(),idCount=new Map(),query='',mode='all',selKey=null,uid=0;
 
 function safeUrl(u){try{const x=new URL(String(u||''));return ['http:','https:'].includes(x.protocol)?x.href:''}catch{return ''}}
 const lvlName=l=>LEVELS[l]||('Level '+l);
-const nm=s=>s.skill_name||'(Unnamed)';
+const nm=s=>s.skill_display_name||s.skill_name||'(Unnamed)';
 const rscOf=n=>Array.isArray(n.data.rsc)?n.data.rsc:[];
 
 function mk(s,level,section,parent){
@@ -183,7 +187,7 @@ function showNode(key){
   const rs=rscOf(n),dup=d.skill_id&&idCount.get(d.skill_id)>1;
   details.innerHTML=`<div class="crumbs">${esc([n.section.label,...crumbs].join(' › '))}</div>
   <h2>${esc(nm(d))}</h2>
-  <div>${d.skill_id?`<span class="chip">ID: ${esc(d.skill_id)}</span>`:''}<span class="chip">${esc(lvlName(n.level))}</span>${orderOf(n)!==''?`<span class="chip">Order: ${esc(orderOf(n))}</span>`:''}<span class="chip">${n.children.length} direct subskill(s)</span><span class="chip">${rs.length} resource(s)</span>${dup?`<span class="chip warn">ID repeated ${idCount.get(d.skill_id)}×</span>`:''}</div>
+  <div>${d.track_id?`<span class="chip">Track ID: ${esc(d.track_id)}</span>`:''}${d.skill_id?`<span class="chip">ID: ${esc(d.skill_id)}</span>`:''}${d.parent_id?`<span class="chip">Parent ID: ${esc(d.parent_id)}</span>`:''}<span class="chip">${esc(lvlName(n.level))}</span>${orderOf(n)!==''?`<span class="chip">Order: ${esc(orderOf(n))}</span>`:''}<span class="chip">${n.children.length} direct subskill(s)</span><span class="chip">${rs.length} resource(s)</span>${dup?`<span class="chip warn">ID repeated ${idCount.get(d.skill_id)}×</span>`:''}</div>
   <div class="field"><label>Skill Content</label><div class="val">${d.skill_content?esc(d.skill_content):'<span class="muted">— (no content)</span>'}</div></div>
   <div class="field"><label>Resources (${rs.length})</label>${rscHtml(rs)}</div>
   ${n.children.length?`<div class="field"><label>Subskills (${n.children.length})</label><div class="kids">${n.children.map(c=>`<button class="kid" data-go="${c.key}">${esc(nm(c.data))}<small>${c.total?c.total+' below · ':''}${rscOf(c).length} res.</small></button>`).join('')}</div></div>`:''}
@@ -196,6 +200,64 @@ function showSection(sec){
   details.innerHTML=`<h2>${esc(sec.label)}</h2><div><span class="chip">${esc(sec.extra.type)}</span><span class="chip">${sec.nodes.length} top-level skill(s)</span></div>
   <div class="field"><label>Details</label><div class="val">${rest.map(([k,v])=>`${esc(k)}: ${esc(v===null?'—':typeof v==='object'?JSON.stringify(v):v)}`).join('\n')}</div></div>
   <div class="field"><label>Skills</label><div class="kids">${sec.nodes.map(c=>`<button class="kid" data-go="${c.key}">${esc(nm(c.data))}<small>${c.total?c.total+' below · ':''}${rscOf(c).length} res.</small></button>`).join('')||'<span class="muted">None</span>'}</div></div>`;
+}
+
+async function auditCompositeKeys(files){
+  const records=[],errors=[];
+  for(const file of files){
+    try{
+      const d=JSON.parse(await file.text());
+      if(!d||Array.isArray(d)||!Array.isArray(d.skills))throw new Error('not a track JSON');
+      const source=file.webkitRelativePath||file.name;
+      const addTree=(list,context,section)=>{
+        const visit=s=>{
+          records.push({source,trackId:s.track_id||d.track_id||'',context,section,name:s.skill_display_name||s.skill_name||'(Unnamed)',id:s.skill_id||'',parent:s.parent_id||''});
+          (Array.isArray(s.sub_skills)?s.sub_skills:[]).forEach(visit);
+        };
+        (Array.isArray(list)?list:[]).forEach(visit);
+      };
+      addTree(d.skills,d.track_name||file.name,'Track');
+      (Array.isArray(d.frameworks)?d.frameworks:[]).forEach(f=>addTree(f.skills,f.framework_name||f.framework_id||'Framework','Framework'));
+      (Array.isArray(d.related_topics)?d.related_topics:[]).forEach(r=>addTree(r.skills,r.related_name||r.related_id||'Related topic','Related topic'));
+    }catch(err){errors.push(`${file.name}: ${err.message}`)}
+  }
+  const byId=new Map(),byComposite=new Map();
+  for(const r of records){
+    if(!r.id)continue;
+    if(!byId.has(r.id))byId.set(r.id,[]);
+    byId.get(r.id).push(r);
+    if(r.trackId&&r.parent){
+      const key=JSON.stringify([r.trackId,r.id,r.parent]);
+      if(!byComposite.has(key))byComposite.set(key,[]);
+      byComposite.get(key).push(r);
+    }
+  }
+  const repeatedIds=[...byId].filter(([,rows])=>rows.length>1);
+  const repeatedCompositeKeys=[...byComposite].filter(([,rows])=>rows.length>1);
+  const groups=repeatedIds.map(([id,items])=>{
+    const parents=new Map();let missing=0;
+    for(const item of items){
+      if(!item.trackId||!item.parent){missing++;continue}
+      const key=JSON.stringify([item.trackId,item.parent]);
+      if(!parents.has(key))parents.set(key,{trackId:item.trackId,parent:item.parent,items:[]});
+      parents.get(key).items.push(item);
+    }
+    const repeatedParentPairs=[...parents.values()].filter(group=>group.items.length>1);
+    return {id,items,parents,missing,repeatedParentPairs};
+  }).sort((a,b)=>a.id.localeCompare(b.id));
+  const idsAcrossParents=groups.filter(group=>group.parents.size>1).length;
+  const auditTable=groups.length?`<div class="audit-wrap"><table class="audit"><thead><tr><th>skill_id</th><th>Occurrences</th><th>track_id + parent_id values (count)</th><th>Examples</th><th>Composite key result</th></tr></thead><tbody>${groups.map(g=>{
+    const parentText=[...g.parents.values()].map(group=>`${esc(group.trackId)} + ${esc(group.parent)} (${group.items.length}×)`).join('<br>')||'<span class="muted">None</span>';
+    const samples=g.items.slice(0,3).map(r=>`${esc(r.name)} · ${esc(r.source)}`).join('<br>');
+    const status=g.repeatedParentPairs.length?`Full key repeats under ${g.repeatedParentPairs.length} track/parent pair(s)`:g.missing?'Missing track_id or parent_id':'Full keys unique across tracks/parents';
+    const cls=g.repeatedParentPairs.length?'match':g.missing?'missing':'unique';
+    return `<tr><td>${esc(g.id)}</td><td>${g.items.length}</td><td>${parentText}${g.missing?`<br><span class="audit-status missing">Missing parent_id (${g.missing}×)</span>`:''}</td><td>${samples}</td><td class="audit-status ${cls}">${status}</td></tr>`;
+  }).join('')}</tbody></table></div>`:'<div class="muted">No skill_id is repeated across the selected files.</div>';
+  details.innerHTML=`<h2>Composite ID audit</h2><p class="muted">Compared ${files.length-errors.length} valid file(s), ${records.length.toLocaleString()} skill records. A full key is <code>track_id + skill_id + parent_id</code>.</p>
+  <div class="stats"><div class="stat"><strong>${repeatedIds.length}</strong><span>Repeated skill_id values</span></div><div class="stat"><strong>${repeatedCompositeKeys.length}</strong><span>Repeated full keys</span></div><div class="stat"><strong>${idsAcrossParents}</strong><span>IDs used in multiple track/parent contexts</span></div></div>
+  ${errors.length?`<div class="notice error">Skipped ${errors.length} invalid file(s): ${errors.map(esc).join('<br>')}</div>`:''}
+  <div class="field"><label>Repeated skill IDs (${groups.length} groups; parent counts show exact composite-key matches)</label>${auditTable}</div>
+  <div class="notice">The same skill_id may appear in different tracks or under different parents. A duplicate full key means track_id, skill_id, and parent_id all match.</div>`;
 }
 
 function showOverview(){
@@ -252,4 +314,9 @@ search.addEventListener('input',()=>{query=search.value.trim().toLowerCase();ren
 filter.addEventListener('change',()=>{mode=filter.value;renderTree()});
 clearBtn.addEventListener('click',()=>{search.value='';filter.value='all';query='';mode='all';renderTree()});
 homeBtn.addEventListener('click',showOverview);
+auditBtn.addEventListener('click',()=>{
+  const files=[...auditFiles.files];
+  if(!files.length){details.innerHTML='<h2>Composite ID audit</h2><p class="notice">Choose one or more track JSON files first.</p>';return}
+  auditCompositeKeys(files);
+});
 </script></body></html>

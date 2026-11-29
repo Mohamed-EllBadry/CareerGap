@@ -6,8 +6,11 @@ What this script does:
 1. Reads all 33 track roadmap files in Code/json/
 2. Ignores cache and non-track files (skills.json, validation_report.json, etc.)
 3. Collects every unique Track name and Skill name (including sub-skills, frameworks, and related topics)
-4. Generates a clean, unique 10-character alphanumeric ID for each one
-5. Saves them into two clean lookup files:
+4. Distinguishes generic chapter titles (like 'Introduction', 'Learn the Basics') by their context
+   so 'Introduction in Django' and 'Introduction in Spring Boot' get separate, unique IDs.
+5. Real skills and tools (like 'Docker', 'Git', 'Python', 'C#') continue to share one global ID everywhere.
+6. Generates clean, unique 10-character alphanumeric IDs.
+7. Saves them into:
    - Code/IDs/tracks_ids.json
    - Code/IDs/skills_ids.json
 """
@@ -27,7 +30,6 @@ CODE_DIR = CURRENT_DIR.parent
 JSON_DIR = CODE_DIR / "json"
 IDS_DIR = CURRENT_DIR
 
-# Files inside Code/json/ that we MUST IGNORE (not track roadmaps)
 IGNORED_FILES = {
     "skills.json",
     "skills_from_roadmaps_with_progress.json",
@@ -35,16 +37,35 @@ IGNORED_FILES = {
     "validation_report.json",
 }
 
+# Generic chapter headings that must NOT be merged across different frameworks or tracks
+GENERIC_HEADINGS = {
+    "introduction",
+    "learn the basics",
+    "basic syntax",
+    "basics",
+    "overview",
+    "getting started",
+    "more exercises",
+    "exercises",
+    "questions to ask",
+    "guidelines",
+    "fundamentals",
+    "prerequisites",
+    "summary",
+    "next steps",
+    "what is it?",
+    "what is this?",
+    "how to learn",
+    "pick a language",
+    "pick a backend language",
+}
+
 # ----------------------------------------------------------------------
 # 2. HELPER FUNCTIONS
 # ----------------------------------------------------------------------
 
 def generate_unique_id(existing_ids, length=10):
-    """
-    Generates a random 10-character alphanumeric ID (letters and numbers).
-    Example: 'k9Xm2P8qL1'
-    Ensures that the generated ID is never a duplicate.
-    """
+    """Generates a random 10-character alphanumeric ID."""
     characters = string.ascii_letters + string.digits
     while True:
         new_id = "".join(secrets.choice(characters) for _ in range(length))
@@ -54,13 +75,25 @@ def generate_unique_id(existing_ids, length=10):
 
 
 def clean_name(name):
-    """
-    Cleans up extra spaces from a name.
-    Example: '  Git   ' becomes 'Git'
-    """
+    """Cleans up extra spaces from a name."""
     if not name:
         return ""
     return " ".join(name.strip().split())
+
+
+def get_skill_key_and_name(name, context, contextual=False):
+    """
+    Returns (lookup_key, display_name).
+    Generic headings like 'Introduction' become 'Introduction (Django)'.
+    Real skills like 'Docker' or 'Python' stay as 'Docker' and 'Python'.
+    """
+    clean = clean_name(name)
+    if not clean:
+        return "", ""
+    lower = clean.lower()
+    if lower in GENERIC_HEADINGS or contextual:
+        return f"{lower} ({context.lower()})", f"{clean} ({context})"
+    return lower, clean
 
 
 # ----------------------------------------------------------------------
@@ -69,10 +102,9 @@ def clean_name(name):
 
 def main():
     print("=" * 60)
-    print("Starting ID Generation from scratch...")
+    print("Starting Smart ID Generation...")
     print("=" * 60)
 
-    # Find all track JSON files (excluding ignored files)
     track_files = [
         f for f in os.listdir(JSON_DIR)
         if f.endswith(".json") and f not in IGNORED_FILES
@@ -85,20 +117,17 @@ def main():
     unique_skills = {}
     used_ids = set()
 
-    def record_skill(name):
-        cleaned = clean_name(name)
-        if cleaned:
-            skill_key = cleaned.lower()
-            if skill_key not in unique_skills:
-                unique_skills[skill_key] = cleaned
-
-    def record_skill_tree(s):
-        """Recursively records a skill and all its sub-skills."""
-        record_skill(s.get("skill_name"))
+    def record_skill_tree(s, context, contextual_containers=False):
+        """Recursively record skills, contextualizing parent nodes in frameworks/topics."""
+        sname = s.get("skill_name")
+        contextual = contextual_containers and bool(s.get("sub_skills"))
+        key, display = get_skill_key_and_name(sname, context, contextual=contextual)
+        if key and key not in unique_skills:
+            unique_skills[key] = display
         for sub in s.get("sub_skills", []):
-            record_skill_tree(sub)
+            record_skill_tree(sub, context, contextual_containers)
 
-    # Step 1: Scan all 33 track files and gather unique names
+    # Step 1: Scan all 33 track files
     for filename in track_files:
         file_path = JSON_DIR / filename
         with open(file_path, "r", encoding="utf-8") as f:
@@ -111,24 +140,31 @@ def main():
             if track_key not in unique_tracks:
                 unique_tracks[track_key] = track_name
 
-        # 2. Main Skills (and their sub-skills)
+        # 2. Main Track Skills
         for skill in data.get("skills", []):
-            record_skill_tree(skill)
+            record_skill_tree(skill, track_name)
 
-        # 3. Frameworks (and their skills/sub-skills)
+        # 3. Frameworks
         for framework in data.get("frameworks", []):
-            record_skill(framework.get("framework_name"))
+            fw_name = clean_name(framework.get("framework_name", framework.get("framework_id", "Framework")))
+            # Also record framework itself as a skill if needed
+            k, d = get_skill_key_and_name(fw_name, track_name)
+            if k and k not in unique_skills:
+                unique_skills[k] = d
             for fw_skill in framework.get("skills", []):
-                record_skill_tree(fw_skill)
+                record_skill_tree(fw_skill, fw_name, contextual_containers=True)
 
-        # 4. Related Topics (and their skills/sub-skills)
+        # 4. Related Topics
         for topic in data.get("related_topics", []):
-            record_skill(topic.get("related_name"))
+            rt_name = clean_name(topic.get("related_name", topic.get("related_id", "Topic")))
+            k, d = get_skill_key_and_name(rt_name, track_name)
+            if k and k not in unique_skills:
+                unique_skills[k] = d
             for topic_skill in topic.get("skills", []):
-                record_skill_tree(topic_skill)
+                record_skill_tree(topic_skill, rt_name, contextual_containers=True)
 
     print(f"Collected {len(unique_tracks)} unique tracks.")
-    print(f"Collected {len(unique_skills)} unique skills (including all sub-skills, frameworks, and topics).")
+    print(f"Collected {len(unique_skills)} unique skills & contextual headings.")
     print("\nGenerating fresh alphanumeric IDs...")
 
     # Step 2: Build the Tracks ID list
@@ -146,7 +182,8 @@ def main():
         display_name = unique_skills[skill_key]
         skills_result.append({
             "skill_id": generate_unique_id(used_ids),
-            "skill_name": display_name
+            "skill_name": display_name,
+            "lookup_key": skill_key
         })
 
     # Step 4: Save the files into Code/IDs/
