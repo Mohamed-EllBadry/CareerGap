@@ -1,5 +1,6 @@
 {
   "track_id": "M5tGdhFI69",
+  "track_slug": "backend-beginner",
   "track_name": "Backend Beginner",
   "skills": [
     {
@@ -57,9 +58,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "0BSppY9NWJ",
           "skill_display_name": "Github in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -112,9 +113,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "xqfUSX2tgo",
           "skill_display_name": "JavaScript in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -149,9 +150,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "M5tGdhFI69",
           "parent_id": "xqfUSX2tgo",
           "skill_display_name": "Go in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -181,9 +182,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "M5tGdhFI69",
           "parent_id": "xqfUSX2tgo",
           "skill_display_name": "Python in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -261,9 +262,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "zuLpFbS1HL",
           "skill_display_name": "Git in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -341,9 +342,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "zzJOUwnzNt",
           "skill_display_name": "PostgreSQL in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -411,9 +412,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "RTHq4BcZ5O",
           "skill_display_name": "REST in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -448,9 +449,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "M5tGdhFI69",
           "parent_id": "RTHq4BcZ5O",
           "skill_display_name": "JSON APIs in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -490,9 +491,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "M5tGdhFI69",
           "parent_id": "RTHq4BcZ5O",
           "skill_display_name": "Authentication in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -522,9 +523,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "M5tGdhFI69",
           "parent_id": "RTHq4BcZ5O",
           "skill_display_name": "JWT in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -602,9 +603,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "VFJxIFKRY1",
           "skill_display_name": "Redis in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -652,9 +653,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "lGhS8JsgXa",
           "skill_display_name": "ORMs in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -689,9 +690,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "M5tGdhFI69",
           "parent_id": "lGhS8JsgXa",
           "skill_display_name": "ACID in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -716,9 +717,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "M5tGdhFI69",
           "parent_id": "lGhS8JsgXa",
           "skill_display_name": "Transactions in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -748,9 +749,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "M5tGdhFI69",
           "parent_id": "lGhS8JsgXa",
           "skill_display_name": "N+1 Problem in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -798,9 +799,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "M5tGdhFI69",
           "parent_id": "UvkRVMZ67L",
           "skill_display_name": "Integration Testing in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -825,9 +826,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "M5tGdhFI69",
           "parent_id": "UvkRVMZ67L",
           "skill_display_name": "Unit Testing in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         },
         {
@@ -852,9 +853,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "M5tGdhFI69",
           "parent_id": "UvkRVMZ67L",
           "skill_display_name": "Functional Testing in Backend Beginner",
-          "track_id": "M5tGdhFI69",
           "sub_skills": []
         }
       ],
@@ -866,7 +867,7 @@
   "frameworks": [],
   "related_topics": [
     {
-      "related_id": "0d9WkmgMXu",
+      "related_id": "python",
       "related_name": "Python",
       "source_roadmap": "python",
       "skills": [
@@ -920,9 +921,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Basic Syntax in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -952,9 +953,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Lists in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -984,9 +985,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Dictionaries in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1021,9 +1022,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Variables and Data Types in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1043,9 +1044,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Type Casting in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1085,9 +1086,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Operators in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1096,9 +1097,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "@ in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1133,9 +1134,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Functions, Builtin Functions in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1165,9 +1166,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Working with Strings in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1197,9 +1198,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Exceptions in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1234,9 +1235,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Conditionals in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1256,9 +1257,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Comments in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1278,9 +1279,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Type Annot. in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1305,9 +1306,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Loops in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1332,9 +1333,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "PyPI in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1349,9 +1350,9 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Conda in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1371,13 +1372,13 @@
                 }
               ],
               "skill_order_in_parent": 17,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Poetry in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Learn the Basics in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1394,7 +1395,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Learn a Framework in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1453,9 +1454,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Arrays and Linked Lists in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1485,9 +1486,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "HashMaps in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1512,9 +1513,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Heaps, Stacks and Queues in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1544,9 +1545,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Binary Search Tree in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1571,9 +1572,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Recursion in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1598,13 +1599,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Sorting Algorithms in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Data Structures & Algorithms in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1653,9 +1654,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Tuples in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1680,9 +1681,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Sets in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1712,9 +1713,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Builtin in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -1739,13 +1740,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Custom in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Modules in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1777,7 +1778,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Error Handling in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1809,7 +1810,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Lambdas in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1836,7 +1837,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Decorators in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1868,7 +1869,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Iterators in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1915,7 +1916,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Common Packages in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1942,7 +1943,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Regular Expressions in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -1965,13 +1966,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N60jf0naz9",
               "skill_display_name": "pyproject.toml in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Configuration in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2030,9 +2031,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Classes in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2057,9 +2058,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Methods in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2079,9 +2080,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Inheritance in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2106,13 +2107,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Encapsulation in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Object Oriented Programming in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2146,9 +2147,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "Pip in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2173,9 +2174,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "uv in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2200,13 +2201,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "pdm in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Package Managers in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2245,9 +2246,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "typing in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2267,9 +2268,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "mypy in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2284,9 +2285,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "pyright in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2301,13 +2302,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "pyre in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Variable Scope in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2334,7 +2335,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "List Comprehensions in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2366,7 +2367,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Generator Expressions in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2388,7 +2389,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Paradigms in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2415,7 +2416,7 @@
           ],
           "skill_order_in_track": 18,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Context Manager in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2459,13 +2460,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "nUGtGkohI3",
               "skill_display_name": "Pydantic in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Static Typing in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2519,9 +2520,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Multiprocessing in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2541,9 +2542,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Asynchrony in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2563,9 +2564,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "GIL in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2590,13 +2591,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Threading in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Concurrency in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2619,9 +2620,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "Pipenv in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2636,9 +2637,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "virtualenv in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2653,13 +2654,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "pyenv in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Environments in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2693,9 +2694,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "yapf in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2715,9 +2716,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "black in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2732,13 +2733,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "ruff in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Code Formatting in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2771,9 +2772,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "gevent in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2798,9 +2799,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "aiohttp in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2825,9 +2826,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "Tornado in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2857,13 +2858,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "Sanic in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Asynchronous in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2891,9 +2892,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "460Atqkwey",
               "skill_display_name": "Plotly Dash in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2918,13 +2919,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "460Atqkwey",
               "skill_display_name": "Pyramid in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Synchronous in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -2952,9 +2953,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Fast API in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -2984,9 +2985,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Django in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3006,13 +3007,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Flask in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Synchronous + Asynchronous in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -3061,13 +3062,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "xGUztjTdV1",
               "skill_display_name": "glob in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "File Handling in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -3090,13 +3091,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "oLFVxfYEMa",
               "skill_display_name": "Sphinx in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Documentation in Python",
           "track_id": "M5tGdhFI69"
         },
@@ -3130,9 +3131,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "tox in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3152,9 +3153,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "unittest / pyUnit in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3174,9 +3175,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "doctest in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3206,20 +3207,20 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "pytest in Python",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Testing in Python",
           "track_id": "M5tGdhFI69"
         }
       ]
     },
     {
-      "related_id": "LK8DFY8SXw",
+      "related_id": "nodejs",
       "related_name": "Node.js",
       "source_roadmap": "nodejs",
       "skills": [
@@ -3268,9 +3269,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "U6i259d3tZ",
               "skill_display_name": "What is Node.js? in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3295,9 +3296,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "U6i259d3tZ",
               "skill_display_name": "Why use Node.js? in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3322,9 +3323,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "U6i259d3tZ",
               "skill_display_name": "History of Node.js in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3339,9 +3340,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "U6i259d3tZ",
               "skill_display_name": "Node.js vs Browser in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3356,13 +3357,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "U6i259d3tZ",
               "skill_display_name": "Running Node.js Code in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Introduction to Node.js in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3384,7 +3385,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Building & Consuming APIs in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3443,9 +3444,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "AB5TkIJXLw",
               "skill_display_name": "CommonJS in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3460,9 +3461,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "AB5TkIJXLw",
               "skill_display_name": "ESM in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3487,9 +3488,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "AB5TkIJXLw",
               "skill_display_name": "Creating & Importing in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3519,13 +3520,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "AB5TkIJXLw",
               "skill_display_name": "[global] keyword in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Modules in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3569,9 +3570,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ZQaZfTXf3S",
               "skill_display_name": "npx in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3596,9 +3597,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ZQaZfTXf3S",
               "skill_display_name": "Semantic Versioning in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3618,9 +3619,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ZQaZfTXf3S",
               "skill_display_name": "Event Emitter in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3650,13 +3651,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ZQaZfTXf3S",
               "skill_display_name": "Event Loop in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "npm in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3678,7 +3679,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Error Handling in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3711,9 +3712,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "i219NUumXC",
               "skill_display_name": "Global Installation in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3733,9 +3734,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "i219NUumXC",
               "skill_display_name": "Local Installation in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3760,9 +3761,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "i219NUumXC",
               "skill_display_name": "Updating Packages in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3782,9 +3783,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "i219NUumXC",
               "skill_display_name": "Running Scripts in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3804,9 +3805,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "i219NUumXC",
               "skill_display_name": "npm workspaces in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3821,13 +3822,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "i219NUumXC",
               "skill_display_name": "Creating Packages in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Installing Packages in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3866,9 +3867,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HLGLDvJxFU",
               "skill_display_name": "__dirname in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3883,13 +3884,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HLGLDvJxFU",
               "skill_display_name": "__filename in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Async Programming in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -3917,9 +3918,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "System Errors in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3934,9 +3935,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "User Specified Errors in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3951,9 +3952,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "Assertion Errors in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3968,9 +3969,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "JavaScript Errors in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -3995,9 +3996,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "Uncaught Exceptions in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4012,9 +4013,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "Handling Async Errors in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4029,9 +4030,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "Callstack / Stack Trace in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4056,13 +4057,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "7wPTU3vuYF",
               "skill_display_name": "Using Debugger in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Types of Errors in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4090,9 +4091,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "1WVxDJz98r",
               "skill_display_name": "process.env in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4127,13 +4128,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "1WVxDJz98r",
               "skill_display_name": "dotenv package in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Environment Variables in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4166,9 +4167,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "Promises in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4193,9 +4194,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "async/await in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4215,9 +4216,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "Callbacks in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4242,9 +4243,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "setTimeout in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4259,9 +4260,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "setInterval in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4281,9 +4282,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "setImmediate in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4303,13 +4304,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "baosThRLSj",
               "skill_display_name": "process.nextTick in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Writing Async Code in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4348,9 +4349,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VWixUKXuJK",
               "skill_display_name": "process.cwd() in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4375,9 +4376,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VWixUKXuJK",
               "skill_display_name": "path module in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4397,13 +4398,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VWixUKXuJK",
               "skill_display_name": "fs module in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Working with Files in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4442,13 +4443,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "KkWuvS7mOK",
               "skill_display_name": "Exitting / Exit Codes in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Command Line Apps in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4486,9 +4487,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "bUYTSuiwjV",
               "skill_display_name": "process.stdin in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4513,9 +4514,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "bUYTSuiwjV",
               "skill_display_name": "Inquirer Package in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4530,13 +4531,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "bUYTSuiwjV",
               "skill_display_name": "prompts package in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Taking Input in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4559,9 +4560,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "CpNuToWwla",
               "skill_display_name": "glob in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4581,9 +4582,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "CpNuToWwla",
               "skill_display_name": "globby in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4598,9 +4599,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "CpNuToWwla",
               "skill_display_name": "chokidar in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4620,13 +4621,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "CpNuToWwla",
               "skill_display_name": "fs-extra in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Opensource Packages in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4654,9 +4655,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VUEWXDuSbx",
               "skill_display_name": "stdout / stderr in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4671,9 +4672,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VUEWXDuSbx",
               "skill_display_name": "chalk package in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4688,9 +4689,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VUEWXDuSbx",
               "skill_display_name": "figlet package in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4705,13 +4706,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "VUEWXDuSbx",
               "skill_display_name": "cli-progress in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Printing Output in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4750,9 +4751,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "B7XeS9bAPh",
               "skill_display_name": "--watch in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4777,13 +4778,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "B7XeS9bAPh",
               "skill_display_name": "nodemon in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Monitor Changes (Dev) in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4811,9 +4812,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "vrRXg2oI4l",
               "skill_display_name": "process.argv in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4828,13 +4829,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "vrRXg2oI4l",
               "skill_display_name": "commander in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Command line args in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4872,9 +4873,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLsHQ5Np1U",
               "skill_display_name": "Express.js in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4894,9 +4895,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLsHQ5Np1U",
               "skill_display_name": "fastify in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4916,9 +4917,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLsHQ5Np1U",
               "skill_display_name": "NestJS in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4938,13 +4939,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLsHQ5Np1U",
               "skill_display_name": "Hono in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Frameworks in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -4977,9 +4978,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "S4fKKgNXYs",
               "skill_display_name": "http module in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -4999,9 +5000,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "S4fKKgNXYs",
               "skill_display_name": "axios in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5021,9 +5022,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "S4fKKgNXYs",
               "skill_display_name": "ky in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5053,9 +5054,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "S4fKKgNXYs",
               "skill_display_name": "fetch in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5075,13 +5076,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "S4fKKgNXYs",
               "skill_display_name": "got package in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Making API Calls in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5135,9 +5136,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ajkOI4V06Z",
               "skill_display_name": "ejs in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5162,9 +5163,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ajkOI4V06Z",
               "skill_display_name": "pug in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5179,13 +5180,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ajkOI4V06Z",
               "skill_display_name": "marko in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Template Engines in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5207,7 +5208,7 @@
           ],
           "skill_order_in_track": 21,
           "sub_skills": [],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Working with Databases in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5240,9 +5241,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EQbmSckPX7",
               "skill_display_name": "Mongoose in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5262,9 +5263,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EQbmSckPX7",
               "skill_display_name": "Prisma in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5279,13 +5280,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EQbmSckPX7",
               "skill_display_name": "Native Drivers in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "NoSQL DBs in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5313,9 +5314,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "dwWxHLTYvg",
               "skill_display_name": "Drizzle in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5335,9 +5336,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "dwWxHLTYvg",
               "skill_display_name": "TypeORM in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5352,9 +5353,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "dwWxHLTYvg",
               "skill_display_name": "Knex in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5384,9 +5385,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "dwWxHLTYvg",
               "skill_display_name": "Sequelize in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5406,9 +5407,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "dwWxHLTYvg",
               "skill_display_name": "Prisma in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5423,13 +5424,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "dwWxHLTYvg",
               "skill_display_name": "Native Drivers in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Relational in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5473,9 +5474,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "RqlzMVzZ1q",
               "skill_display_name": "Vitest in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5495,9 +5496,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "RqlzMVzZ1q",
               "skill_display_name": "Jest in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5517,9 +5518,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "RqlzMVzZ1q",
               "skill_display_name": "node:test in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5539,9 +5540,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "RqlzMVzZ1q",
               "skill_display_name": "Cypress in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5566,13 +5567,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "RqlzMVzZ1q",
               "skill_display_name": "Playwright in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Testing in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5611,9 +5612,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "pdpZ2ZfKMB",
               "skill_display_name": "Winston in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5633,13 +5634,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "pdpZ2ZfKMB",
               "skill_display_name": "Morgan in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Logging in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5673,13 +5674,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "cNnBVKMmjF",
               "skill_display_name": "pm2 in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Keep app Running in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5713,9 +5714,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "G3Odel8oiB",
               "skill_display_name": "Child Process in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5730,9 +5731,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "G3Odel8oiB",
               "skill_display_name": "Cluster in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5747,13 +5748,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "G3Odel8oiB",
               "skill_display_name": "Worker Threads in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Threads in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5780,7 +5781,7 @@
           ],
           "skill_order_in_track": 28,
           "sub_skills": [],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Streams in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5824,9 +5825,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "OvEqGNAl1R",
               "skill_display_name": "Memory Leaks in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5846,9 +5847,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "OvEqGNAl1R",
               "skill_display_name": "Garbage Collection in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5863,9 +5864,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "OvEqGNAl1R",
               "skill_display_name": "node --inspect in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -5885,13 +5886,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "OvEqGNAl1R",
               "skill_display_name": "Using APM in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Debugging in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5953,7 +5954,7 @@
           ],
           "skill_order_in_track": 30,
           "sub_skills": [],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Common Built-in Modules in Node.js",
           "track_id": "M5tGdhFI69"
         },
@@ -5986,9 +5987,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HCs6DedDpv",
               "skill_display_name": "jsonwebtoken in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6013,20 +6014,20 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HCs6DedDpv",
               "skill_display_name": "passport.js in Node.js",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "LK8DFY8SXw",
+          "parent_id": "nodejs",
           "skill_display_name": "Authentication in Node.js",
           "track_id": "M5tGdhFI69"
         }
       ]
     },
     {
-      "related_id": "eNv99qXrQ5",
+      "related_id": "sql",
       "related_name": "SQL",
       "source_roadmap": "sql",
       "skills": [
@@ -6065,9 +6066,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "PRzM05qlur",
               "skill_display_name": "What are Relational Databases? in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6082,9 +6083,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "PRzM05qlur",
               "skill_display_name": "RDBMS Benefits and Limitations in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6104,13 +6105,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "PRzM05qlur",
               "skill_display_name": "SQL vs NoSQL Databases in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Learn the Basics in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -6144,9 +6145,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "jQ8qx9ZqGq",
               "skill_display_name": "SQL Keywords in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6166,9 +6167,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "jQ8qx9ZqGq",
               "skill_display_name": "Data Types in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6183,13 +6184,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "jQ8qx9ZqGq",
               "skill_display_name": "Operators in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Basic SQL Syntax in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -6228,9 +6229,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Truncate Table in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6250,9 +6251,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Alter Table in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6272,9 +6273,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Create Table in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6289,9 +6290,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Drop Table in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6306,9 +6307,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Primary Key in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6328,9 +6329,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Foreign Key in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6345,9 +6346,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Unique in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6367,9 +6368,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "NOT NULL in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6384,13 +6385,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "CHECK in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Definition Language (DDL) in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -6429,9 +6430,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "Select in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6446,9 +6447,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "FROM in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6468,9 +6469,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "WHERE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6485,9 +6486,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "JOINs in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6507,9 +6508,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "GROUP BY in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6524,9 +6525,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "ORDER BY in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6546,9 +6547,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "HAVING in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6563,9 +6564,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "INSERT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6580,9 +6581,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "UPDATE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6597,13 +6598,13 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "DELETE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Manipulation Language (DML) in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -6626,9 +6627,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "SELECT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6643,9 +6644,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "INSERT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6660,9 +6661,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "DELETE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6677,9 +6678,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "UPDATE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6694,9 +6695,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "SUM in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6716,13 +6717,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "AVG in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Statements in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -6751,9 +6752,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "COUNT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6773,9 +6774,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "MIN in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6795,9 +6796,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "MAX in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6817,9 +6818,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "GROUP BY in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6839,9 +6840,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "HAVING in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6861,9 +6862,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "Scalar in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6878,9 +6879,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "Column in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6900,13 +6901,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "Row in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Aggregate Queries in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -6935,9 +6936,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "INNER JOIN in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6952,9 +6953,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "LEFT JOIN in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6969,9 +6970,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "RIGHT JOIN in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -6986,9 +6987,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "FULL OUTER JOIN in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7008,9 +7009,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Self Join in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7025,9 +7026,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Cross Join in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7047,9 +7048,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Managing Indexes in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7069,13 +7070,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Query Optimization in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Constraints in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7097,7 +7098,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "JOIN Queries in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7136,9 +7137,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "D4YuLCK2B7",
               "skill_display_name": "Table in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7158,9 +7159,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "D4YuLCK2B7",
               "skill_display_name": "Nested Subqueries in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7180,13 +7181,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "D4YuLCK2B7",
               "skill_display_name": "Correlated Subqueries in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Subqueries in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7203,7 +7204,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Advanced Functions in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7226,9 +7227,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "FLOOR in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7248,9 +7249,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "ABS in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7265,9 +7266,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "MOD in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7282,9 +7283,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "CEILING in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7299,13 +7300,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "ROUND in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Numeric Functions in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7328,9 +7329,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "CONCAT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7350,9 +7351,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "LENGTH in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7372,9 +7373,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "SUBSTRING in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7389,9 +7390,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "REPLACE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7406,9 +7407,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "UPPER in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7428,13 +7429,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "LOWER in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "String Functions in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7468,9 +7469,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Creating Views in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7490,9 +7491,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Modifying Views in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7512,9 +7513,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Dropping Views in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7529,13 +7530,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Data Integrity Constraints in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Views in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7558,9 +7559,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UvPzhVd0AY",
               "skill_display_name": "CASE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7575,9 +7576,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UvPzhVd0AY",
               "skill_display_name": "NULLIF in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7597,13 +7598,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "UvPzhVd0AY",
               "skill_display_name": "COALESCE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Conditional in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7620,7 +7621,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Indexes in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7643,9 +7644,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "DATE in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7660,9 +7661,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "TIME in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7677,9 +7678,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "TIMESTAMP in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7694,9 +7695,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "DATEPART in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7716,13 +7717,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "DATEADD in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Date and Time in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7761,9 +7762,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "Transaction Isolation Levels in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7783,9 +7784,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "ACID in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7805,9 +7806,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "BEGIN in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7822,9 +7823,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "COMMIT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7844,9 +7845,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "ROLLBACK in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7866,13 +7867,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "SAVEPOINT in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Transactions in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7900,9 +7901,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Using Indexes in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7922,9 +7923,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Optimizing Joins in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7939,9 +7940,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Reducing Subqueries in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -7956,13 +7957,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Selective Projection in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Query Optimization Techniques in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -7996,9 +7997,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "GRANT and Revoke in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8013,9 +8014,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "DB Security Best Practices in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8035,9 +8036,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "rank in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8057,9 +8058,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "dense_rank in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8079,9 +8080,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "lead in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8096,9 +8097,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "lag in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8118,9 +8119,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "row_number in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8129,13 +8130,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 8,
+              "track_id": "M5tGdhFI69",
               "parent_id": "JigxX810a8",
               "skill_display_name": "first_value in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Integrity & Security in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -8152,7 +8153,7 @@
           ],
           "skill_order_in_track": 20,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Stored Procedures & Functions in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -8191,13 +8192,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "N8UENlRoCL",
               "skill_display_name": "Query Analysis Techniques in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Performance Optimization in SQL",
           "track_id": "M5tGdhFI69"
         },
@@ -8231,9 +8232,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Window Functions in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8253,9 +8254,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Recursive Queries in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8275,9 +8276,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Pivot / Unpivot Operations in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8297,9 +8298,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Common Table Expressions in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8319,20 +8320,20 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Dynamic SQL in SQL",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Advanced SQL in SQL",
           "track_id": "M5tGdhFI69"
         }
       ]
     },
     {
-      "related_id": "RDwJlOboJv",
+      "related_id": "git-github-beginner",
       "related_name": "Git & GitHub Beginner",
       "source_roadmap": "git-github-beginner",
       "skills": [
@@ -8369,7 +8370,7 @@
           ],
           "skill_order_in_track": 1,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn the Basics in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8386,9 +8387,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
-              "parent_id": "EasP5METJ2",
-              "skill_display_name": "git init : initializing repositories in Git & GitHub Beginner",
               "track_id": "M5tGdhFI69",
+              "parent_id": "EasP5METJ2",
+              "skill_display_name": "git init :  initializing repositories in Git & GitHub Beginner",
               "sub_skills": []
             },
             {
@@ -8397,9 +8398,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "git add : adding changes to staging in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8408,9 +8409,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "git commit : committing changes in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8419,9 +8420,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "git reset : unstaging changes in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8430,9 +8431,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EasP5METJ2",
               "skill_display_name": ".gitignore file usage in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8441,13 +8442,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "Creating and Merging Branches in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn the basic git commands in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8484,7 +8485,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Basic Git Usage in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8501,9 +8502,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "4RHbWnQQjT",
               "skill_display_name": "Creating private / public repositories in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8512,13 +8513,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "4RHbWnQQjT",
               "skill_display_name": "Adding remote and pushing changes in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Using Git with GitHub in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8535,9 +8536,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Hard reset and reverting changes in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8546,9 +8547,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Rebase vs Merge vs Squash in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8557,9 +8558,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Stashing and applying stashes in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8568,13 +8569,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Cherry picking commits in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn additional git functionalities in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8591,9 +8592,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "qbicOcv9Sz",
               "skill_display_name": "Learn about GitHub Actions in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8602,9 +8603,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "qbicOcv9Sz",
               "skill_display_name": "Install and use GitHub CLI in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8613,13 +8614,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "qbicOcv9Sz",
               "skill_display_name": "Learn about Markdown in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn more GitHub topics in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8636,9 +8637,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "What is Git and why should you use it? in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8647,9 +8648,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "What are Version Control Systems? in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8658,9 +8659,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "Install Git locally in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8669,13 +8670,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "Create a GitHub account in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn the \"What\" and Why\" in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8692,9 +8693,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "M5tGdhFI69",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn about forking repositories in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8703,9 +8704,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "M5tGdhFI69",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn about cloning repositories in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8714,9 +8715,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "M5tGdhFI69",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Creating Pull Requests in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8725,9 +8726,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "M5tGdhFI69",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Pulling and pushing changes in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8736,9 +8737,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 5,
+              "track_id": "M5tGdhFI69",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn to resolve merge conflicts in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             },
             {
@@ -8747,13 +8748,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 6,
+              "track_id": "M5tGdhFI69",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn the most common OSS licences in Git & GitHub Beginner",
-              "track_id": "M5tGdhFI69",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn to work with others in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8780,7 +8781,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Collaboration in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8812,7 +8813,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "More Git in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         },
@@ -8829,7 +8830,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "More GitHub in Git & GitHub Beginner",
           "track_id": "M5tGdhFI69"
         }

@@ -1,5 +1,6 @@
 {
   "track_id": "A3RWY21Vk2",
+  "track_slug": "forward-deployed-engineer",
   "track_name": "Forward Deployed Engineer",
   "skills": [
     {
@@ -52,9 +53,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "FPTJbm2Swa",
           "skill_display_name": "From X to FDE in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -79,9 +80,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "FPTJbm2Swa",
           "skill_display_name": "Roles & Responsabilities in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -106,9 +107,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "FPTJbm2Swa",
           "skill_display_name": "FDE Tiers in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -140,9 +141,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Aiba0MHeQ6",
           "skill_display_name": "Delta in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -167,9 +168,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Aiba0MHeQ6",
           "skill_display_name": "UAT in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -194,9 +195,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Aiba0MHeQ6",
           "skill_display_name": "Last-Mile Integration in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -216,9 +217,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Aiba0MHeQ6",
           "skill_display_name": "Day 2 Operations in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -243,9 +244,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Aiba0MHeQ6",
           "skill_display_name": "Productized Consulting in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -265,9 +266,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Aiba0MHeQ6",
           "skill_display_name": "Embedded Engineering in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -325,9 +326,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "vV7rbvTORl",
           "skill_display_name": "Python in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -367,9 +368,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "vV7rbvTORl",
           "skill_display_name": "JavaScript / TypeScript in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -399,9 +400,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "vV7rbvTORl",
           "skill_display_name": "Java / Scala in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -431,9 +432,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "vV7rbvTORl",
           "skill_display_name": "Go in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -463,9 +464,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "vV7rbvTORl",
           "skill_display_name": "Rust in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -495,9 +496,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "vV7rbvTORl",
           "skill_display_name": "C++ in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -550,9 +551,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zKWaaaY5DZ",
           "skill_display_name": "CSS in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -582,9 +583,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zKWaaaY5DZ",
           "skill_display_name": "JavaScript in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -614,9 +615,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zKWaaaY5DZ",
           "skill_display_name": "SQL in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -674,9 +675,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zNaGQPYxxK",
           "skill_display_name": "Node.js in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -706,9 +707,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zNaGQPYxxK",
           "skill_display_name": "PostgreSQL in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -743,9 +744,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zNaGQPYxxK",
           "skill_display_name": "NoSQL DBs in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -770,9 +771,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zNaGQPYxxK",
           "skill_display_name": "APIs Design in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -802,9 +803,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zNaGQPYxxK",
           "skill_display_name": "GraphQL in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -852,9 +853,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "RH0FyZxd4p",
           "skill_display_name": "Data Modeling in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -884,9 +885,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "RH0FyZxd4p",
           "skill_display_name": "Data Pipelines in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -911,9 +912,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "RH0FyZxd4p",
           "skill_display_name": "Data Warehouses in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -938,9 +939,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "RH0FyZxd4p",
           "skill_display_name": "Spark in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -970,9 +971,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "RH0FyZxd4p",
           "skill_display_name": "Airflow in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1030,9 +1031,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "3mxGMlgTMp",
           "skill_display_name": "Azure in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1062,9 +1063,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "3mxGMlgTMp",
           "skill_display_name": "Terraform in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1112,9 +1113,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "wbPfCnvu1F",
           "skill_display_name": "Docker in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1144,9 +1145,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "wbPfCnvu1F",
           "skill_display_name": "Kubernetes in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1226,9 +1227,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "9aN4cHVMZJ",
           "skill_display_name": "Building Eval Pipelines in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1253,9 +1254,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "9aN4cHVMZJ",
           "skill_display_name": "Debugging Agent Logic in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1285,9 +1286,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "9aN4cHVMZJ",
           "skill_display_name": "Inference Optimization in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1335,9 +1336,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zilfepqK1k",
           "skill_display_name": "Requirements Gathering in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1367,9 +1368,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zilfepqK1k",
           "skill_display_name": "Scoping & Sequencing in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1389,9 +1390,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "zilfepqK1k",
           "skill_display_name": "Scope, Speed, Quality in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1439,9 +1440,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "eF7ZpVOftM",
           "skill_display_name": "Enterprise Workflow in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1466,9 +1467,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "eF7ZpVOftM",
           "skill_display_name": "ROI & AI Impact in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1498,9 +1499,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "eF7ZpVOftM",
           "skill_display_name": "Stakeholder Management in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1525,9 +1526,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "eF7ZpVOftM",
           "skill_display_name": "Product Feedback Loop in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1552,9 +1553,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "eF7ZpVOftM",
           "skill_display_name": "Time-to-Value in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1617,9 +1618,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "Technical Writing in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1639,9 +1640,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "Executive Reporting in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1699,9 +1700,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "DevSecOps in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1716,9 +1717,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "API Security in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1748,9 +1749,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Authentication in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1780,9 +1781,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "AI Governance in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -1807,9 +1808,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Data Privacy & Compliance in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -1968,9 +1969,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "SAEbBOEz8r",
           "skill_display_name": "HTML in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2000,9 +2001,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "SAEbBOEz8r",
           "skill_display_name": "React in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -2060,9 +2061,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "rUUaVyUtLv",
           "skill_display_name": "Agent Architectures in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2092,9 +2093,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "rUUaVyUtLv",
           "skill_display_name": "Tools & Functions in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2124,9 +2125,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "rUUaVyUtLv",
           "skill_display_name": "Memory & State in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2156,9 +2157,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "rUUaVyUtLv",
           "skill_display_name": "MCP in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2188,9 +2189,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "rUUaVyUtLv",
           "skill_display_name": "Multi-Agents in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -2248,9 +2249,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "LLM Fundamentals in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2275,9 +2276,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "Prompt Engineering in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2307,9 +2308,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "Context Engineering in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2334,9 +2335,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "RAGs in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2366,9 +2367,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "Vector DBs in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2388,9 +2389,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "Choosing Model Providers in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2415,9 +2416,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "PfxPqOYGlA",
           "skill_display_name": "Prompt Management in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -2459,9 +2460,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "E0d3oAKgYJ",
           "skill_display_name": "Claude Code in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2486,9 +2487,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "E0d3oAKgYJ",
           "skill_display_name": "Gemini in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2528,9 +2529,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "E0d3oAKgYJ",
           "skill_display_name": "OpenClaw in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -2588,9 +2589,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Ic3XkBQJyT",
           "skill_display_name": "Codex in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2620,9 +2621,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Ic3XkBQJyT",
           "skill_display_name": "Cursor in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2652,9 +2653,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "Ic3XkBQJyT",
           "skill_display_name": "OpenCode in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -2702,9 +2703,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "amRzGBGTMy",
           "skill_display_name": "Working with Legacy Systems in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2734,9 +2735,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "amRzGBGTMy",
           "skill_display_name": "AWS in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         },
         {
@@ -2761,9 +2762,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "A3RWY21Vk2",
           "parent_id": "amRzGBGTMy",
           "skill_display_name": "GCP in Forward Deployed Engineer",
-          "track_id": "A3RWY21Vk2",
           "sub_skills": []
         }
       ],
@@ -2775,7 +2776,7 @@
   "frameworks": [],
   "related_topics": [
     {
-      "related_id": "0d9WkmgMXu",
+      "related_id": "python",
       "related_name": "Python",
       "source_roadmap": "python",
       "skills": [
@@ -2829,9 +2830,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Basic Syntax in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -2861,9 +2862,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Lists in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -2893,9 +2894,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Dictionaries in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -2930,9 +2931,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Variables and Data Types in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -2952,9 +2953,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Type Casting in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -2994,9 +2995,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Operators in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3005,9 +3006,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 7,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "@ in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3042,9 +3043,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Functions, Builtin Functions in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3074,9 +3075,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Working with Strings in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3106,9 +3107,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Exceptions in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3143,9 +3144,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Conditionals in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3165,9 +3166,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Comments in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3187,9 +3188,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Type Annot. in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3214,9 +3215,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Loops in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3241,9 +3242,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "PyPI in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3258,9 +3259,9 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Conda in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3280,13 +3281,13 @@
                 }
               ],
               "skill_order_in_parent": 17,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Poetry in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Learn the Basics in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3303,7 +3304,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Learn a Framework in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3362,9 +3363,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Arrays and Linked Lists in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3394,9 +3395,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "HashMaps in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3421,9 +3422,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Heaps, Stacks and Queues in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3453,9 +3454,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Binary Search Tree in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3480,9 +3481,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Recursion in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3507,13 +3508,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Sorting Algorithms in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Data Structures & Algorithms in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3562,9 +3563,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Tuples in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3589,9 +3590,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Sets in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3621,9 +3622,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Builtin in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3648,13 +3649,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Custom in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Modules in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3686,7 +3687,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Error Handling in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3718,7 +3719,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Lambdas in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3745,7 +3746,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Decorators in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3777,7 +3778,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Iterators in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3824,7 +3825,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Common Packages in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3851,7 +3852,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Regular Expressions in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3874,13 +3875,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "N60jf0naz9",
               "skill_display_name": "pyproject.toml in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Configuration in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -3939,9 +3940,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Classes in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3966,9 +3967,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Methods in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -3988,9 +3989,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Inheritance in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4015,13 +4016,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Encapsulation in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Object Oriented Programming in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4055,9 +4056,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "Pip in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4082,9 +4083,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "uv in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4109,13 +4110,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "pdm in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Package Managers in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4154,9 +4155,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "typing in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4176,9 +4177,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "mypy in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4193,9 +4194,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "pyright in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4210,13 +4211,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "pyre in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Variable Scope in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4243,7 +4244,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "List Comprehensions in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4275,7 +4276,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Generator Expressions in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4297,7 +4298,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Paradigms in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4324,7 +4325,7 @@
           ],
           "skill_order_in_track": 18,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Context Manager in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4368,13 +4369,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nUGtGkohI3",
               "skill_display_name": "Pydantic in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Static Typing in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4428,9 +4429,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Multiprocessing in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4450,9 +4451,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Asynchrony in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4472,9 +4473,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "GIL in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4499,13 +4500,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Threading in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Concurrency in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4528,9 +4529,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "Pipenv in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4545,9 +4546,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "virtualenv in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4562,13 +4563,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "pyenv in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Environments in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4602,9 +4603,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "yapf in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4624,9 +4625,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "black in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4641,13 +4642,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "ruff in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Code Formatting in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4680,9 +4681,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "gevent in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4707,9 +4708,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "aiohttp in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4734,9 +4735,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "Tornado in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4766,13 +4767,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "Sanic in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Asynchronous in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4800,9 +4801,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "460Atqkwey",
               "skill_display_name": "Plotly Dash in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4827,13 +4828,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "460Atqkwey",
               "skill_display_name": "Pyramid in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Synchronous in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4861,9 +4862,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Fast API in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4893,9 +4894,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Django in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -4915,13 +4916,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Flask in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Synchronous + Asynchronous in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4970,13 +4971,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "xGUztjTdV1",
               "skill_display_name": "glob in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "File Handling in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -4999,13 +5000,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "oLFVxfYEMa",
               "skill_display_name": "Sphinx in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Documentation in Python",
           "track_id": "A3RWY21Vk2"
         },
@@ -5039,9 +5040,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "tox in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5061,9 +5062,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "unittest / pyUnit in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5083,9 +5084,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "doctest in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5115,20 +5116,20 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "pytest in Python",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Testing in Python",
           "track_id": "A3RWY21Vk2"
         }
       ]
     },
     {
-      "related_id": "44kjUTTty4",
+      "related_id": "docker",
       "related_name": "Docker",
       "source_roadmap": "docker",
       "skills": [
@@ -5172,9 +5173,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "What are Containers? in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5189,9 +5190,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "Why do we need Containers? in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5216,9 +5217,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "Bare Metal vs VMs vs Containers in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5238,9 +5239,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "Docker and OCI in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5265,13 +5266,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "cgroups in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Introduction in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5288,7 +5289,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Basics of Docker in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5332,9 +5333,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "7nIwoMRdGL",
               "skill_display_name": "Namespaces in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5364,13 +5365,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "7nIwoMRdGL",
               "skill_display_name": "Union Filesystems in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Underlying Technologies in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5403,9 +5404,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Package Managers in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5430,9 +5431,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Users / Groups Permissions in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5457,9 +5458,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Shell Commands in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5484,9 +5485,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Shell Scripting in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5516,9 +5517,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Programming Languages in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5553,13 +5554,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Application Architecture in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Linux Fundamentals in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5603,9 +5604,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "pgxnASU6CE",
               "skill_display_name": "Docker Desktop (Win/Mac/Linux) in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5630,13 +5631,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "pgxnASU6CE",
               "skill_display_name": "Docker Engine ( Linux ) in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Installation / Setup in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5695,9 +5696,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Dockerfiles in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5722,9 +5723,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Efficient Layer Caching in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5749,9 +5750,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Image Size and Security in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5771,9 +5772,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Images in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5793,13 +5794,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Volumes in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Building Container Images in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5863,9 +5864,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "6CL5gm4FMi",
               "skill_display_name": "Dockerhub in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5900,9 +5901,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "6CL5gm4FMi",
               "skill_display_name": "Others (ghcr, ecr, gcr, acr, etc) in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -5927,13 +5928,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "6CL5gm4FMi",
               "skill_display_name": "Image Tagging Best Practices in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Container Registries in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -5992,9 +5993,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "docker compose in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6014,9 +6015,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "docker run in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6046,9 +6047,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "Image Security in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6073,13 +6074,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "Runtime Security in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Running Containers in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6118,9 +6119,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Ephemeral Container Filesystem in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6145,9 +6146,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Volume Mounts in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6162,9 +6163,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Bind Mounts in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6184,13 +6185,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Runtime Configuration Options in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Data Persistence in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6229,9 +6230,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "M3LAEyWWpr",
               "skill_display_name": "Databases in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6256,13 +6257,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "M3LAEyWWpr",
               "skill_display_name": "Command Line Utilities in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Using 3rd Party Container Images in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6301,9 +6302,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "tyqKZ0vtPb",
               "skill_display_name": "Nomad in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6318,9 +6319,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "tyqKZ0vtPb",
               "skill_display_name": "Docker Swarm in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6340,13 +6341,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "tyqKZ0vtPb",
               "skill_display_name": "Kubernetes in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Container Security in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6385,9 +6386,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "DbTnESIGjz",
               "skill_display_name": "Containers in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6417,13 +6418,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "DbTnESIGjz",
               "skill_display_name": "Networks in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Docker CLI in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6434,7 +6435,7 @@
           "rsc": [],
           "skill_order_in_track": 13,
           "sub_skills": [],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Networking in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6468,9 +6469,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Hot Reloading in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6490,9 +6491,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Debuggers in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6507,9 +6508,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Tests in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6524,13 +6525,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Continuous Integration in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Developer Experience in Docker",
           "track_id": "A3RWY21Vk2"
         },
@@ -6584,20 +6585,20 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "lMHFc78Ojb",
               "skill_display_name": "PaaS Options in Docker",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Deploying Containers in Docker",
           "track_id": "A3RWY21Vk2"
         }
       ]
     },
     {
-      "related_id": "rUUaVyUtLv",
+      "related_id": "ai-agents",
       "related_name": "AI Agents",
       "source_roadmap": "ai-agents",
       "skills": [
@@ -6629,7 +6630,7 @@
           ],
           "skill_order_in_track": 1,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Understand the Basics of RAG in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6656,7 +6657,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Git and Terminal Usage in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6678,7 +6679,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "REST API Knowledge in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6700,7 +6701,7 @@
           ],
           "skill_order_in_track": 4,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "ReAct (Reason + Act) in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6727,7 +6728,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Basic Backend Development in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6754,7 +6755,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Streamed & Unstreamed Responses in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6776,7 +6777,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Reasoning vs Standard Models in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6798,7 +6799,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Transformer Models and LLMs in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6820,7 +6821,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Embeddings and Vector Search in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6843,9 +6844,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "qq1xumLtDf",
               "skill_display_name": "Tokenization in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6870,9 +6871,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "qq1xumLtDf",
               "skill_display_name": "Context Windows in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -6897,13 +6898,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "qq1xumLtDf",
               "skill_display_name": "Token Based Pricing in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Model Mechanis in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6930,7 +6931,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Open Weight Models in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -6979,9 +6980,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "kcGAq8TqIT",
               "skill_display_name": "Perception / User Input in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7001,9 +7002,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "kcGAq8TqIT",
               "skill_display_name": "Reason and Plan in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7023,13 +7024,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "kcGAq8TqIT",
               "skill_display_name": "Acting / Tool Invocation in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Closed Weight Models in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7078,9 +7079,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "k7vng0BgOh",
               "skill_display_name": "What are AI Agents? in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7100,13 +7101,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "k7vng0BgOh",
               "skill_display_name": "What are Tools? in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Pricing of Common Models in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7144,9 +7145,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2vc6hsCr9w",
               "skill_display_name": "Temperature in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7171,9 +7172,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2vc6hsCr9w",
               "skill_display_name": "Top-p in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7188,9 +7189,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2vc6hsCr9w",
               "skill_display_name": "Frequency Penalty in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7215,9 +7216,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2vc6hsCr9w",
               "skill_display_name": "Presence Penalty in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7232,9 +7233,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2vc6hsCr9w",
               "skill_display_name": "Stopping Criteria in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7259,13 +7260,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2vc6hsCr9w",
               "skill_display_name": "Max Length in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Generation Controls in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7309,13 +7310,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "6koyJK1KCk",
               "skill_display_name": "Observation & Reflection in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Agent Loop in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7342,7 +7343,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "What is Harness Engineering? in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7370,9 +7371,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "o1HgzFHYb7",
               "skill_display_name": "Personal assistant in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7397,9 +7398,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "o1HgzFHYb7",
               "skill_display_name": "Code generation in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7419,9 +7420,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "o1HgzFHYb7",
               "skill_display_name": "Data analysis in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7446,9 +7447,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "o1HgzFHYb7",
               "skill_display_name": "Web Scraping / Crawling in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7468,13 +7469,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "o1HgzFHYb7",
               "skill_display_name": "NPC / Game AI in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Example Usecases in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7507,9 +7508,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "QGpWyiqzNK",
               "skill_display_name": "Be specific in what you want in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7529,9 +7530,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "QGpWyiqzNK",
               "skill_display_name": "Provide additional context in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7556,9 +7557,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "QGpWyiqzNK",
               "skill_display_name": "Use relevant technical terms in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7583,9 +7584,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "QGpWyiqzNK",
               "skill_display_name": "Use Examples in your Prompt in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7605,9 +7606,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "QGpWyiqzNK",
               "skill_display_name": "Iterate and Test your Prompts in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7627,13 +7628,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "QGpWyiqzNK",
               "skill_display_name": "Specify Length, format etc in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Writing Good Prompts in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7655,7 +7656,7 @@
           ],
           "skill_order_in_track": 19,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Chain of Thought (CoT) in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7682,7 +7683,7 @@
           ],
           "skill_order_in_track": 20,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Tree-of-Thought in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7710,9 +7711,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fXMiJcjR1v",
               "skill_display_name": "Web Search in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7742,9 +7743,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fXMiJcjR1v",
               "skill_display_name": "Code Execution / REPL in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7759,9 +7760,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fXMiJcjR1v",
               "skill_display_name": "Database Queries in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7781,9 +7782,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fXMiJcjR1v",
               "skill_display_name": "API Requests in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7803,9 +7804,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fXMiJcjR1v",
               "skill_display_name": "Email / Slack / SMS in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7830,13 +7831,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fXMiJcjR1v",
               "skill_display_name": "File System Access in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Examples of Tools in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7858,7 +7859,7 @@
           ],
           "skill_order_in_track": 22,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Tool Definition in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -7896,9 +7897,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "tTvgferwXk",
               "skill_display_name": "MCP Hosts in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7928,9 +7929,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "tTvgferwXk",
               "skill_display_name": "MCP Client in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -7965,13 +7966,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "tTvgferwXk",
               "skill_display_name": "MCP Servers in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Core Components in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8003,7 +8004,7 @@
           ],
           "skill_order_in_track": 24,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "What is Agent Memory? in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8035,8 +8036,8 @@
           ],
           "skill_order_in_track": 25,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
-          "skill_display_name": "Short Term Memory in AI Agents",
+          "parent_id": "ai-agents",
+          "skill_display_name": "Short Term  Memory in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
         {
@@ -8062,7 +8063,7 @@
           ],
           "skill_order_in_track": 26,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Episodic vs Semantic Memory in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8095,9 +8096,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hKUyi4KNNP",
               "skill_display_name": "RAG and Vector Databases in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8117,9 +8118,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hKUyi4KNNP",
               "skill_display_name": "User Profile Storage in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8134,9 +8135,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hKUyi4KNNP",
               "skill_display_name": "Summarization / Compression in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8151,13 +8152,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hKUyi4KNNP",
               "skill_display_name": "Forgetting / Aging Strategies in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Maintaining Memory in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8189,7 +8190,7 @@
           ],
           "skill_order_in_track": 28,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Long Term Memory in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8211,7 +8212,7 @@
           ],
           "skill_order_in_track": 29,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "RAG Agent in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8233,7 +8234,7 @@
           ],
           "skill_order_in_track": 30,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Planner Executor in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8265,7 +8266,7 @@
           ],
           "skill_order_in_track": 31,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Manual (from scratch) in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8303,9 +8304,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "4epl8NbAUq",
               "skill_display_name": "LangSmith in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8330,9 +8331,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "4epl8NbAUq",
               "skill_display_name": "DeepEval in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8357,13 +8358,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "4epl8NbAUq",
               "skill_display_name": "Ragas in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Frameworks in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8412,9 +8413,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nn0pfiAKMc",
               "skill_display_name": "OpenAI Functions Calling in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8444,9 +8445,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nn0pfiAKMc",
               "skill_display_name": "OpenAI Assistant API in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8466,9 +8467,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nn0pfiAKMc",
               "skill_display_name": "Gemini Function Calling in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8483,13 +8484,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "nn0pfiAKMc",
               "skill_display_name": "Anthropic Tool Use in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "LLM Native \"Function Calling\" in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8527,9 +8528,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "LangChain in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8559,9 +8560,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "LangGraph in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8586,9 +8587,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "Haystack in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8618,9 +8619,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "LlamaIndex in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8650,9 +8651,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "CrewAI in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8672,9 +8673,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "AutoGen in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8699,9 +8700,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "Smol Depot in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8726,13 +8727,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "hzEuvgckA0",
               "skill_display_name": "Agno in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Building Using Frameworks in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8765,13 +8766,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "FrwyIwREF2",
               "skill_display_name": "Structured logging & tracing in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Debugging and Monitoring in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8809,9 +8810,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "PyRyfFIHvX",
               "skill_display_name": "LangSmith in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8836,9 +8837,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "PyRyfFIHvX",
               "skill_display_name": "Helicone in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8868,9 +8869,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "PyRyfFIHvX",
               "skill_display_name": "LangFuse in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -8900,13 +8901,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "PyRyfFIHvX",
               "skill_display_name": "openllmetry in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Observability Tools in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8933,7 +8934,7 @@
           ],
           "skill_order_in_track": 37,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Tool sandboxing / Permissioning in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8960,7 +8961,7 @@
           ],
           "skill_order_in_track": 38,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Data Privacy + PII Redaction in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -8982,7 +8983,7 @@
           ],
           "skill_order_in_track": 39,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Bias & Toxicity Guardrails in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9020,9 +9021,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "9g1L7jKRKt",
               "skill_display_name": "Metrics to Track in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9042,9 +9043,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "9g1L7jKRKt",
               "skill_display_name": "Unit Testing for Individual Tools in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9069,9 +9070,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "9g1L7jKRKt",
               "skill_display_name": "Integration Testing for Flows in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9101,13 +9102,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "9g1L7jKRKt",
               "skill_display_name": "Human in the Loop Evaluation in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Evaluation and Testing in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9139,7 +9140,7 @@
           ],
           "skill_order_in_track": 41,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Safety + Red Team Testing in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9177,9 +9178,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "6I6gKFg7jI",
               "skill_display_name": "Local Desktop in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9204,13 +9205,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "6I6gKFg7jI",
               "skill_display_name": "Remote / Cloud in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Deployment Modes in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9242,7 +9243,7 @@
           ],
           "skill_order_in_track": 43,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Fine-tuning vs Prompt Engineering in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9264,7 +9265,7 @@
           ],
           "skill_order_in_track": 44,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "What is Prompt Engineering in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9296,7 +9297,7 @@
           ],
           "skill_order_in_track": 45,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Model Context Protocol (MCP) in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9318,7 +9319,7 @@
           ],
           "skill_order_in_track": 46,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Creating MCP Servers in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9362,9 +9363,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "ebISDwfhrR",
               "skill_display_name": "Multi-Agents in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9384,13 +9385,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "ebISDwfhrR",
               "skill_display_name": "Self-critique Agents in AI Agents",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "DAG Agents in AI Agents",
           "track_id": "A3RWY21Vk2"
         },
@@ -9417,14 +9418,14 @@
           ],
           "skill_order_in_track": 48,
           "sub_skills": [],
-          "parent_id": "rUUaVyUtLv",
+          "parent_id": "ai-agents",
           "skill_display_name": "Prompt Injection / Jailbreaks in AI Agents",
           "track_id": "A3RWY21Vk2"
         }
       ]
     },
     {
-      "related_id": "2HCAwNkIum",
+      "related_id": "api-design",
       "related_name": "API Design",
       "source_roadmap": "api-design",
       "skills": [
@@ -9468,9 +9469,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9500,9 +9501,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "What are APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9522,9 +9523,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Versions in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9549,9 +9550,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "URL, Query & Path Parameters in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9571,9 +9572,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Methods in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9593,9 +9594,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Content Negotiation in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9625,9 +9626,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Status Codes in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9652,9 +9653,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Understand TCP / IP in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9679,9 +9680,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Headers in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9711,9 +9712,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Basics of DNS in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9733,9 +9734,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Cookies in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9760,9 +9761,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "CORS in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9787,13 +9788,13 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Caching in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Learn the Basics in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -9820,7 +9821,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Building JSON / RESTful APIs in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -9869,9 +9870,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Basic Auth in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9901,9 +9902,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Web Sockets in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9923,9 +9924,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Server Sent Events in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -9945,13 +9946,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Streaming Responses in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Real-time APIs in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -9979,9 +9980,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "REST Principles in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10001,9 +10002,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "URI Design in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10028,9 +10029,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "Resource modeling in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10050,9 +10051,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "Naming Conventions in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10077,9 +10078,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "Versioning Strategies in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10104,13 +10105,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "HATEOAS in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Design First in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10154,9 +10155,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "RESTful APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10176,9 +10177,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "Simple JSON APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10198,9 +10199,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "SOAP APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10225,9 +10226,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "gRPC APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10257,13 +10258,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "GraphQL APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Different API Styles in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10296,9 +10297,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "CRUD Operations in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10318,9 +10319,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "Filtering, Sorting & Search in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10345,9 +10346,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "Pagination in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10387,13 +10388,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "Idempotency in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Handling data & requests in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10431,9 +10432,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "wmDYXFWeIu",
               "skill_display_name": "Rate Limiting in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10458,9 +10459,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "wmDYXFWeIu",
               "skill_display_name": "Error Handling in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10480,13 +10481,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
-              "parent_id": "wmDYXFWeIu",
-              "skill_display_name": "RFC 7807 - Problem Details in API Design",
               "track_id": "A3RWY21Vk2",
+              "parent_id": "wmDYXFWeIu",
+              "skill_display_name": "RFC 7807 -  Problem Details in API Design",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Traffic control & Error handling in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10530,9 +10531,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "peTHVLmuwz",
               "skill_display_name": "PII in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10552,13 +10553,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "peTHVLmuwz",
               "skill_display_name": "HIPAA in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Standards and Compliance in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10602,9 +10603,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "JWT in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10629,9 +10630,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "Token Based Auth in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10661,9 +10662,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "OAuth 2.0 in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10683,9 +10684,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "OIDC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10710,9 +10711,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "DAC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10737,9 +10738,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "PBAC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10764,9 +10765,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "Session Based Auth in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10791,9 +10792,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "MAC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10818,13 +10819,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "ReBAC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Authentication Methods in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10858,9 +10859,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fco75XJGiI",
               "skill_display_name": "ABAC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10885,13 +10886,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fco75XJGiI",
               "skill_display_name": "RBAC in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Authorization Methods in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10930,9 +10931,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Pz6SJlPPEB",
               "skill_display_name": "Key Generation & Rotation in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -10947,13 +10948,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "Pz6SJlPPEB",
               "skill_display_name": "Scopes & Permissions in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Keys & Management in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -10992,9 +10993,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Best Practices in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11014,9 +11015,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Common Vulnerabilities in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11041,9 +11042,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Caching Strategies in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11068,9 +11069,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Load Balancing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11095,9 +11096,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Rate Limiting / Throttling in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11117,9 +11118,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Profiling and Monitoring in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11154,9 +11155,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Error Handling / Retries in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11176,9 +11177,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Performance Metrics in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11198,13 +11199,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Performance Testing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Security in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -11253,9 +11254,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Swagger / Open API in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11275,9 +11276,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Readme.com in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11297,9 +11298,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Stoplight in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11324,13 +11325,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Postman in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Documentation Tools in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -11374,9 +11375,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Synchronous vs Asynchronous APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11401,9 +11402,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Event Driven Architecture in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11428,9 +11429,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "API Gateways in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11455,9 +11456,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Microservices Architecture in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11492,9 +11493,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Webhooks vs Polling in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11514,9 +11515,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "BFF Pattern in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11536,9 +11537,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Batch Processing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11558,13 +11559,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Messaging Queues in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Performance in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -11581,7 +11582,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Integration Patterns in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -11620,9 +11621,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Unit Testing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11642,9 +11643,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Integration Testing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11664,9 +11665,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Functional Testing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11691,9 +11692,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Load Testing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11718,9 +11719,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Mocking APIs in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11745,13 +11746,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Contract Testing in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Testing in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -11795,9 +11796,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2gamNhOVdj",
               "skill_display_name": "Kafka in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11817,13 +11818,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "2gamNhOVdj",
               "skill_display_name": "Rabbit MQ in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Observability in API Design",
           "track_id": "A3RWY21Vk2"
         },
@@ -11867,9 +11868,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5bhfh70llQ",
               "skill_display_name": "GDPR in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11889,9 +11890,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5bhfh70llQ",
               "skill_display_name": "CCPA in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             },
             {
@@ -11911,13 +11912,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "A3RWY21Vk2",
               "parent_id": "5bhfh70llQ",
               "skill_display_name": "PCI DSS in API Design",
-              "track_id": "A3RWY21Vk2",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Lifecycle Management in API Design",
           "track_id": "A3RWY21Vk2"
         }

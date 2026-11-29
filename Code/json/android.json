@@ -1,5 +1,6 @@
 {
   "track_id": "z2sXxqzTGX",
+  "track_slug": "android",
   "track_name": "Android Developer",
   "skills": [
     {
@@ -47,9 +48,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "5mosIFQ8O8",
           "skill_display_name": "Kotlin in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -97,9 +98,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "What is and how to use Gradle? in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -114,9 +115,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Create a Basic Hello World App in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -141,9 +142,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Development IDE in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -168,9 +169,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Basics of Kotlin in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -190,9 +191,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Basics of OOP in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -207,9 +208,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Data Structures and Algorithms in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -224,9 +225,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Services in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -241,9 +242,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Intent in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -258,9 +259,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Content Provider in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -275,9 +276,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Implicit Intents in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -292,9 +293,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Broadcast Receiver in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -309,9 +310,9 @@
             }
           ],
           "skill_order_in_parent": 12,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Explicit Intents in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -326,9 +327,9 @@
             }
           ],
           "skill_order_in_parent": 13,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "Intent Filters in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -343,9 +344,9 @@
             }
           ],
           "skill_order_in_parent": 14,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "Fuwu1PbQ1Q",
           "skill_display_name": "TextView in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -398,9 +399,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Java in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -430,9 +431,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Git in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -457,9 +458,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "GitHub in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -479,9 +480,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Bitbucket in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -501,9 +502,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "GitLab in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -546,9 +547,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "jbJemB3V7A",
           "skill_display_name": "Activity in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -563,9 +564,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "jbJemB3V7A",
           "skill_display_name": "Activity LifeCycle in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -580,9 +581,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "jbJemB3V7A",
           "skill_display_name": "State Changes in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -597,9 +598,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "jbJemB3V7A",
           "skill_display_name": "Tasks & Backstack in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -647,9 +648,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "KDctWAUIQI",
           "skill_display_name": "Jetpack Compose in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -664,9 +665,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "KDctWAUIQI",
           "skill_display_name": "App Shortcuts in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -681,9 +682,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "KDctWAUIQI",
           "skill_display_name": "Navigation Components in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -715,9 +716,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "vHtTSj2zyO",
           "skill_display_name": "Column / Row in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -747,9 +748,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "vHtTSj2zyO",
           "skill_display_name": "Lazy Column / Row in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -769,9 +770,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "vHtTSj2zyO",
           "skill_display_name": "Box in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -796,9 +797,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "vHtTSj2zyO",
           "skill_display_name": "Scaffold in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -818,9 +819,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "vHtTSj2zyO",
           "skill_display_name": "ConstraintLayout in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -857,9 +858,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "7iJbP2ZSBH",
           "skill_display_name": "Text in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -879,9 +880,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "7iJbP2ZSBH",
           "skill_display_name": "Image in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -901,9 +902,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "7iJbP2ZSBH",
           "skill_display_name": "Button in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -928,9 +929,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "7iJbP2ZSBH",
           "skill_display_name": "TextField in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -950,9 +951,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "7iJbP2ZSBH",
           "skill_display_name": "Icon in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -972,9 +973,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "7iJbP2ZSBH",
           "skill_display_name": "Card in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1006,9 +1007,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "zMFNMhoPAY",
           "skill_display_name": "BottomSheet in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1028,9 +1029,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "zMFNMhoPAY",
           "skill_display_name": "TabRow in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1050,9 +1051,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "zMFNMhoPAY",
           "skill_display_name": "Dialog in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1072,9 +1073,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "zMFNMhoPAY",
           "skill_display_name": "Animations in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1094,9 +1095,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "zMFNMhoPAY",
           "skill_display_name": "Drawer in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1128,9 +1129,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "TePeDgAunz",
           "skill_display_name": "NavHost in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1150,9 +1151,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "TePeDgAunz",
           "skill_display_name": "ViewModel state in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1172,9 +1173,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "TePeDgAunz",
           "skill_display_name": "remember / State in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1194,9 +1195,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "TePeDgAunz",
           "skill_display_name": "Side effects in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1216,9 +1217,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "TePeDgAunz",
           "skill_display_name": "Constraint in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1245,9 +1246,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "V3EqQDLnhl",
           "skill_display_name": "ImageView in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1262,9 +1263,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "V3EqQDLnhl",
           "skill_display_name": "Fragments in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1284,9 +1285,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "V3EqQDLnhl",
           "skill_display_name": "RecycleView in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1324,9 +1325,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "yG0e9LITyu",
           "skill_display_name": "Shared Preferences in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1346,9 +1347,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "yG0e9LITyu",
           "skill_display_name": "DataStore in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1368,9 +1369,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "yG0e9LITyu",
           "skill_display_name": "Room Database in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1390,9 +1391,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "yG0e9LITyu",
           "skill_display_name": "File System in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1440,9 +1441,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "FtytxGmLgj",
           "skill_display_name": "Retro in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1462,9 +1463,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "FtytxGmLgj",
           "skill_display_name": "OkHttp in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1489,9 +1490,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "FtytxGmLgj",
           "skill_display_name": "Apollo-Android in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1506,9 +1507,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "FtytxGmLgj",
           "skill_display_name": "Timber in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1528,9 +1529,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "FtytxGmLgj",
           "skill_display_name": "Leak Canary in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1550,9 +1551,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "FtytxGmLgj",
           "skill_display_name": "Chucker in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1590,9 +1591,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "JUNFITgfJL",
           "skill_display_name": "Coroutines in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1607,9 +1608,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "JUNFITgfJL",
           "skill_display_name": "Threads in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1624,9 +1625,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "JUNFITgfJL",
           "skill_display_name": "RxJava in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1641,9 +1642,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "JUNFITgfJL",
           "skill_display_name": "RxKotlin in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1658,9 +1659,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "JUNFITgfJL",
           "skill_display_name": "WorkManager in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1692,9 +1693,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Authentication in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1714,9 +1715,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Crashlytics in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1736,9 +1737,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Remote Config in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1758,9 +1759,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Cloud Messaging in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1775,9 +1776,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "FireStore in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1797,9 +1798,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Google Admob in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1819,9 +1820,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Google Play Services in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1841,9 +1842,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "AMxnQ1qFl1",
           "skill_display_name": "Google Maps in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1898,9 +1899,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "uK1s3Tu8I6",
           "skill_display_name": "Ktlint in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1920,9 +1921,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "uK1s3Tu8I6",
           "skill_display_name": "Detekt in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -1955,9 +1956,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "UvkRVMZ67L",
           "skill_display_name": "Espresso in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -1977,9 +1978,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "UvkRVMZ67L",
           "skill_display_name": "JUnit in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -2012,9 +2013,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "LVIlZPyanX",
           "skill_display_name": "Jetpack Benchmark in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -2047,9 +2048,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "aTUg30FVmH",
           "skill_display_name": "Firebase Distribution in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2064,9 +2065,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "aTUg30FVmH",
           "skill_display_name": "Signed APK in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2086,9 +2087,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "aTUg30FVmH",
           "skill_display_name": "Google Playstore in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -2136,9 +2137,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Repository Pattern in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2158,9 +2159,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Builder Pattern in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2175,9 +2176,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Factory Pattern in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2197,9 +2198,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Observer Pattern in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2214,9 +2215,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Flow in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2231,9 +2232,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "RxKotlin in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2248,9 +2249,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "RxJava in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2265,9 +2266,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "LiveData in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2282,9 +2283,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Dependency Injection in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2299,9 +2300,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Dagger in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2316,9 +2317,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Hilt in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2343,9 +2344,9 @@
             }
           ],
           "skill_order_in_parent": 12,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Koin in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -2398,9 +2399,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "QlEECo8cH1",
           "skill_display_name": "MVI in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2420,9 +2421,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "QlEECo8cH1",
           "skill_display_name": "MVVM in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2437,9 +2438,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "QlEECo8cH1",
           "skill_display_name": "MVP in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         },
         {
@@ -2459,9 +2460,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "z2sXxqzTGX",
           "parent_id": "QlEECo8cH1",
           "skill_display_name": "MVC in Android Developer",
-          "track_id": "z2sXxqzTGX",
           "sub_skills": []
         }
       ],
@@ -2472,7 +2473,7 @@
   ],
   "frameworks": [
     {
-      "framework_id": "YjjmyUvN1a",
+      "framework_id": "flutter",
       "framework_name": "Flutter",
       "source_roadmap": "flutter",
       "content_source_roadmap": null,
@@ -2517,9 +2518,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Dart Pad in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2544,9 +2545,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Flutter CLI in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2566,9 +2567,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "FVM in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2583,9 +2584,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Variables in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2605,9 +2606,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Built-in Types in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2622,9 +2623,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Functions in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2639,9 +2640,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Operators in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2661,13 +2662,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Control Flow Statements in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Basics of Dart in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -2721,9 +2722,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "D4ToBlJzrB",
               "skill_display_name": "GitHub in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2743,9 +2744,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "D4ToBlJzrB",
               "skill_display_name": "GitHub Actions in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2760,13 +2761,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "D4ToBlJzrB",
               "skill_display_name": "Firebase App Dist in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Repo Hosting Services in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -2799,9 +2800,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YP3mgcTsqS",
               "skill_display_name": "VS Code in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2821,9 +2822,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YP3mgcTsqS",
               "skill_display_name": "Android Studio in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2848,13 +2849,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YP3mgcTsqS",
               "skill_display_name": "IntelliJ Idea in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "IDEs in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -2876,7 +2877,7 @@
           ],
           "skill_order_in_track": 4,
           "sub_skills": [],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Development Environment in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -2915,9 +2916,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Responsive Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2932,9 +2933,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Inherited Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2954,9 +2955,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Stateless Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -2976,9 +2977,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Stateful Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3008,9 +3009,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Styled Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3035,9 +3036,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Material Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3062,13 +3063,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Cupertino Widgets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Widgets in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3127,13 +3128,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "FCUF7mSAhq",
               "skill_display_name": "Git in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Version Control Systems in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3172,9 +3173,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "JfmWfXaTOj",
               "skill_display_name": "Fonts in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3194,9 +3195,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "JfmWfXaTOj",
               "skill_display_name": "Images in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3211,13 +3212,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "JfmWfXaTOj",
               "skill_display_name": "Other File Types in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Working with Assets in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3256,9 +3257,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "Dependency Injection in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3283,9 +3284,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "Design Patterns in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3315,9 +3316,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "SOLID Principles in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3342,13 +3343,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "OOP in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Design Principles in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3387,9 +3388,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XHnPCsHjj4",
               "skill_display_name": "pub.dev in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3404,13 +3405,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XHnPCsHjj4",
               "skill_display_name": "flutter pub / dart pub in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Package Managers in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3454,9 +3455,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "JSON Serialize / Deserialize in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3481,9 +3482,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "Web Sockets in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3508,9 +3509,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "GraphQL in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3535,9 +3536,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "RESTful APIs in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3552,9 +3553,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "Lists in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3574,13 +3575,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "Collections in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Working with APIs in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3619,9 +3620,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Core Libraries in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3641,9 +3642,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "SQLite in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3663,9 +3664,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Shared Preferences in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3680,9 +3681,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Firebase in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3697,9 +3698,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Authentication in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3724,9 +3725,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Streams in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3746,9 +3747,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Storage in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3768,9 +3769,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Firestore in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3785,9 +3786,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Futures in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3802,9 +3803,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Push Notifications in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3824,9 +3825,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Remote Config in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3846,13 +3847,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Cloud Functions in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Storage in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -3896,9 +3897,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Lambdas in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3918,9 +3919,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Functional Programming in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3940,9 +3941,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Isolates in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3962,9 +3963,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Async / Await in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -3984,9 +3985,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "ChangeNotifier in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4011,9 +4012,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Redux in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4043,9 +4044,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "BLoC in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4065,13 +4066,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "GetX in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Advanced Dart in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4105,9 +4106,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "ValueNotifier in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4137,9 +4138,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Riverpod in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4159,9 +4160,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Provider in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4181,9 +4182,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Render Objects in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4203,9 +4204,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "3 Trees in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4220,13 +4221,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Immutability in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "State Management in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4260,13 +4261,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EhNRGPWL35",
               "skill_display_name": "RxDart in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Reactive Programming in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4305,9 +4306,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Animation Controller in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4327,9 +4328,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Animated Builder in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4349,9 +4350,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Animated Widget in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4371,9 +4372,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Curved Animation in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4393,9 +4394,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Hero in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4415,13 +4416,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Opacity in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Animations in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4460,9 +4461,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Integration Testing in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4482,9 +4483,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Unit Testing in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4504,9 +4505,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Widget Testing in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4526,9 +4527,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "TDD in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4548,9 +4549,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "BDD in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4570,9 +4571,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Guidelines & Protocols in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4587,9 +4588,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "AppStore in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4614,13 +4615,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Playstore in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Testing in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4659,9 +4660,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8GYQqOhYys",
               "skill_display_name": "Flutter Inspector in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4676,9 +4677,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8GYQqOhYys",
               "skill_display_name": "Flutter Outline in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4693,13 +4694,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8GYQqOhYys",
               "skill_display_name": "Memory Allocation in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Dev Tools in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4743,9 +4744,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fT2t5okkTQ",
               "skill_display_name": "Fast Lane in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4765,9 +4766,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fT2t5okkTQ",
               "skill_display_name": "Codemagic in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4782,13 +4783,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fT2t5okkTQ",
               "skill_display_name": "Bitrise in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Flutter Internals in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4805,7 +4806,7 @@
           ],
           "skill_order_in_track": 19,
           "sub_skills": [],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "CI / CD in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4839,9 +4840,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Segment in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4861,9 +4862,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Mix Panel in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4883,9 +4884,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Firebase Analytics in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4900,13 +4901,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Google Analytics in Flutter",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Analytics in Flutter",
           "track_id": "z2sXxqzTGX"
         },
@@ -4923,14 +4924,14 @@
           ],
           "skill_order_in_track": 21,
           "sub_skills": [],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Deployment in Flutter",
           "track_id": "z2sXxqzTGX"
         }
       ]
     },
     {
-      "framework_id": "EpBHLQsEnT",
+      "framework_id": "react-native",
       "framework_name": "React Native",
       "source_roadmap": "react-native",
       "content_source_roadmap": null,
@@ -4970,9 +4971,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "TCrwsfFjkK",
               "skill_display_name": "What is React Native? in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -4987,9 +4988,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "TCrwsfFjkK",
               "skill_display_name": "Why use React Native? in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5014,13 +5015,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "TCrwsfFjkK",
               "skill_display_name": "React Native Alternatives in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Introduction in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5053,9 +5054,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "JSX in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5075,9 +5076,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "Components in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5092,9 +5093,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "State in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5114,13 +5115,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "Props in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "React Basics in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5159,9 +5160,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "jQbQn0CEHJ",
               "skill_display_name": "JavaScript Basics in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5186,13 +5187,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "jQbQn0CEHJ",
               "skill_display_name": "CSS Basics in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Learn the Pre-requisites in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5236,9 +5237,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "React Native CLI in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5258,9 +5259,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Metro Bundler in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5275,9 +5276,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Expo in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5292,9 +5293,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "create-expo-app in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5309,9 +5310,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Expo Snack in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5326,9 +5327,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Expo Tradeoffs in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5343,9 +5344,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "SafeAreaView in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5360,9 +5361,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "KeyboardAvoidingView in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5377,9 +5378,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Text Input in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5394,9 +5395,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Image in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5411,9 +5412,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Switch in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5428,13 +5429,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "StatusBar in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Environment Setup in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5468,9 +5469,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "we41RtOUmh",
               "skill_display_name": "Running on Device in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5485,13 +5486,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "we41RtOUmh",
               "skill_display_name": "View in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Development Workflow in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5514,9 +5515,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "In-App Developer Menu in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5531,9 +5532,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "Enabling Fast Refresh in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5548,9 +5549,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "LogBox in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5570,9 +5571,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "Sourcemaps in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5592,13 +5593,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "DevTools in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Debugging in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5632,9 +5633,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Text in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5649,9 +5650,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Button in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5676,9 +5677,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Listings in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5693,9 +5694,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ImageBackground in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5710,9 +5711,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ActivityIndicator in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5727,9 +5728,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ScrollView in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5744,9 +5745,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Modal in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5761,9 +5762,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Pressable in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5788,9 +5789,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ListViews in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5805,9 +5806,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "FlatList in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5822,9 +5823,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "SectionList in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5849,13 +5850,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "RefreshControl in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Core Components in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5894,9 +5895,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EA9u5pRCWu",
               "skill_display_name": "Platform Module in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5916,9 +5917,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EA9u5pRCWu",
               "skill_display_name": "File Extensions in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5938,13 +5939,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "EA9u5pRCWu",
               "skill_display_name": "react-native-web in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Writing Platform Specific Code in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -5973,9 +5974,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CEKLXr6E1H",
               "skill_display_name": "Stylesheets in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -5995,9 +5996,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CEKLXr6E1H",
               "skill_display_name": "Layouts & Flexbox in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6012,13 +6013,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CEKLXr6E1H",
               "skill_display_name": "Accessibility in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Styling in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6067,9 +6068,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Z5Frra4ZvU",
               "skill_display_name": "Connectivity Status in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6099,9 +6100,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Z5Frra4ZvU",
               "skill_display_name": "WebSockets in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6121,13 +6122,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Z5Frra4ZvU",
               "skill_display_name": "Fetch in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Networking in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6159,7 +6160,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Push Notifications in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6198,9 +6199,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Touchables in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6225,9 +6226,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Gesture Handling in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6252,9 +6253,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Scrolling & Swiping in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6269,9 +6270,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Screen Navigation in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6296,13 +6297,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Animations in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Interactions in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6341,13 +6342,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "uwcS3vyF1B",
               "skill_display_name": "react-native-async-storage in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "DeepLinking in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6375,9 +6376,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "9ENEyTCTmI",
               "skill_display_name": "expo-secure-store in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6392,9 +6393,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "9ENEyTCTmI",
               "skill_display_name": "expo-file-system in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6409,13 +6410,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "9ENEyTCTmI",
               "skill_display_name": "expo-sqlite in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Expo Ecosystem in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6443,9 +6444,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8SytxZPN6W",
               "skill_display_name": "React Native Testing Library in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6465,13 +6466,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "8SytxZPN6W",
               "skill_display_name": "React Test Renderer in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Component Tests in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6494,9 +6495,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xlyq4kLZtb",
               "skill_display_name": "Detox in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6511,13 +6512,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xlyq4kLZtb",
               "skill_display_name": "Appium in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "E2E Testing in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6551,9 +6552,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Authentication in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6573,9 +6574,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Networking in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6595,9 +6596,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Storage in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6637,13 +6638,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Permissions in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Security in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6682,13 +6683,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NOH5tIJpEg",
               "skill_display_name": "Other Storage Options in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Storage in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6737,13 +6738,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "J7EwzvefoP",
               "skill_display_name": "Jest in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Testing in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6772,9 +6773,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Understand Frame Rates in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6789,9 +6790,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Common Problem Sources in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6806,9 +6807,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Speeding up Builds in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6823,9 +6824,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Optimizing Flatlist Config in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6840,9 +6841,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "RAM Bundles + Inline Requires in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6857,13 +6858,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Profiling in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Performance in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6892,9 +6893,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ytPuJn8ZgH",
               "skill_display_name": "For iOS in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6909,13 +6910,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ytPuJn8ZgH",
               "skill_display_name": "For Android in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Using Native Modules in React Native",
           "track_id": "z2sXxqzTGX"
         },
@@ -6949,9 +6950,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "DsWsI3q1Ey",
               "skill_display_name": "Apple App store in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -6966,13 +6967,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "DsWsI3q1Ey",
               "skill_display_name": "Google Play Store in React Native",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Publishing Apps in React Native",
           "track_id": "z2sXxqzTGX"
         }
@@ -6981,7 +6982,7 @@
   ],
   "related_topics": [
     {
-      "related_id": "Yy0AQYATnI",
+      "related_id": "kotlin",
       "related_name": "Kotlin",
       "source_roadmap": "kotlin",
       "skills": [
@@ -7035,9 +7036,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "QCWhhiTLiq",
               "skill_display_name": "History of Kotlin in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7057,9 +7058,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "QCWhhiTLiq",
               "skill_display_name": "Why use Kotlin in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7084,9 +7085,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "QCWhhiTLiq",
               "skill_display_name": "Java Interoperability in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7106,9 +7107,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "QCWhhiTLiq",
               "skill_display_name": "Setting up the Environment in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7128,13 +7129,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "QCWhhiTLiq",
               "skill_display_name": "Type Checks & Casts in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Introduction to Kotlin in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7183,13 +7184,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "qgWR6RuDvI",
               "skill_display_name": "Compose Multiplatform in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin Multiplatform in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7228,9 +7229,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Fo7rNpdQZt",
               "skill_display_name": "Java from Kotlin in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7245,9 +7246,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Fo7rNpdQZt",
               "skill_display_name": "Kotlin from Java in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7272,9 +7273,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Fo7rNpdQZt",
               "skill_display_name": "Spring Boot in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7294,9 +7295,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Fo7rNpdQZt",
               "skill_display_name": "Android Jetpack in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7321,9 +7322,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Fo7rNpdQZt",
               "skill_display_name": "Android Studio in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7348,13 +7349,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Fo7rNpdQZt",
               "skill_display_name": "Android SDK in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin/Java in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7388,13 +7389,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "mcV1zf9AdM",
               "skill_display_name": "Swift/Objective-C Interop. in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin/Native in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7421,7 +7422,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin/WASM in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7443,7 +7444,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin/JavaScript in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7487,9 +7488,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "rpp5po312i",
               "skill_display_name": "Spring in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7514,13 +7515,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "rpp5po312i",
               "skill_display_name": "Vert.x in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin Scripting in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7542,7 +7543,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Code Organization in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7565,9 +7566,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Integers in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7582,9 +7583,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Floats in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7604,9 +7605,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Unsigned Integers in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7621,9 +7622,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Characters in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7638,9 +7639,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Strings in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7655,9 +7656,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Booleans in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7672,13 +7673,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KvL93eBQqK",
               "skill_display_name": "Arrays in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Basic Types in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7700,8 +7701,8 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
-          "skill_display_name": "main Function in Kotlin",
+          "parent_id": "kotlin",
+          "skill_display_name": "main  Function in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
         {
@@ -7739,9 +7740,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "2QG0vPN7mY",
               "skill_display_name": "val vs var in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7756,13 +7757,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "2QG0vPN7mY",
               "skill_display_name": "print & println in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Variables in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7806,13 +7807,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "iQdPXyOd5T",
               "skill_display_name": "Type Inference in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Data types in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7846,9 +7847,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "GxBR020l4l",
               "skill_display_name": "Sets in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7868,13 +7869,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "GxBR020l4l",
               "skill_display_name": "Maps in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Comments in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -7918,9 +7919,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "Lists in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7950,9 +7951,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "read-only vs mutable in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7982,9 +7983,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "Iterators in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -7999,9 +8000,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "Label Loops in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8021,9 +8022,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "break & continue in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8043,9 +8044,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "for in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8060,13 +8061,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "CzbWTlZMSd",
               "skill_display_name": "while in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Collections in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8088,7 +8089,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Ranges in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8105,7 +8106,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Progressions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8132,7 +8133,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Sequences in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8161,13 +8162,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "uMIQnalZ1F",
               "skill_display_name": "String Templates in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Printing data in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8206,9 +8207,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "7SS7SNTOxI",
               "skill_display_name": "if in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8233,13 +8234,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "7SS7SNTOxI",
               "skill_display_name": "when in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Conditional Expressions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8271,7 +8272,7 @@
           ],
           "skill_order_in_track": 20,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Loops in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8305,9 +8306,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "F8bwjcME4P",
               "skill_display_name": "Throwing Exceptions in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8322,13 +8323,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "F8bwjcME4P",
               "skill_display_name": "Catching Exceptions in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Exceptions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8372,9 +8373,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "0ntV3jl4qP",
               "skill_display_name": "parameters in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8394,9 +8395,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "0ntV3jl4qP",
               "skill_display_name": "return in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8416,13 +8417,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "0ntV3jl4qP",
               "skill_display_name": "varargs in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Standard functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8439,7 +8440,7 @@
           ],
           "skill_order_in_track": 23,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Local Functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8456,7 +8457,7 @@
           ],
           "skill_order_in_track": 24,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Member Functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8495,9 +8496,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Transformations in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8517,9 +8518,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Filtering in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8539,9 +8540,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "plus & minus Operators in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8566,9 +8567,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Grouping in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8588,9 +8589,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Retrieving Collection Parts in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8610,9 +8611,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Retrieving single elements in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8632,9 +8633,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Ordering in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8654,13 +8655,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "PL4DAQfVZl",
               "skill_display_name": "Aggregate Operations in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Tail-recursive Functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8709,9 +8710,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zddSwQoAdK",
               "skill_display_name": "Higher-order Functions﻿ in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8741,9 +8742,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zddSwQoAdK",
               "skill_display_name": "Lambda Functions in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8763,13 +8764,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "zddSwQoAdK",
               "skill_display_name": "Anonymous Functions in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Function Types in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8808,9 +8809,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KIdvbnCVtv",
               "skill_display_name": "What is Null Safety? in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8835,9 +8836,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KIdvbnCVtv",
               "skill_display_name": "Properties in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8862,9 +8863,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KIdvbnCVtv",
               "skill_display_name": "Nullable vs Non-nullable in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8884,9 +8885,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KIdvbnCVtv",
               "skill_display_name": "Nullability Check Operators in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8906,13 +8907,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "KIdvbnCVtv",
               "skill_display_name": "Safe Casts in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Extension Functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -8940,9 +8941,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "DozXKPDt5X",
               "skill_display_name": "Lists in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8962,9 +8963,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "DozXKPDt5X",
               "skill_display_name": "Sets in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -8984,13 +8985,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "DozXKPDt5X",
               "skill_display_name": "Maps in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Collection-specific Operations in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9017,7 +9018,7 @@
           ],
           "skill_order_in_track": 29,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Defining Classess in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9044,7 +9045,7 @@
           ],
           "skill_order_in_track": 30,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Creating Instances in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9083,9 +9084,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "UXYKWqDGF6",
               "skill_display_name": "Methods in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9110,9 +9111,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "UXYKWqDGF6",
               "skill_display_name": "Constructors in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9142,9 +9143,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "UXYKWqDGF6",
               "skill_display_name": "Nested & Inner Classes in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9164,13 +9165,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "UXYKWqDGF6",
               "skill_display_name": "Object Declarations in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Class Members in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9197,7 +9198,7 @@
           ],
           "skill_order_in_track": 32,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Inheritance in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9219,7 +9220,7 @@
           ],
           "skill_order_in_track": 33,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Extension Functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9246,7 +9247,7 @@
           ],
           "skill_order_in_track": 34,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Visibility Modifiers in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9273,7 +9274,7 @@
           ],
           "skill_order_in_track": 35,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Property Delegates in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9306,9 +9307,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Abstract Class in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9328,9 +9329,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Interfaces in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9350,9 +9351,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Data Classes in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9377,9 +9378,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Sealed Class in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9399,9 +9400,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Enum Class in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9421,9 +9422,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Inline Class in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9443,9 +9444,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Class Generics in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9465,13 +9466,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xaocWpcuup",
               "skill_display_name": "Type Aliases in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "More on Classes & Objects in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9498,7 +9499,7 @@
           ],
           "skill_order_in_track": 37,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Coroutines in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9525,7 +9526,7 @@
           ],
           "skill_order_in_track": 38,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Suspending Functions in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9547,7 +9548,7 @@
           ],
           "skill_order_in_track": 39,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Coroutines Builders in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9569,7 +9570,7 @@
           ],
           "skill_order_in_track": 40,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Understanding Packages in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9591,7 +9592,7 @@
           ],
           "skill_order_in_track": 41,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Coroutines Behavior in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9618,7 +9619,7 @@
           ],
           "skill_order_in_track": 42,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Asynchronous Flow in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9657,9 +9658,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "Test Library in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9689,9 +9690,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "Coroutines in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9716,9 +9717,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "Serialization in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9748,9 +9749,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "I/O Library in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9780,9 +9781,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "Date & Time in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9802,9 +9803,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "JVM Metadata in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9824,13 +9825,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NKUMBzgyRr",
               "skill_display_name": "Gradle Pluggins in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Coroutines Best practices in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9864,9 +9865,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Q0uXp3XljP",
               "skill_display_name": "Default Imports in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9881,13 +9882,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Q0uXp3XljP",
               "skill_display_name": "Opt-in Requirements in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Standard Library in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9914,7 +9915,7 @@
           ],
           "skill_order_in_track": 45,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Kotlin Libraries in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9936,7 +9937,7 @@
           ],
           "skill_order_in_track": 46,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Importing Packages in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -9970,9 +9971,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "wjVXMwAVKU",
               "skill_display_name": "KDoc in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -9997,13 +9998,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "wjVXMwAVKU",
               "skill_display_name": "Dokka in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Documentation in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10052,9 +10053,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "InBnzgGoFk",
               "skill_display_name": "Ktor in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10079,13 +10080,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "InBnzgGoFk",
               "skill_display_name": "Quarkus in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Server-side Apps in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10139,9 +10140,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xYl4M1g1uY",
               "skill_display_name": "Kotlin Notebooks in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10166,9 +10167,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xYl4M1g1uY",
               "skill_display_name": "Kotlin DataFrame in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10193,13 +10194,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "xYl4M1g1uY",
               "skill_display_name": "Kandy in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Data Analysis in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10221,7 +10222,7 @@
           ],
           "skill_order_in_track": 50,
           "sub_skills": [],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Competitive Programming in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10265,9 +10266,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NwvdCKZCyc",
               "skill_display_name": "Gradle in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10292,9 +10293,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NwvdCKZCyc",
               "skill_display_name": "Maven in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10309,13 +10310,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "NwvdCKZCyc",
               "skill_display_name": "Build Tool API in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "Build Tools in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10354,13 +10355,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Ezkup2Udq1",
               "skill_display_name": "TeamCity in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "CI/CD Tools in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10404,9 +10405,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kn7MPvcNr8",
               "skill_display_name": "IntelliJ IDEA in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10431,9 +10432,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kn7MPvcNr8",
               "skill_display_name": "Android Studio in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10458,9 +10459,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kn7MPvcNr8",
               "skill_display_name": "Kotline Notebook in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10475,13 +10476,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "kn7MPvcNr8",
               "skill_display_name": "C Interoperability in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "IDEs in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10515,9 +10516,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "nREYfGLlNt",
               "skill_display_name": "Creating Files in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10537,9 +10538,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "nREYfGLlNt",
               "skill_display_name": "Writing & Reading Files in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10564,13 +10565,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "nREYfGLlNt",
               "skill_display_name": "Buffered Streams in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "I/O in Kotlin",
           "track_id": "z2sXxqzTGX"
         },
@@ -10619,20 +10620,20 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "d0fssMTJHf",
               "skill_display_name": "Koog in Kotlin",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "Yy0AQYATnI",
+          "parent_id": "kotlin",
           "skill_display_name": "AI Development in Kotlin",
           "track_id": "z2sXxqzTGX"
         }
       ]
     },
     {
-      "related_id": "EGn3XX7VA1",
+      "related_id": "java",
       "related_name": "Java",
       "source_roadmap": "java",
       "skills": [
@@ -10686,9 +10687,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Basic Syntax in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10703,9 +10704,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Strings and Methods in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10720,9 +10721,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Math Operations in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10747,9 +10748,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Lifecycle of a Program in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10769,9 +10770,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Arrays in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10791,9 +10792,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Data Types in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10818,9 +10819,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Conditionals in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10840,9 +10841,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Variables and Scopes in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10857,9 +10858,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Loops in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10879,9 +10880,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Type Casting in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10896,9 +10897,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Basics of OOP in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10918,9 +10919,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "volatile keyword in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10935,9 +10936,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Java Memory Model in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -10962,13 +10963,13 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "YvRy4YmHjz",
               "skill_display_name": "Virtual Threads in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Learn the Basics in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -10996,9 +10997,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Classes and Objects in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11023,9 +11024,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Attributes and Methods in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11040,9 +11041,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Access Specifiers in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11067,9 +11068,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Static Keyword in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11089,9 +11090,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Final Keyword in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11111,9 +11112,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Nested Classes in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11128,13 +11129,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "snUHlkOa47",
               "skill_display_name": "Packages in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Basics of OOP in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11156,7 +11157,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Exception Handling in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11184,9 +11185,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Abstraction in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11201,9 +11202,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Object Lifecycle in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11223,9 +11224,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Inheritance in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11240,9 +11241,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Method Chaining in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11257,9 +11258,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Encapsulation in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11279,9 +11280,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Interfaces in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11301,9 +11302,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Enums in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11323,9 +11324,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Record in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11345,9 +11346,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Method Overloading / Overriding in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11372,9 +11373,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Initializer Block in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11394,9 +11395,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Static vs Dynamic Binding in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11416,13 +11417,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "sVNyJdWPY8",
               "skill_display_name": "Pass by Value / Pass by Reference in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "More about OOP in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11439,7 +11440,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Lambda Expressions in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11456,7 +11457,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Annotations in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11478,7 +11479,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Modules in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11500,7 +11501,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Optionals in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11528,9 +11529,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Array vs ArrayList in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11550,9 +11551,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Set in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11582,9 +11583,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Map in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11599,9 +11600,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Queue in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11621,9 +11622,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Dequeue in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11643,9 +11644,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Stack in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11665,9 +11666,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Iterator in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11687,13 +11688,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "HjNjDbtmTR",
               "skill_display_name": "Generic Collections in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Collections in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11715,7 +11716,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Cryptography in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11737,7 +11738,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Dependency Injection in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11764,7 +11765,7 @@
           ],
           "skill_order_in_track": 12,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Date and Time in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11791,7 +11792,7 @@
           ],
           "skill_order_in_track": 13,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Networking in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11808,7 +11809,7 @@
           ],
           "skill_order_in_track": 14,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Regular Expressions in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11825,7 +11826,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "I/O Operations in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11864,9 +11865,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XtcVdxG9Zz",
               "skill_display_name": "Threads in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11886,9 +11887,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XtcVdxG9Zz",
               "skill_display_name": "Maven in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11918,13 +11919,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XtcVdxG9Zz",
               "skill_display_name": "Gradle in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Concurrency in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -11968,9 +11969,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ThmEXAX5k0",
               "skill_display_name": "JDBC in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -11995,9 +11996,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ThmEXAX5k0",
               "skill_display_name": "EBean in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12017,13 +12018,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "ThmEXAX5k0",
               "skill_display_name": "Hibernate in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "File Operations in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12061,9 +12062,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XfcKTxLkt7",
               "skill_display_name": "Spring (Spring Boot) in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12078,9 +12079,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XfcKTxLkt7",
               "skill_display_name": "Quarkus in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12100,13 +12101,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "XfcKTxLkt7",
               "skill_display_name": "Javalin in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "v in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12150,13 +12151,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "LG2r2WqmTs",
               "skill_display_name": "Play Framework in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Web Frameworks in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12205,13 +12206,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "044LunHh0D",
               "skill_display_name": "Spring Data JPA in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Database Access in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12234,9 +12235,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "1We9lHV5eG",
               "skill_display_name": "High Order Functions in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12256,9 +12257,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "1We9lHV5eG",
               "skill_display_name": "Functional Interfaces in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12278,9 +12279,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "1We9lHV5eG",
               "skill_display_name": "Functional Composition in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12305,13 +12306,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "1We9lHV5eG",
               "skill_display_name": "Stream API in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Functional Programming in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12350,9 +12351,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Kkdw37K0YI",
               "skill_display_name": "Logback in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12372,9 +12373,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Kkdw37K0YI",
               "skill_display_name": "Log4j2 in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12389,9 +12390,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Kkdw37K0YI",
               "skill_display_name": "SLF4J in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12411,13 +12412,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "Kkdw37K0YI",
               "skill_display_name": "TinyLog in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Logging Frameworks in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12461,13 +12462,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "fvIdAjGNn9",
               "skill_display_name": "Javadoc in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Documentation in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12489,7 +12490,7 @@
           ],
           "skill_order_in_track": 24,
           "sub_skills": [],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Testing in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12527,9 +12528,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "dt0Pj9Ovzu",
               "skill_display_name": "Cucumber-JVM in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12544,13 +12545,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "dt0Pj9Ovzu",
               "skill_display_name": "Mocking > Mockito in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Behavior Testing in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12588,9 +12589,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "vpNCGarkAo",
               "skill_display_name": "JUnit in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12615,13 +12616,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "vpNCGarkAo",
               "skill_display_name": "TestNG in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Unit Testing in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12654,9 +12655,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "MgS95xAvuH",
               "skill_display_name": "REST Assured in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             },
             {
@@ -12671,13 +12672,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "MgS95xAvuH",
               "skill_display_name": "JMeter in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Integration Testing in Java",
           "track_id": "z2sXxqzTGX"
         },
@@ -12716,13 +12717,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "z2sXxqzTGX",
               "parent_id": "eSvP4nDzyF",
               "skill_display_name": "Bazel in Java",
-              "track_id": "z2sXxqzTGX",
               "sub_skills": []
             }
           ],
-          "parent_id": "EGn3XX7VA1",
+          "parent_id": "java",
           "skill_display_name": "Build Tools in Java",
           "track_id": "z2sXxqzTGX"
         }

@@ -1,5 +1,6 @@
 {
   "track_id": "wkiE7z216H",
+  "track_slug": "engineering-manager",
   "track_name": "Engineering Manager",
   "skills": [
     {
@@ -32,9 +33,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "PVXAce9Drl",
           "skill_display_name": "Process in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -49,9 +50,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "PVXAce9Drl",
           "skill_display_name": "EM vs Tech Lead vs IC in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -66,9 +67,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "PVXAce9Drl",
           "skill_display_name": "People in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -83,9 +84,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "PVXAce9Drl",
           "skill_display_name": "Product in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -112,9 +113,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "J25WO1ZiZq",
           "skill_display_name": "CI/CD Implementation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -129,9 +130,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "J25WO1ZiZq",
           "skill_display_name": "Development / Release Workflow in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -146,9 +147,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "J25WO1ZiZq",
           "skill_display_name": "Testing Strategies in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -163,9 +164,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "J25WO1ZiZq",
           "skill_display_name": "Technical Standards Setting in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -180,9 +181,9 @@
             }
           ],
           "skill_order_in_parent": 5,
-          "parent_id": "J25WO1ZiZq",
-          "skill_display_name": "Security Best Practices in Engineering Manager",
           "track_id": "wkiE7z216H",
+          "parent_id": "J25WO1ZiZq",
+          "skill_display_name": "Security  Best Practices in Engineering Manager",
           "sub_skills": []
         },
         {
@@ -197,9 +198,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "wkiE7z216H",
           "parent_id": "J25WO1ZiZq",
           "skill_display_name": "Incident Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -214,9 +215,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "wkiE7z216H",
           "parent_id": "J25WO1ZiZq",
           "skill_display_name": "System Monitoring & Performance in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -243,9 +244,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "koKuQQeqsE",
           "skill_display_name": "Technical Roadmapping in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -260,9 +261,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "koKuQQeqsE",
           "skill_display_name": "Architectural Decision-Making in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -277,9 +278,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "koKuQQeqsE",
           "skill_display_name": "Build vs Buy Evaluation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -294,9 +295,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "koKuQQeqsE",
           "skill_display_name": "Technical Risk Assessment in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -311,9 +312,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "koKuQQeqsE",
           "skill_display_name": "Scaling Infrastructure in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -328,9 +329,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "wkiE7z216H",
           "parent_id": "koKuQQeqsE",
           "skill_display_name": "Legacy System Retirement in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -357,9 +358,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "5fOElztXxU",
           "skill_display_name": "Software Engineering Background in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -374,9 +375,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "5fOElztXxU",
           "skill_display_name": "System Design and Architecture in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -391,9 +392,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "5fOElztXxU",
           "skill_display_name": "Technical Debt and Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -408,9 +409,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "5fOElztXxU",
           "skill_display_name": "Code Review Best Practices in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -425,9 +426,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "5fOElztXxU",
           "skill_display_name": "Technical Documentation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -454,9 +455,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "RFGb8aZlKd",
           "skill_display_name": "Delegation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -471,9 +472,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "RFGb8aZlKd",
           "skill_display_name": "Conflict Resolution in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -488,9 +489,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "RFGb8aZlKd",
           "skill_display_name": "Feedback Delivery in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -505,9 +506,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "RFGb8aZlKd",
           "skill_display_name": "Team Motivation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -522,9 +523,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "RFGb8aZlKd",
           "skill_display_name": "Trust / Influence Building in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -539,9 +540,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "wkiE7z216H",
           "parent_id": "RFGb8aZlKd",
           "skill_display_name": "Emotional Intelligence in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -568,9 +569,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "oEqbfDhSuN",
           "skill_display_name": "Hiring and Recruitment in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -585,9 +586,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "oEqbfDhSuN",
           "skill_display_name": "Team Structure and Design in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -602,9 +603,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "oEqbfDhSuN",
           "skill_display_name": "Career Development Planning in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -619,9 +620,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "oEqbfDhSuN",
           "skill_display_name": "Mentoring and Coaching in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -636,9 +637,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "oEqbfDhSuN",
           "skill_display_name": "Performance Evaluations in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -665,9 +666,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "One-on-One Meetings in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -682,9 +683,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "Team Meetings in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -699,9 +700,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "Status Reporting in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -716,9 +717,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "Stakeholder Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -733,9 +734,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "lbFlVCCarU",
           "skill_display_name": "Cross-functional Collaboration in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -762,9 +763,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "mCBO3iOL1z",
           "skill_display_name": "Agile methodologies in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -779,9 +780,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "mCBO3iOL1z",
           "skill_display_name": "Project Tracking in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -796,9 +797,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "mCBO3iOL1z",
           "skill_display_name": "Milestone Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -813,9 +814,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "mCBO3iOL1z",
           "skill_display_name": "Scope Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -830,9 +831,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "mCBO3iOL1z",
           "skill_display_name": "Timeline Estimation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -859,9 +860,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "sz3aKOMGbg",
           "skill_display_name": "Resource Allocation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -876,9 +877,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "sz3aKOMGbg",
           "skill_display_name": "Sprint Planning in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -893,9 +894,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "sz3aKOMGbg",
           "skill_display_name": "Release Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -910,9 +911,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "sz3aKOMGbg",
           "skill_display_name": "Risk Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -927,9 +928,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "sz3aKOMGbg",
           "skill_display_name": "Dependency management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -956,9 +957,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "vdjNWHVzIB",
           "skill_display_name": "Product strategy alignment in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -973,9 +974,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "vdjNWHVzIB",
           "skill_display_name": "Business Case Development in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -990,9 +991,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "vdjNWHVzIB",
           "skill_display_name": "ROI analysis in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1007,9 +1008,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "vdjNWHVzIB",
           "skill_display_name": "Market awareness in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1024,9 +1025,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "vdjNWHVzIB",
           "skill_display_name": "Competitive Analysis in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1053,9 +1054,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "p1efhJ9HGE",
           "skill_display_name": "KPI Definition in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1070,9 +1071,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "p1efhJ9HGE",
           "skill_display_name": "Velocity Tracking in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1087,9 +1088,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "p1efhJ9HGE",
           "skill_display_name": "Quality Metrics in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1104,9 +1105,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "p1efhJ9HGE",
           "skill_display_name": "Team Health Metrics in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1121,9 +1122,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "p1efhJ9HGE",
           "skill_display_name": "Project Postmortems in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1150,9 +1151,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "Rn3CDr4ppB",
           "skill_display_name": "Budget Planning in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1167,9 +1168,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "Rn3CDr4ppB",
           "skill_display_name": "Resource forecasting in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1184,9 +1185,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "Rn3CDr4ppB",
           "skill_display_name": "Vendor Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1201,9 +1202,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "Rn3CDr4ppB",
           "skill_display_name": "Cost Optimization in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1230,9 +1231,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "JmoJARwJaw",
           "skill_display_name": "Defining and Enforcing Values in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1247,9 +1248,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "JmoJARwJaw",
           "skill_display_name": "Inclusive environment creation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1264,9 +1265,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "JmoJARwJaw",
           "skill_display_name": "Team Traditions and Rituals in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1281,9 +1282,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "JmoJARwJaw",
           "skill_display_name": "Recognition programs in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1298,9 +1299,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "JmoJARwJaw",
           "skill_display_name": "Social connections in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1315,9 +1316,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "wkiE7z216H",
           "parent_id": "JmoJARwJaw",
           "skill_display_name": "Bias Recognition / Mitigation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1344,9 +1345,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "lPddrN2lKF",
           "skill_display_name": "Company Culture in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1361,9 +1362,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "lPddrN2lKF",
           "skill_display_name": "Change management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1378,9 +1379,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "lPddrN2lKF",
           "skill_display_name": "Organization structure in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1395,9 +1396,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "lPddrN2lKF",
           "skill_display_name": "Politics navigation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1412,9 +1413,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "lPddrN2lKF",
           "skill_display_name": "Cross-department collaboration in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1441,9 +1442,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "PZCQuvn0Vs",
           "skill_display_name": "Innovation fostering in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1458,9 +1459,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "PZCQuvn0Vs",
           "skill_display_name": "Learning culture development in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1475,9 +1476,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "PZCQuvn0Vs",
           "skill_display_name": "Knowledge sharing practices in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1492,9 +1493,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "PZCQuvn0Vs",
           "skill_display_name": "Technical excellence mindset in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1509,9 +1510,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "PZCQuvn0Vs",
           "skill_display_name": "Blameless Post-mortems in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1538,9 +1539,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "JdU8mrA1Ar",
           "skill_display_name": "Contingency planning in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1555,9 +1556,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "JdU8mrA1Ar",
           "skill_display_name": "Disaster recovery in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1572,9 +1573,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "JdU8mrA1Ar",
           "skill_display_name": "Business continuity in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1589,9 +1590,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "JdU8mrA1Ar",
           "skill_display_name": "Security incident handling in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1606,9 +1607,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "JdU8mrA1Ar",
           "skill_display_name": "Production issues management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1635,9 +1636,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "IPb8wQ5DuZ",
           "skill_display_name": "Emergency protocols in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1652,9 +1653,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "IPb8wQ5DuZ",
           "skill_display_name": "War Room Management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1669,9 +1670,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "IPb8wQ5DuZ",
           "skill_display_name": "Stakeholder Communication in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1686,9 +1687,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "IPb8wQ5DuZ",
           "skill_display_name": "Service Recovery in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1703,9 +1704,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "IPb8wQ5DuZ",
           "skill_display_name": "Post-incident analysis in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1742,9 +1743,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "soC3gdjFNt",
           "skill_display_name": "Burnout prevention in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1769,9 +1770,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "soC3gdjFNt",
           "skill_display_name": "Critical situation leadership in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1786,9 +1787,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "soC3gdjFNt",
           "skill_display_name": "Emergency staffing in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1808,9 +1809,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "soC3gdjFNt",
           "skill_display_name": "Stress management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1830,9 +1831,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "soC3gdjFNt",
           "skill_display_name": "Work-life balance during crises in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1859,9 +1860,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "twlZmg3kEo",
           "skill_display_name": "Vendor relationships in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1876,9 +1877,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "twlZmg3kEo",
           "skill_display_name": "Technology partnerships in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1893,9 +1894,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "twlZmg3kEo",
           "skill_display_name": "Integration management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1910,9 +1911,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "twlZmg3kEo",
           "skill_display_name": "API strategy in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1927,9 +1928,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "twlZmg3kEo",
           "skill_display_name": "External collaboration in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -1956,9 +1957,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "lO21Ct2hXW",
           "skill_display_name": "Customer feedback integration in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1973,9 +1974,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "lO21Ct2hXW",
           "skill_display_name": "Technical customer support in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -1990,9 +1991,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "lO21Ct2hXW",
           "skill_display_name": "Customer success alignment in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2007,9 +2008,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "lO21Ct2hXW",
           "skill_display_name": "Feature prioritization in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2024,9 +2025,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "lO21Ct2hXW",
           "skill_display_name": "Technical partnerships in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2053,9 +2054,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "Architecture documentation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2070,9 +2071,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "Process documentation in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2087,9 +2088,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "Decision records in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2104,9 +2105,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "Best Practices in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2121,9 +2122,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "Lessons Learned in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2150,9 +2151,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "WpW6EWsxKB",
           "skill_display_name": "Board presentations in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2167,9 +2168,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "WpW6EWsxKB",
           "skill_display_name": "Executive summaries in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2184,9 +2185,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "WpW6EWsxKB",
           "skill_display_name": "Strategic proposals in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2201,9 +2202,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "WpW6EWsxKB",
           "skill_display_name": "Budget requests in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2218,9 +2219,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "WpW6EWsxKB",
           "skill_display_name": "Vision alignment in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2247,9 +2248,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "jbvXCjRF4G",
           "skill_display_name": "Mentoring Programs in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2264,9 +2265,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "jbvXCjRF4G",
           "skill_display_name": "Knowledge bases in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2281,9 +2282,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "jbvXCjRF4G",
           "skill_display_name": "Tech Talks in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2298,9 +2299,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "jbvXCjRF4G",
           "skill_display_name": "Brown Bags in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2327,9 +2328,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "fEPHg2loI2",
           "skill_display_name": "Migration planning in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2344,9 +2345,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "fEPHg2loI2",
           "skill_display_name": "Legacy system retirement in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2361,9 +2362,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "fEPHg2loI2",
           "skill_display_name": "Technology adoption in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2378,9 +2379,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "fEPHg2loI2",
           "skill_display_name": "Process changes in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2395,9 +2396,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "fEPHg2loI2",
           "skill_display_name": "Tool transitions in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2424,9 +2425,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "jdbPwFHwYZ",
           "skill_display_name": "Change strategy in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2441,9 +2442,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "jdbPwFHwYZ",
           "skill_display_name": "Impact assessment in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2458,9 +2459,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "jdbPwFHwYZ",
           "skill_display_name": "Stakeholder management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2475,9 +2476,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "jdbPwFHwYZ",
           "skill_display_name": "Communication planning in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2492,9 +2493,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "jdbPwFHwYZ",
           "skill_display_name": "Resistance management in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2521,9 +2522,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "wkiE7z216H",
           "parent_id": "AG0klhUTi3",
           "skill_display_name": "Reorganizations in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2538,9 +2539,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "wkiE7z216H",
           "parent_id": "AG0klhUTi3",
           "skill_display_name": "Team mergers in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2555,9 +2556,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "wkiE7z216H",
           "parent_id": "AG0klhUTi3",
           "skill_display_name": "Role transitions in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2572,9 +2573,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "wkiE7z216H",
           "parent_id": "AG0klhUTi3",
           "skill_display_name": "Responsibility shifts in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         },
         {
@@ -2589,9 +2590,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "wkiE7z216H",
           "parent_id": "AG0klhUTi3",
           "skill_display_name": "Culture evolution in Engineering Manager",
-          "track_id": "wkiE7z216H",
           "sub_skills": []
         }
       ],
@@ -2603,7 +2604,7 @@
   "frameworks": [],
   "related_topics": [
     {
-      "related_id": "8cGpwVkfWj",
+      "related_id": "code-review",
       "related_name": "Code Review",
       "source_roadmap": "code-review",
       "skills": [
@@ -2620,9 +2621,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "cWJxdPJSDV",
               "skill_display_name": "Code Styles in Code Review",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2631,13 +2632,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "cWJxdPJSDV",
               "skill_display_name": "Tests in Code Review",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "8cGpwVkfWj",
+          "parent_id": "code-review",
           "skill_display_name": "Documentation in Code Review",
           "track_id": "wkiE7z216H"
         },
@@ -2648,7 +2649,7 @@
           "rsc": [],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "8cGpwVkfWj",
+          "parent_id": "code-review",
           "skill_display_name": "Implementation Semantics in Code Review",
           "track_id": "wkiE7z216H"
         },
@@ -2670,14 +2671,14 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "8cGpwVkfWj",
+          "parent_id": "code-review",
           "skill_display_name": "API Semantics in Code Review",
           "track_id": "wkiE7z216H"
         }
       ]
     },
     {
-      "related_id": "rqevyiKGXY",
+      "related_id": "technical-writer",
       "related_name": "Technical Writer",
       "source_roadmap": "technical-writer",
       "skills": [
@@ -2721,9 +2722,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "What is Technical Writing? in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2748,9 +2749,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Who is a Technical Writer? in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2765,9 +2766,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Role of Technical Writers inOrganizations in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2782,9 +2783,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Forms of Technical Writing in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2799,9 +2800,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Growth as a Technical Writer in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2816,9 +2817,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "SEO Tools in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2833,9 +2834,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Editing Tools in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2850,13 +2851,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "wkiE7z216H",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Markdown in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Introduction in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -2885,9 +2886,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "hQyAKn4Qdo",
               "skill_display_name": "Technology Expertise in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2902,9 +2903,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "hQyAKn4Qdo",
               "skill_display_name": "Language Proficiency in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2919,13 +2920,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "hQyAKn4Qdo",
               "skill_display_name": "Written Communication Proficiency in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Required Skills in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -2954,9 +2955,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Research Tools in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2971,9 +2972,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Blogging Platforms in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -2988,9 +2989,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Publishing Tools in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3005,9 +3006,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "wkiE7z216H",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Plagiarism Checker in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3022,13 +3023,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "wkiE7z216H",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Git / Version Control in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Tooling in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3057,9 +3058,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Story Telling in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3074,9 +3075,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Subtle Selling in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3091,9 +3092,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Content Structure in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3108,9 +3109,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Call to Actions in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3125,9 +3126,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "References in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3142,9 +3143,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Crafting Great Titles in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3159,9 +3160,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Product Content in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3176,9 +3177,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Content Objectives & Intent in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3193,9 +3194,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "General Product Prose in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3210,9 +3211,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "User Persona in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3227,9 +3228,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Writing Style Guides in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3244,9 +3245,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "ICP & Buyer Persona in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3261,13 +3262,13 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "wkiE7z216H",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Buyer Journey & Content Funnel in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Best Practices in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3296,9 +3297,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Topic Score in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3313,9 +3314,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Keyword Volume in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3330,9 +3331,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Communities & Forums in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3347,9 +3348,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "wkiE7z216H",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Search Trends in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3364,13 +3365,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "wkiE7z216H",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Support Request Evaluation in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Research in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3399,13 +3400,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "IfXLgw4wF8",
               "skill_display_name": "How-to Guides in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Types of Technical Content in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3434,9 +3435,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "PuzrwoSUCV",
               "skill_display_name": "User Goals in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3451,9 +3452,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "PuzrwoSUCV",
               "skill_display_name": "Developer Journey in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3468,13 +3469,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "PuzrwoSUCV",
               "skill_display_name": "Docs Structure in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Developer Docs in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3503,9 +3504,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "40G625ZRVv",
               "skill_display_name": "Docs Generation Tools in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3520,13 +3521,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "40G625ZRVv",
               "skill_display_name": "API Definitions in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "API Reference in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3555,9 +3556,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "qRjy6v7N3D",
               "skill_display_name": "Troubleshooting in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3572,9 +3573,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "qRjy6v7N3D",
               "skill_display_name": "Developer Support in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3589,13 +3590,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "qRjy6v7N3D",
               "skill_display_name": "Platform Support in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Help Content in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3624,9 +3625,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "gC0WvQChjq",
               "skill_display_name": "Short-tail Keywords in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3641,9 +3642,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "gC0WvQChjq",
               "skill_display_name": "Long-Tail Keywords in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3658,13 +3659,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "gC0WvQChjq",
               "skill_display_name": "SEO Keywords in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Technical Content Marketing in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3693,9 +3694,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Backlinking in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3710,9 +3711,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Link Shorteners / Tracking in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3727,9 +3728,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Platform Tracking and Metrics in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3744,13 +3745,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "wkiE7z216H",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Conversion Tracking in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content SEO in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3779,9 +3780,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "RRP91OonJo",
               "skill_display_name": "Pillar Content in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3796,9 +3797,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "RRP91OonJo",
               "skill_display_name": "Awareness Blog Posts in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3813,13 +3814,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "RRP91OonJo",
               "skill_display_name": "Research Reports in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Top-funnel Content in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3848,9 +3849,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "Comparative Posts in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3865,9 +3866,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "Generic Gated Content in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3882,9 +3883,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "White-papers in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -3899,13 +3900,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "wkiE7z216H",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "eBook in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Mid-funnel Content in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3934,13 +3935,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "pnR4qaaR2h",
               "skill_display_name": "Tutorials in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Bottom-funnel Content in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3957,7 +3958,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Release Notes / Product Announcements in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3974,7 +3975,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Customer Case-Studies in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -3991,7 +3992,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Technical Website Copy in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -4008,7 +4009,7 @@
           ],
           "skill_order_in_track": 18,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Optimization in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -4037,13 +4038,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "toBuc2aTDD",
               "skill_display_name": "Content Aging & Timelines in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Analysis in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -4072,13 +4073,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "04EHF3iIYs",
               "skill_display_name": "OpenGraph Data in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Frequently Asked Questions in Technical Writer",
           "track_id": "wkiE7z216H"
         },
@@ -4107,9 +4108,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "wkiE7z216H",
               "parent_id": "n0IlASCAyT",
               "skill_display_name": "Canonical Link in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -4124,9 +4125,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "wkiE7z216H",
               "parent_id": "n0IlASCAyT",
               "skill_display_name": "Content Distribution Channels in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             },
             {
@@ -4141,13 +4142,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "wkiE7z216H",
               "parent_id": "n0IlASCAyT",
               "skill_display_name": "Content Distribution Amplification Strategies in Technical Writer",
-              "track_id": "wkiE7z216H",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Distribution in Technical Writer",
           "track_id": "wkiE7z216H"
         }

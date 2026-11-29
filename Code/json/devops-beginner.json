@@ -1,5 +1,6 @@
 {
   "track_id": "vIzTfahyNh",
+  "track_slug": "devops-beginner",
   "track_name": "DevOps Beginner",
   "skills": [
     {
@@ -84,9 +85,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "vIzTfahyNh",
           "parent_id": "Lw2j8dvour",
           "skill_display_name": "Python in DevOps Beginner",
-          "track_id": "vIzTfahyNh",
           "sub_skills": []
         },
         {
@@ -121,9 +122,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "vIzTfahyNh",
           "parent_id": "Lw2j8dvour",
           "skill_display_name": "Go in DevOps Beginner",
-          "track_id": "vIzTfahyNh",
           "sub_skills": []
         }
       ],
@@ -498,7 +499,7 @@
   "frameworks": [],
   "related_topics": [
     {
-      "related_id": "Myuzzy486c",
+      "related_id": "linux",
       "related_name": "Linux",
       "source_roadmap": "linux",
       "skills": [
@@ -562,9 +563,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "Basic Commands in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -589,9 +590,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "Directory Hierarchy Overview in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -616,9 +617,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "Moving Files / Directories in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -643,9 +644,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "Creating & Deleting Files / Dirs in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -680,9 +681,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "Vim in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -707,9 +708,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "stdout / stdin / stderr in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -729,9 +730,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "cut in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -751,9 +752,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "paste in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -778,9 +779,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "sort in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -800,9 +801,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "tr in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -822,9 +823,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "head in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -849,9 +850,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "tail in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -876,9 +877,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "join in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -898,9 +899,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "split in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -930,9 +931,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "pipe in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -952,9 +953,9 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "tee in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -979,9 +980,9 @@
                 }
               ],
               "skill_order_in_parent": 17,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "nl in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1006,9 +1007,9 @@
                 }
               ],
               "skill_order_in_parent": 18,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "wc in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1028,9 +1029,9 @@
                 }
               ],
               "skill_order_in_parent": 19,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "expand in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1055,9 +1056,9 @@
                 }
               ],
               "skill_order_in_parent": 20,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "unexpand in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1082,9 +1083,9 @@
                 }
               ],
               "skill_order_in_parent": 21,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "uniq in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1109,9 +1110,9 @@
                 }
               ],
               "skill_order_in_parent": 22,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "grep in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1141,13 +1142,13 @@
                 }
               ],
               "skill_order_in_parent": 23,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Ri0EOE5t4d",
               "skill_display_name": "awk in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Navigation Basics in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -1206,13 +1207,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "N4XGQbiuIz",
               "skill_display_name": "Nano in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Editing Files in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -1256,9 +1257,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3BKcIQcATe",
               "skill_display_name": "Command Path in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1283,9 +1284,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3BKcIQcATe",
               "skill_display_name": "Environment Variables in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1315,9 +1316,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3BKcIQcATe",
               "skill_display_name": "Command Help in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1337,9 +1338,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3BKcIQcATe",
               "skill_display_name": "Redirects in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1364,13 +1365,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3BKcIQcATe",
               "skill_display_name": "Super User in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Shell and Other Basics in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -1434,9 +1435,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ZHpoCYhEzT",
               "skill_display_name": "File Permissions in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1451,9 +1452,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ZHpoCYhEzT",
               "skill_display_name": "Archiving and Compressing in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1483,9 +1484,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ZHpoCYhEzT",
               "skill_display_name": "Copying and Renaming in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1510,13 +1511,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ZHpoCYhEzT",
               "skill_display_name": "Soft Links / Hard Links in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Working with Files in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -1548,7 +1549,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Text Processing in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -1597,9 +1598,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Uptime and Load in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1619,9 +1620,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Authentication Logs in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1646,9 +1647,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Services Running in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1668,9 +1669,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Available Memory / Disk in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1690,9 +1691,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Inodes in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1717,9 +1718,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Filesystems in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1744,9 +1745,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Mounts in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1766,9 +1767,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "LVM in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1788,9 +1789,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Adding Disks in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1810,13 +1811,13 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "vIzTfahyNh",
               "parent_id": "nnox4l92qQ",
               "skill_display_name": "Swap in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Server Review in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -1855,9 +1856,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1kCLjrhpSN",
               "skill_display_name": "Background / Foreground Processes in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1882,9 +1883,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1kCLjrhpSN",
               "skill_display_name": "Listing / Finding Processes in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1904,9 +1905,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1kCLjrhpSN",
               "skill_display_name": "Process Signals in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1926,9 +1927,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1kCLjrhpSN",
               "skill_display_name": "Killing Processes in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1948,9 +1949,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1kCLjrhpSN",
               "skill_display_name": "Process Priorities in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -1975,13 +1976,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1kCLjrhpSN",
               "skill_display_name": "Process Forking in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Process Management in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -2030,9 +2031,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "uAJgb5O6H6",
               "skill_display_name": "Create / Delete / Update in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2062,9 +2063,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "uAJgb5O6H6",
               "skill_display_name": "Users and Groups in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2094,13 +2095,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "uAJgb5O6H6",
               "skill_display_name": "Managing Permissions in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "User Management in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -2144,9 +2145,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1tQhrF5xwp",
               "skill_display_name": "Creating New Services in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2166,9 +2167,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1tQhrF5xwp",
               "skill_display_name": "Checking Service Logs in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2193,9 +2194,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1tQhrF5xwp",
               "skill_display_name": "Starting / Stopping Services in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2210,13 +2211,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1tQhrF5xwp",
               "skill_display_name": "Checking Service Status in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Service Management (systemd) in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -2280,9 +2281,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Package Repositories in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2302,9 +2303,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Snap in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2339,9 +2340,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Finding & Installing Packages in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2366,9 +2367,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Listing Installed Packages in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2383,9 +2384,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Install / Remove / Upgrade Packages in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2405,9 +2406,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Literals in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2432,9 +2433,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Variables in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2454,9 +2455,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Loops in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2476,13 +2477,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mRgmTA1Mf8",
               "skill_display_name": "Conditionals in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Package Management in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -2509,7 +2510,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Disks and Filesystems in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -2558,9 +2559,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1EHsL8kfhf",
               "skill_display_name": "Logs in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2590,13 +2591,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "1EHsL8kfhf",
               "skill_display_name": "Boot Loaders in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Booting Linux in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -2645,9 +2646,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "TCP/IP Stack in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2672,9 +2673,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "Subnetting in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2704,9 +2705,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "Ethernet & arp/rarp in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2726,9 +2727,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "DHCP in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2748,9 +2749,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "IP Routing in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2780,9 +2781,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "DNS Resolution in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2802,9 +2803,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "Netfilter in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2829,9 +2830,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "SSH in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2861,9 +2862,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "File Transfer in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2888,9 +2889,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "ulimits in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2915,9 +2916,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "cgroups in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -2942,13 +2943,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Y9xcM3PsMq",
               "skill_display_name": "Container Runtime in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Networking in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -3002,9 +3003,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "cP7K6oUkZL",
               "skill_display_name": "Debugging in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3024,13 +3025,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "cP7K6oUkZL",
               "skill_display_name": "ping in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Shell Programming in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -3074,9 +3075,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "PtpHYUFnqS",
               "skill_display_name": "ICMP in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3096,9 +3097,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "PtpHYUFnqS",
               "skill_display_name": "traceroute in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3118,9 +3119,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "PtpHYUFnqS",
               "skill_display_name": "netstat in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3145,13 +3146,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "PtpHYUFnqS",
               "skill_display_name": "Packet Analysis in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Troubleshooting in Linux",
           "track_id": "vIzTfahyNh"
         },
@@ -3210,20 +3211,20 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "rTYYWae0Xj",
               "skill_display_name": "Docker in Linux",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "Myuzzy486c",
+          "parent_id": "linux",
           "skill_display_name": "Containerization in Linux",
           "track_id": "vIzTfahyNh"
         }
       ]
     },
     {
-      "related_id": "s5P08Jg7sf",
+      "related_id": "shell-bash",
       "related_name": "Shell / Bash",
       "source_roadmap": "shell-bash",
       "skills": [
@@ -3282,9 +3283,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "WJbtSBCcOb",
               "skill_display_name": "What is Bash? in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3314,9 +3315,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "WJbtSBCcOb",
               "skill_display_name": "What is scripting? in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3341,13 +3342,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "WJbtSBCcOb",
               "skill_display_name": "CLI vs GUI in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Introduction in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -3391,9 +3392,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "dash in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3418,9 +3419,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "zsh in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3440,9 +3441,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "tcsh in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3462,9 +3463,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "cmd in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3489,9 +3490,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "stdin, stdout, stderr in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3516,9 +3517,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "Output redirection in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3538,9 +3539,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "Input redirection in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3555,9 +3556,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "Error redirection in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3582,9 +3583,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "Pipes in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3609,9 +3610,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "Command substitution in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3641,13 +3642,13 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "vIzTfahyNh",
               "parent_id": "HlnZAA4hbi",
               "skill_display_name": "Process substitution in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Popular Shells in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -3669,7 +3670,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Setting Up Bash in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -3713,9 +3714,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "bash in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3745,9 +3746,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "fish in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3767,9 +3768,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "ksh in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3799,9 +3800,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "PowerShell in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3826,9 +3827,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "pwd in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3848,9 +3849,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "ls in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3870,9 +3871,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "cd in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3892,9 +3893,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "echo in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3914,9 +3915,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "mkdir in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3936,9 +3937,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "touch in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3958,9 +3959,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "rm in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -3980,9 +3981,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "rmdir in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4002,9 +4003,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "mv in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4024,9 +4025,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "cp in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4046,9 +4047,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "cat in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4068,9 +4069,9 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "find in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4105,13 +4106,13 @@
                 }
               ],
               "skill_order_in_parent": 17,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5CL2hVI28d",
               "skill_display_name": "Navigate between dirs in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Files & Directories in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4128,7 +4129,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Tab Completion in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4150,7 +4151,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Repeat Commands in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4177,7 +4178,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Help Commands in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4199,7 +4200,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Bash Alias in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4226,7 +4227,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Stop Execution in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4258,7 +4259,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Redirects & Pipelines in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4291,9 +4292,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "XPtuSM0QBJ",
               "skill_display_name": "grep in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4323,9 +4324,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "XPtuSM0QBJ",
               "skill_display_name": "less, more in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4350,9 +4351,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "XPtuSM0QBJ",
               "skill_display_name": "head, tail in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4372,13 +4373,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "XPtuSM0QBJ",
               "skill_display_name": "find in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "View & Search in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4416,9 +4417,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6koZe7w56c",
               "skill_display_name": "cut, paste in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4448,9 +4449,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6koZe7w56c",
               "skill_display_name": "join, split in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4470,9 +4471,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6koZe7w56c",
               "skill_display_name": "tr in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4497,9 +4498,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6koZe7w56c",
               "skill_display_name": "sed in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4524,13 +4525,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6koZe7w56c",
               "skill_display_name": "awk in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Text Transform in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4558,9 +4559,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DV7SG7PbCV",
               "skill_display_name": "wc in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4580,9 +4581,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DV7SG7PbCV",
               "skill_display_name": "sort in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4602,9 +4603,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DV7SG7PbCV",
               "skill_display_name": "uniq in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4624,13 +4625,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DV7SG7PbCV",
               "skill_display_name": "nl in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Analysis in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4647,9 +4648,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "SD3p8LfeGF",
               "skill_display_name": "* in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4658,9 +4659,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "SD3p8LfeGF",
               "skill_display_name": "? in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4669,9 +4670,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "SD3p8LfeGF",
               "skill_display_name": "[...] in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4680,13 +4681,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "SD3p8LfeGF",
               "skill_display_name": "{...} in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Wildcards in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4725,9 +4726,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Nano in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4762,9 +4763,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Vim in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4789,9 +4790,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Emacs in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4811,9 +4812,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Vi in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4833,9 +4834,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Strings in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4850,9 +4851,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Numeric in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -4877,13 +4878,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7VXXgwUTXp",
               "skill_display_name": "Arrays in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Text Editors in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4915,7 +4916,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Basic Editor Ops. in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4942,7 +4943,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Bash Script Anatomy in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -4986,9 +4987,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4soXhQPMDm",
               "skill_display_name": "Direct Execution in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5008,9 +5009,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4soXhQPMDm",
               "skill_display_name": "Running with Bash in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5030,9 +5031,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4soXhQPMDm",
               "skill_display_name": "Running with Source in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5057,9 +5058,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4soXhQPMDm",
               "skill_display_name": "Read user input in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5084,9 +5085,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4soXhQPMDm",
               "skill_display_name": "printf formatting in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5111,13 +5112,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4soXhQPMDm",
               "skill_display_name": "Here documents in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Running Shell Scripts in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5150,9 +5151,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Cy57m5UqcO",
               "skill_display_name": "Environment vs Shell vars. in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5182,9 +5183,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Cy57m5UqcO",
               "skill_display_name": "Create, Print, Modify in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5209,9 +5210,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Cy57m5UqcO",
               "skill_display_name": "Variable Scopes in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5236,9 +5237,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Cy57m5UqcO",
               "skill_display_name": "Special variables in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5258,13 +5259,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Cy57m5UqcO",
               "skill_display_name": "Variables best practices in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Variables in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5308,13 +5309,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "Bv3ODHCgph",
               "skill_display_name": "Associative Arrays in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Bash Data Types in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5358,9 +5359,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4f6MqZfADb",
               "skill_display_name": "$1, $2, $3 in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5380,9 +5381,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4f6MqZfADb",
               "skill_display_name": "$0 in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5391,9 +5392,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4f6MqZfADb",
               "skill_display_name": "$@ in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5402,9 +5403,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4f6MqZfADb",
               "skill_display_name": "$* in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5413,9 +5414,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4f6MqZfADb",
               "skill_display_name": "$# in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5430,13 +5431,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4f6MqZfADb",
               "skill_display_name": "shift in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Comments in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5480,9 +5481,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "MU26loPmLZ",
               "skill_display_name": "Arithmetic in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5512,9 +5513,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "MU26loPmLZ",
               "skill_display_name": "Comparison in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5534,9 +5535,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "MU26loPmLZ",
               "skill_display_name": "String operators in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5556,9 +5557,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "MU26loPmLZ",
               "skill_display_name": "Logical in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5583,13 +5584,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "MU26loPmLZ",
               "skill_display_name": "File test in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Bash Operators in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5623,13 +5624,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "PIROGH3iqo",
               "skill_display_name": "Here strings in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Input/Output in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5662,9 +5663,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "9GrfOBOcS0",
               "skill_display_name": "Arithmetic expansion in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5684,9 +5685,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "9GrfOBOcS0",
               "skill_display_name": "expr in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5711,9 +5712,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "9GrfOBOcS0",
               "skill_display_name": "bc in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5738,9 +5739,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "9GrfOBOcS0",
               "skill_display_name": "let in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5765,13 +5766,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "9GrfOBOcS0",
               "skill_display_name": "awk in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Working with Numerics in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5798,7 +5799,7 @@
           ],
           "skill_order_in_track": 25,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Script Arguments in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5821,9 +5822,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ka9kfX2Mrn",
               "skill_display_name": "$? in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5838,9 +5839,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ka9kfX2Mrn",
               "skill_display_name": "exit in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5855,9 +5856,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ka9kfX2Mrn",
               "skill_display_name": "Success vs failure in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5882,9 +5883,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ka9kfX2Mrn",
               "skill_display_name": "for in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5909,9 +5910,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ka9kfX2Mrn",
               "skill_display_name": "while in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -5931,13 +5932,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ka9kfX2Mrn",
               "skill_display_name": "until in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Exit Codes in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -5976,9 +5977,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "rhPt3F2KIQ",
               "skill_display_name": "String length in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6003,9 +6004,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "rhPt3F2KIQ",
               "skill_display_name": "Substring extraction in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6030,9 +6031,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "rhPt3F2KIQ",
               "skill_display_name": "Pattern replacement in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6057,9 +6058,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "rhPt3F2KIQ",
               "skill_display_name": "Case conversion in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6084,13 +6085,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "rhPt3F2KIQ",
               "skill_display_name": "Function Scopes in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "String Manipulation in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6129,9 +6130,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3IqLOTCpRc",
               "skill_display_name": "rwx in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6151,9 +6152,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3IqLOTCpRc",
               "skill_display_name": "chmod in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6173,9 +6174,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3IqLOTCpRc",
               "skill_display_name": "chown in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6195,13 +6196,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3IqLOTCpRc",
               "skill_display_name": "chgrp in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "File Permissions in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6245,9 +6246,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ofJhY7mmJZ",
               "skill_display_name": "if in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6272,13 +6273,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ofJhY7mmJZ",
               "skill_display_name": "case in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Conditionals in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6322,9 +6323,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "QaZfDLm5KJ",
               "skill_display_name": "break, continue in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6354,9 +6355,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "QaZfDLm5KJ",
               "skill_display_name": "set -x in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6371,9 +6372,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "QaZfDLm5KJ",
               "skill_display_name": "bash -n in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6403,13 +6404,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "QaZfDLm5KJ",
               "skill_display_name": "shellcheck in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Loops in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6453,13 +6454,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "pDpbcVet2R",
               "skill_display_name": "Recursive Functions in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Functions in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6493,13 +6494,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "lJujb9wjd7",
               "skill_display_name": "Bash Debug in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Debugging in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6548,9 +6549,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "OzIHsmw85N",
               "skill_display_name": "set -e in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6575,9 +6576,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "OzIHsmw85N",
               "skill_display_name": "set -o in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6592,9 +6593,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "OzIHsmw85N",
               "skill_display_name": "set -u in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6619,9 +6620,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "OzIHsmw85N",
               "skill_display_name": "trap in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6641,13 +6642,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "OzIHsmw85N",
               "skill_display_name": "Error logging in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Error Handling in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6701,9 +6702,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mtLwIWw12M",
               "skill_display_name": "Basic regex syntax in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6718,13 +6719,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "mtLwIWw12M",
               "skill_display_name": "Extended regex in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Regular Expressions in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -6778,9 +6779,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "jobs in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6810,9 +6811,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "nohup in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6842,9 +6843,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "fg, bg in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6874,9 +6875,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "disown in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6901,9 +6902,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "Process substitution in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6928,9 +6929,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "apt in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6955,9 +6956,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "brew in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6977,9 +6978,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "yum in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -6999,13 +7000,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "vIzTfahyNh",
               "parent_id": "wwjHtRmvIQ",
               "skill_display_name": "dnf in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Process Management in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -7043,9 +7044,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "ping in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7075,9 +7076,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "curl in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7102,9 +7103,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "wget in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7134,9 +7135,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "ssh in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7161,9 +7162,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "scp in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7193,9 +7194,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "rsync in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7225,9 +7226,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "netstat, ss in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7257,13 +7258,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "vIzTfahyNh",
               "parent_id": "ahU0Qmafai",
               "skill_display_name": "ifconfig, ip in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Networking in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -7301,9 +7302,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vElggX4fPn",
               "skill_display_name": "ps in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7333,9 +7334,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vElggX4fPn",
               "skill_display_name": "top, htop in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7360,9 +7361,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vElggX4fPn",
               "skill_display_name": "free in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7387,9 +7388,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vElggX4fPn",
               "skill_display_name": "df, du in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7414,9 +7415,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vElggX4fPn",
               "skill_display_name": "uptime in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7446,13 +7447,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vElggX4fPn",
               "skill_display_name": "iostat, vmstat in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "System Monitoring in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -7469,7 +7470,7 @@
           ],
           "skill_order_in_track": 38,
           "sub_skills": [],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Package Management in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -7507,9 +7508,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "JKjShJpLiQ",
               "skill_display_name": "tar in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7534,9 +7535,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "JKjShJpLiQ",
               "skill_display_name": "zip, unzip in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7561,9 +7562,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "JKjShJpLiQ",
               "skill_display_name": "gzip, gunzip in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7588,13 +7589,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "JKjShJpLiQ",
               "skill_display_name": "bzip2, xz in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "File Compression in Shell / Bash",
           "track_id": "vIzTfahyNh"
         },
@@ -7627,9 +7628,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "urFJvymnyG",
               "skill_display_name": "cron, crontab in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7654,9 +7655,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "urFJvymnyG",
               "skill_display_name": "at in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7681,20 +7682,20 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "urFJvymnyG",
               "skill_display_name": "systemd timers in Shell / Bash",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "s5P08Jg7sf",
+          "parent_id": "shell-bash",
           "skill_display_name": "Task Schedulling in Shell / Bash",
           "track_id": "vIzTfahyNh"
         }
       ]
     },
     {
-      "related_id": "RDwJlOboJv",
+      "related_id": "git-github-beginner",
       "related_name": "Git & GitHub Beginner",
       "source_roadmap": "git-github-beginner",
       "skills": [
@@ -7731,7 +7732,7 @@
           ],
           "skill_order_in_track": 1,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn the Basics in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -7748,9 +7749,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
-              "parent_id": "EasP5METJ2",
-              "skill_display_name": "git init : initializing repositories in Git & GitHub Beginner",
               "track_id": "vIzTfahyNh",
+              "parent_id": "EasP5METJ2",
+              "skill_display_name": "git init :  initializing repositories in Git & GitHub Beginner",
               "sub_skills": []
             },
             {
@@ -7759,9 +7760,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "git add : adding changes to staging in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7770,9 +7771,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "git commit : committing changes in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7781,9 +7782,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "git reset : unstaging changes in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7792,9 +7793,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "EasP5METJ2",
               "skill_display_name": ".gitignore file usage in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7803,13 +7804,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "EasP5METJ2",
               "skill_display_name": "Creating and Merging Branches in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn the basic git commands in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -7846,7 +7847,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Basic Git Usage in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -7863,9 +7864,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4RHbWnQQjT",
               "skill_display_name": "Creating private / public repositories in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7874,13 +7875,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "4RHbWnQQjT",
               "skill_display_name": "Adding remote and pushing changes in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Using Git with GitHub in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -7897,9 +7898,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Hard reset and reverting changes in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7908,9 +7909,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Rebase vs Merge vs Squash in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7919,9 +7920,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Stashing and applying stashes in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7930,13 +7931,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "5cTJfiETqg",
               "skill_display_name": "Cherry picking commits in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn additional git functionalities in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -7953,9 +7954,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "qbicOcv9Sz",
               "skill_display_name": "Learn about GitHub Actions in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7964,9 +7965,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "qbicOcv9Sz",
               "skill_display_name": "Install and use GitHub CLI in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -7975,13 +7976,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "qbicOcv9Sz",
               "skill_display_name": "Learn about Markdown in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn more GitHub topics in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -7998,9 +7999,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "What is Git and why should you use it? in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8009,9 +8010,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "What are Version Control Systems? in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8020,9 +8021,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "Install Git locally in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8031,13 +8032,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "vZ7QFQXOkS",
               "skill_display_name": "Create a GitHub account in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn the \"What\" and Why\" in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -8054,9 +8055,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn about forking repositories in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8065,9 +8066,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn about cloning repositories in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8076,9 +8077,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Creating Pull Requests in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8087,9 +8088,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Pulling and pushing changes in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8098,9 +8099,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn to resolve merge conflicts in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8109,13 +8110,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DwCjfizHcA",
               "skill_display_name": "Learn the most common OSS licences in Git & GitHub Beginner",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Learn to work with others in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -8142,7 +8143,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "Collaboration in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -8174,7 +8175,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "More Git in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         },
@@ -8191,14 +8192,14 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "RDwJlOboJv",
+          "parent_id": "git-github-beginner",
           "skill_display_name": "More GitHub in Git & GitHub Beginner",
           "track_id": "vIzTfahyNh"
         }
       ]
     },
     {
-      "related_id": "44kjUTTty4",
+      "related_id": "docker",
       "related_name": "Docker",
       "source_roadmap": "docker",
       "skills": [
@@ -8242,9 +8243,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "What are Containers? in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8259,9 +8260,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "Why do we need Containers? in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8286,9 +8287,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "Bare Metal vs VMs vs Containers in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8308,9 +8309,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "Docker and OCI in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8335,13 +8336,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sZVdEYG3Ey",
               "skill_display_name": "cgroups in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Introduction in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -8358,7 +8359,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Basics of Docker in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -8402,9 +8403,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7nIwoMRdGL",
               "skill_display_name": "Namespaces in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8434,13 +8435,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "7nIwoMRdGL",
               "skill_display_name": "Union Filesystems in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Underlying Technologies in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -8473,9 +8474,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Package Managers in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8500,9 +8501,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Users / Groups Permissions in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8527,9 +8528,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Shell Commands in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8554,9 +8555,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Shell Scripting in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8586,9 +8587,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Programming Languages in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8623,13 +8624,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "vIzTfahyNh",
               "parent_id": "3ZtZaEsms9",
               "skill_display_name": "Application Architecture in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Linux Fundamentals in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -8673,9 +8674,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "pgxnASU6CE",
               "skill_display_name": "Docker Desktop (Win/Mac/Linux) in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8700,13 +8701,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "pgxnASU6CE",
               "skill_display_name": "Docker Engine ( Linux ) in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Installation / Setup in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -8765,9 +8766,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Dockerfiles in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8792,9 +8793,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Efficient Layer Caching in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8819,9 +8820,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Image Size and Security in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8841,9 +8842,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Images in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8863,13 +8864,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "vIzTfahyNh",
               "parent_id": "sQv6YUxN0c",
               "skill_display_name": "Volumes in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Building Container Images in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -8933,9 +8934,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6CL5gm4FMi",
               "skill_display_name": "Dockerhub in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8970,9 +8971,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6CL5gm4FMi",
               "skill_display_name": "Others (ghcr, ecr, gcr, acr, etc) in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -8997,13 +8998,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "6CL5gm4FMi",
               "skill_display_name": "Image Tagging Best Practices in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Container Registries in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9062,9 +9063,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "docker compose in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9084,9 +9085,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "docker run in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9116,9 +9117,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "Image Security in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9143,13 +9144,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "q6ynNtzXSN",
               "skill_display_name": "Runtime Security in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Running Containers in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9188,9 +9189,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Ephemeral Container Filesystem in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9215,9 +9216,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Volume Mounts in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9232,9 +9233,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Bind Mounts in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9254,13 +9255,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "FYwh1J9vfX",
               "skill_display_name": "Runtime Configuration Options in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Data Persistence in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9299,9 +9300,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "M3LAEyWWpr",
               "skill_display_name": "Databases in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9326,13 +9327,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "M3LAEyWWpr",
               "skill_display_name": "Command Line Utilities in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Using 3rd Party Container Images in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9371,9 +9372,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "tyqKZ0vtPb",
               "skill_display_name": "Nomad in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9388,9 +9389,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "tyqKZ0vtPb",
               "skill_display_name": "Docker Swarm in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9410,13 +9411,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "tyqKZ0vtPb",
               "skill_display_name": "Kubernetes in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Container Security in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9455,9 +9456,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DbTnESIGjz",
               "skill_display_name": "Containers in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9487,13 +9488,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "DbTnESIGjz",
               "skill_display_name": "Networks in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Docker CLI in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9504,7 +9505,7 @@
           "rsc": [],
           "skill_order_in_track": 13,
           "sub_skills": [],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Networking in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9538,9 +9539,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Hot Reloading in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9560,9 +9561,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "vIzTfahyNh",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Debuggers in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9577,9 +9578,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "vIzTfahyNh",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Tests in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             },
             {
@@ -9594,13 +9595,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "vIzTfahyNh",
               "parent_id": "batkTyF5m0",
               "skill_display_name": "Continuous Integration in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Developer Experience in Docker",
           "track_id": "vIzTfahyNh"
         },
@@ -9654,13 +9655,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "vIzTfahyNh",
               "parent_id": "lMHFc78Ojb",
               "skill_display_name": "PaaS Options in Docker",
-              "track_id": "vIzTfahyNh",
               "sub_skills": []
             }
           ],
-          "parent_id": "44kjUTTty4",
+          "parent_id": "docker",
           "skill_display_name": "Deploying Containers in Docker",
           "track_id": "vIzTfahyNh"
         }

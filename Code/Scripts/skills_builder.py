@@ -921,14 +921,9 @@ def sub_skill_priority(label):
 
 
 def sort_sub_skills(members, edges=(), stats=None):
-    seen_labels = set()
-    unique_members = []
-    for member in members:
-        label = node_label(member).lower()
-        if label and label not in seen_labels:
-            seen_labels.add(label)
-            unique_members.append(member)
-
+    # Keep same-label members: distinct roadmap nodes can carry different IDs,
+    # descriptions, or resources. The later composite-key merge handles true duplicates.
+    unique_members = list(members)
     item_for_node = {member["_adj"]: member["id"] for member in unique_members}
     dependencies = set()
     for edge in edges:
@@ -1021,9 +1016,15 @@ def extract_framework_content(framework, roadmaps_dir, json_dir):
     if not candidates:
         return []
 
-    # Some roadmaps contain duplicate nodes for the same topic. Keep the richest
-    # description and merge their unique links instead of duplicating the topic.
+    # Some roadmaps contain duplicate nodes for the same topic. Keep one topic
+    # record, but retain every distinct description and resource from those nodes.
     best = max(candidates, key=lambda item: (len(item.get("skill_content") or ""), len(item.get("rsc", []))))
+    descriptions, seen_descriptions = [], set()
+    for candidate in candidates:
+        description = candidate.get("skill_content")
+        if description and description not in seen_descriptions:
+            seen_descriptions.add(description)
+            descriptions.append(description)
     resources, seen = [], set()
     for candidate in candidates:
         for resource in candidate.get("rsc", []):
@@ -1031,14 +1032,17 @@ def extract_framework_content(framework, roadmaps_dir, json_dir):
             if marker not in seen:
                 seen.add(marker)
                 resources.append(resource)
-    return [{
+    skill = {
         "skill_id": best["skill_id"],
         "skill_name": framework["framework_name"],
         "skill_content": best.get("skill_content"),
         "rsc": resources,
         "skill_order_in_track": 1,
         "sub_skills": [],
-    }]
+    }
+    if len(descriptions) > 1:
+        skill["skill_content_variants"] = descriptions
+    return [skill]
 
 def build_track(slug, roadmaps_dir, json_dir, embed_frameworks=True, visited=None, skill_context=None, contextualize_containers=False):
     """Builds an ordered track with skills, sub-skills, and embedded frameworks."""

@@ -1,5 +1,6 @@
 {
   "track_id": "0m0o9MiLZj",
+  "track_slug": "ios",
   "track_name": "iOS Developer",
   "skills": [
     {
@@ -94,9 +95,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "2zpsqruwKV",
           "skill_display_name": "Basic Interfaces in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -121,9 +122,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "2zpsqruwKV",
           "skill_display_name": "History and Why Swift? in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -143,9 +144,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "2zpsqruwKV",
           "skill_display_name": "Benefits over Objective-C in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -165,9 +166,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "2zpsqruwKV",
           "skill_display_name": "Swift Basics in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -182,9 +183,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "2zpsqruwKV",
           "skill_display_name": "Storyboards in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -222,9 +223,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MnzQb6RF5J",
           "skill_display_name": "Interoperability with Swift in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -239,9 +240,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MnzQb6RF5J",
           "skill_display_name": "Objective-C Basics in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -279,9 +280,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GgGIlzPQty",
           "skill_display_name": "OOP in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -301,9 +302,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GgGIlzPQty",
           "skill_display_name": "Functional Programming in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -333,9 +334,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GgGIlzPQty",
           "skill_display_name": "Memory Management in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -355,9 +356,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GgGIlzPQty",
           "skill_display_name": "ViewController Lifecycle in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -382,9 +383,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GgGIlzPQty",
           "skill_display_name": "Error Handling in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -399,9 +400,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GgGIlzPQty",
           "skill_display_name": "Concurrency (GCD, async/await) in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -459,9 +460,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Declarative Syntax in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -491,9 +492,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Git in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -518,15 +519,15 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "GitHub in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
           "skill_id": "OeJa46d75l",
           "skill_name": "Components",
-          "skill_content": "UIKit components are the built-in UI controls the framework provides, including UIButton, UILabel, UITextField, UISwitch, UISlider, UIImageView, and UITableView. Each component is a UIView subclass and can be customized through properties, subclassing, or delegation.",
+          "skill_content": "UIKit components are the built-in UI controls the framework provides, including UIButton, UILabel, UITextField, UISwitch, UISlider, UIImageView, and UITableView. Each component is a UIView subclass and can be customized through properties, subclassing, or delegation.\n\n---\n\nComponents are built by composing primitive views like Text, Image, and Button, along with container views such as VStack and HStack. They can accept parameters for customization and use `@State` and `@Binding` for internal state management and data flow. SwiftUI's modifiers allow for styling and behavior adjustments. Components can be extracted into separate files for reusability across the app. This approach encourages a modular design, improving code organization and maintainability.",
           "rsc": [
             {
               "title": "UIKit Component Styling",
@@ -537,13 +538,36 @@
               "title": "Customizable UI Components on iOS Using UIKit",
               "url": "https://pspdfkit.com/blog/2023/customizable-ui-components/",
               "content": null
+            },
+            {
+              "title": "Building Reusable SwiftUI Components",
+              "url": "https://peterfriese.github.io/Building-SwiftUI-Components-Tutorial/tutorials/tutorial-table-of-contents/",
+              "content": null
+            },
+            {
+              "title": "SwiftUI Components",
+              "url": "https://designcode.io/swiftui-handbook-components",
+              "content": null
+            },
+            {
+              "title": "Building SwiftUI Components",
+              "url": "https://www.youtube.com/playlist?list=PLsnLd2esiGRTfzn8pq4ZMYyDsL8GEMZO8",
+              "content": null
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Components in iOS Developer",
-          "track_id": "0m0o9MiLZj",
-          "sub_skills": []
+          "sub_skills": [],
+          "skill_content_variants": [
+            "UIKit components are the built-in UI controls the framework provides, including UIButton, UILabel, UITextField, UISwitch, UISlider, UIImageView, and UITableView. Each component is a UIView subclass and can be customized through properties, subclassing, or delegation.",
+            "Components are built by composing primitive views like Text, Image, and Button, along with container views such as VStack and HStack. They can accept parameters for customization and use `@State` and `@Binding` for internal state management and data flow. SwiftUI's modifiers allow for styling and behavior adjustments. Components can be extracted into separate files for reusability across the app. This approach encourages a modular design, improving code organization and maintainability."
+          ],
+          "skill_order_in_parent_variants": [
+            4,
+            10
+          ]
         },
         {
           "skill_id": "CFbHpPI7rw",
@@ -562,9 +586,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Installing in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -589,9 +613,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Views in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -611,9 +635,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Preferences in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -633,9 +657,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "View Controllers in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -655,9 +679,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "New Project in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -686,10 +710,10 @@
               "content": null
             }
           ],
-          "skill_order_in_parent": 10,
+          "skill_order_in_parent": 11,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "State Management in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -718,10 +742,10 @@
               "content": null
             }
           ],
-          "skill_order_in_parent": 11,
+          "skill_order_in_parent": 12,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Data binding in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -769,9 +793,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Interface overview in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -786,9 +810,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Toolbar in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -803,9 +827,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Navigators in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -830,9 +854,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Editors in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -857,9 +881,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Project Files in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -874,9 +898,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Groups in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -901,9 +925,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Breakpoints in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -923,9 +947,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Debug Navigator in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -950,9 +974,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Stepping in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -977,9 +1001,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Interface Builder in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -994,9 +1018,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "IBOutlets in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1016,9 +1040,9 @@
             }
           ],
           "skill_order_in_parent": 12,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "IBActions in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1033,9 +1057,9 @@
             }
           ],
           "skill_order_in_parent": 13,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "MSKSIhKxgt",
           "skill_display_name": "Auto layout in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -1088,9 +1112,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "User Interactions in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1115,9 +1139,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Views, View Controllers in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1142,9 +1166,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Xibs in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1164,9 +1188,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Navigation Controllers, Segues in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1181,9 +1205,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Navigation in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1198,9 +1222,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Navigation Stacks in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1220,9 +1244,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "View Transitions in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1247,9 +1271,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Pushing Presenting in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1274,9 +1298,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Modals and Navigation in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1296,9 +1320,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Combine in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1323,9 +1347,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Publishers / Subscribers in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1350,9 +1374,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Operators & Pipelines in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1377,9 +1401,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Combine and MVVM in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1404,9 +1428,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "RxSwift in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1431,9 +1455,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Observables & observers in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1458,9 +1482,9 @@
             }
           ],
           "skill_order_in_parent": 12,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Subjects in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1480,9 +1504,9 @@
             }
           ],
           "skill_order_in_parent": 13,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Operators in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1507,9 +1531,9 @@
             }
           ],
           "skill_order_in_parent": 14,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "Schedulers in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1534,9 +1558,9 @@
             }
           ],
           "skill_order_in_parent": 15,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Z8nzdPQTTc",
           "skill_display_name": "RxSwift with MVVM in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -1598,9 +1622,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "Building Interfaces in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1620,9 +1644,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "Navigation Stacks in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1652,9 +1676,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "Views and Modifiers in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1669,9 +1693,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "Navigation View in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1701,9 +1725,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "Navigation in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1728,9 +1752,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "NavigationLink in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1750,9 +1774,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "View Transitions in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1782,9 +1806,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "PBPXq88oVB",
           "skill_display_name": "Presenting / Dismissing views in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -1836,9 +1860,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "2J5lrnijKe",
           "skill_display_name": "HIG in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -1891,9 +1915,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Yzc8egbSJD",
           "skill_display_name": "Basics / Creating Animations in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -1918,9 +1942,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Yzc8egbSJD",
           "skill_display_name": "Lottie in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -1995,9 +2019,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "GSEANQLefm",
           "skill_display_name": "Implementing Delegates in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2030,9 +2054,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "k8ZeTet13s",
           "skill_display_name": "Closures in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2057,9 +2081,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "k8ZeTet13s",
           "skill_display_name": "Understanding and using Closures in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2079,9 +2103,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "k8ZeTet13s",
           "skill_display_name": "Capturing Values & Memory Mgmt. in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2106,9 +2130,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "k8ZeTet13s",
           "skill_display_name": "Callback Hell in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2146,9 +2170,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "D4FL2EtkDs",
           "skill_display_name": "Core Data in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2173,9 +2197,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "D4FL2EtkDs",
           "skill_display_name": "User Defaults in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2195,9 +2219,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "D4FL2EtkDs",
           "skill_display_name": "Keychain in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2222,9 +2246,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "D4FL2EtkDs",
           "skill_display_name": "File System in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2249,9 +2273,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "D4FL2EtkDs",
           "skill_display_name": "SQLite in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2276,9 +2300,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "D4FL2EtkDs",
           "skill_display_name": "GCD in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2331,9 +2355,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "7F9l8TdSZY",
           "skill_display_name": "Concurrency in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2358,9 +2382,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "7F9l8TdSZY",
           "skill_display_name": "CocoaPods in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2380,9 +2404,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "7F9l8TdSZY",
           "skill_display_name": "Carthage in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2425,9 +2449,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "CgMS49CDFs",
           "skill_display_name": "Parsing in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2452,9 +2476,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "CgMS49CDFs",
           "skill_display_name": "Serializing in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2492,9 +2516,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "tPhwfraYoj",
           "skill_display_name": "HTTP / HTTPs in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2514,9 +2538,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "tPhwfraYoj",
           "skill_display_name": "REST in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2536,9 +2560,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "tPhwfraYoj",
           "skill_display_name": "GraphQL in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2563,9 +2587,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "tPhwfraYoj",
           "skill_display_name": "URLSession in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2590,9 +2614,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "tPhwfraYoj",
           "skill_display_name": "Alamofire in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2635,9 +2659,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "508jmPOGt2",
           "skill_display_name": "Operation Queues in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2662,9 +2686,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "508jmPOGt2",
           "skill_display_name": "Accessibility Inspector in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2684,9 +2708,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "508jmPOGt2",
           "skill_display_name": "Voice Over in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2719,9 +2743,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "m6hEPLoThL",
           "skill_display_name": "Swift Package Manager in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2741,9 +2765,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "m6hEPLoThL",
           "skill_display_name": "SwiftLint in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2768,9 +2792,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "m6hEPLoThL",
           "skill_display_name": "Tailor in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2813,9 +2837,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "mwhLcCL2KX",
           "skill_display_name": "XCFramework in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2835,9 +2859,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "mwhLcCL2KX",
           "skill_display_name": "Static Library in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2857,9 +2881,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "mwhLcCL2KX",
           "skill_display_name": "Dynamic Library in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2902,9 +2926,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "QF2x0oLUnM",
           "skill_display_name": "SwiftFormat in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -2942,9 +2966,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "WfuPXF82Tb",
           "skill_display_name": "Xcode Debugger in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -2969,9 +2993,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "WfuPXF82Tb",
           "skill_display_name": "Profiling Instruments in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -3132,9 +3156,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "yGnutW1uzk",
           "skill_display_name": "Latest Swift Version in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3149,9 +3173,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "yGnutW1uzk",
           "skill_display_name": "Latest iOS SDK in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3171,9 +3195,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "yGnutW1uzk",
           "skill_display_name": "New Feature Announcements in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -3216,9 +3240,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "55sPrv4y9A",
           "skill_display_name": "Jenkins in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3243,9 +3267,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "55sPrv4y9A",
           "skill_display_name": "CircleCI in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3270,9 +3294,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "55sPrv4y9A",
           "skill_display_name": "GitHub Actions in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3297,9 +3321,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "55sPrv4y9A",
           "skill_display_name": "GitLab in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3324,9 +3348,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "55sPrv4y9A",
           "skill_display_name": "Azure DevOps in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -3389,9 +3413,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Core OS in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3406,9 +3430,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Core Services in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3428,9 +3452,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Core Graphics in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3445,9 +3469,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Core Animation in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3467,9 +3491,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Core Image in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3489,9 +3513,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Core Audio in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3506,9 +3530,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Cocoa Touch in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3523,9 +3547,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Media in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3545,9 +3569,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "AVFoundation in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3567,9 +3591,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "9NAqiSUmvA",
           "skill_display_name": "Metal in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -3612,9 +3636,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Pi8vMfnbHJ",
           "skill_display_name": "MVC in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3634,9 +3658,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Pi8vMfnbHJ",
           "skill_display_name": "MVP in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3666,9 +3690,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Pi8vMfnbHJ",
           "skill_display_name": "MVVM in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3688,9 +3712,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Pi8vMfnbHJ",
           "skill_display_name": "MVVM-C in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3715,9 +3739,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Pi8vMfnbHJ",
           "skill_display_name": "TCA in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3742,9 +3766,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "Pi8vMfnbHJ",
           "skill_display_name": "VIPER in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -3782,9 +3806,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "Core ML in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3804,9 +3828,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "Dynamic Type in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3821,9 +3845,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "Frameworks in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3848,9 +3872,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "ARKit in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3865,9 +3889,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "Unit & UI Testing in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3892,9 +3916,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "HealthKit in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3909,9 +3933,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "XCTest in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3931,9 +3955,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "GameKit in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3958,9 +3982,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "XCUITest in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -3985,9 +4009,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "MapKit in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         },
         {
@@ -4002,9 +4026,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "0m0o9MiLZj",
           "parent_id": "svgLMgOplU",
           "skill_display_name": "Test Plan & Coverage in iOS Developer",
-          "track_id": "0m0o9MiLZj",
           "sub_skills": []
         }
       ],
@@ -4015,7 +4039,7 @@
   ],
   "frameworks": [
     {
-      "framework_id": "PBPXq88oVB",
+      "framework_id": "swift-ui",
       "framework_name": "SwiftUI",
       "source_roadmap": "swift-ui",
       "content_source_roadmap": null,
@@ -4080,9 +4104,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "opjyvezhLF",
               "skill_display_name": "What is Swift? in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4107,9 +4131,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "opjyvezhLF",
               "skill_display_name": "Why use Swift? in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4129,9 +4153,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "opjyvezhLF",
               "skill_display_name": "Swift vs Objective-C in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4161,13 +4185,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "opjyvezhLF",
               "skill_display_name": "Where Swift is used? in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Introduction in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4201,9 +4225,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ukLpJzltiW",
               "skill_display_name": "Arithmetic in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4218,9 +4242,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ukLpJzltiW",
               "skill_display_name": "Comparison in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4235,9 +4259,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ukLpJzltiW",
               "skill_display_name": "Logical in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4257,9 +4281,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ukLpJzltiW",
               "skill_display_name": "Nil-Coalescing in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4279,9 +4303,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ukLpJzltiW",
               "skill_display_name": "throwing in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4301,13 +4325,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ukLpJzltiW",
               "skill_display_name": "catching in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Installing Swift in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4361,13 +4385,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "tKEZRTQeej",
               "skill_display_name": "Plugins in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Swift Package Manager in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4389,7 +4413,7 @@
           ],
           "skill_order_in_track": 4,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Swift Package Index in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4406,7 +4430,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Swift for Server Apps in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4428,7 +4452,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Constants & Variables in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4450,7 +4474,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Type Annotations in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4477,7 +4501,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Print & String Interpolation in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4499,7 +4523,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Comments in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4516,7 +4540,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Semicolons in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4549,9 +4573,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "k678ZZxP6D",
               "skill_display_name": "Integers in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4576,9 +4600,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "k678ZZxP6D",
               "skill_display_name": "Booleans in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4603,9 +4627,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "k678ZZxP6D",
               "skill_display_name": "Floats & Doubles in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4625,9 +4649,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "k678ZZxP6D",
               "skill_display_name": "Optionals & nil in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4652,9 +4676,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "k678ZZxP6D",
               "skill_display_name": "Strings in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4674,13 +4698,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "k678ZZxP6D",
               "skill_display_name": "Tuples in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Data Types in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4713,9 +4737,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XtTCPsyYjg",
               "skill_display_name": "Type Safety in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4735,9 +4759,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XtTCPsyYjg",
               "skill_display_name": "Type Inference in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4762,9 +4786,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XtTCPsyYjg",
               "skill_display_name": "Type Casting in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -4789,13 +4813,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XtTCPsyYjg",
               "skill_display_name": "Memory Safety in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Type System in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4832,7 +4856,7 @@
           ],
           "skill_order_in_track": 13,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Operators in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4859,7 +4883,7 @@
           ],
           "skill_order_in_track": 14,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "if / else in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4886,7 +4910,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Basic Functions in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4908,7 +4932,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "switch / case in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4930,7 +4954,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Parameters in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4957,7 +4981,7 @@
           ],
           "skill_order_in_track": 18,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Return Types in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -4996,9 +5020,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gfFnJnI32K",
               "skill_display_name": "for in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5018,9 +5042,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gfFnJnI32K",
               "skill_display_name": "while in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5040,9 +5064,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gfFnJnI32K",
               "skill_display_name": "repeat..while in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5062,13 +5086,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gfFnJnI32K",
               "skill_display_name": "continue & break in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Loops in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5090,7 +5114,7 @@
           ],
           "skill_order_in_track": 20,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Function Types in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5112,7 +5136,7 @@
           ],
           "skill_order_in_track": 21,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Nested Functions in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5139,7 +5163,7 @@
           ],
           "skill_order_in_track": 22,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Closures in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5161,7 +5185,7 @@
           ],
           "skill_order_in_track": 23,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Trailing Closures in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5183,7 +5207,7 @@
           ],
           "skill_order_in_track": 24,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Enumerations in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5220,7 +5244,7 @@
           ],
           "skill_order_in_track": 25,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Protocols in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5289,9 +5313,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Properties in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5311,9 +5335,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Methods in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5338,9 +5362,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Initialization in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5365,9 +5389,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Inheritance in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5397,9 +5421,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Subscripts in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5424,9 +5448,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Extensions in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5451,13 +5475,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Npii7WatGv",
               "skill_display_name": "Optional Chaining in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Structures & Classes in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5501,9 +5525,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Qf8AbyMkrX",
               "skill_display_name": "propagating in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5523,9 +5547,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Qf8AbyMkrX",
               "skill_display_name": "Stored in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5550,9 +5574,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Qf8AbyMkrX",
               "skill_display_name": "Computed in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5572,9 +5596,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Qf8AbyMkrX",
               "skill_display_name": "Observers in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5609,13 +5633,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Qf8AbyMkrX",
               "skill_display_name": "Wrappers in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Error Handling in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5642,7 +5666,7 @@
           ],
           "skill_order_in_track": 28,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Generics in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5706,13 +5730,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fRS29AxncG",
               "skill_display_name": "UIKit vs SwiftUI in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "What is SwiftUI in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5734,7 +5758,7 @@
           ],
           "skill_order_in_track": 30,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "App lifecycle in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5772,9 +5796,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "oN3Dgx2EUK",
               "skill_display_name": "font in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5799,9 +5823,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "oN3Dgx2EUK",
               "skill_display_name": "padding in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5821,9 +5845,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "oN3Dgx2EUK",
               "skill_display_name": "background in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5848,9 +5872,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "oN3Dgx2EUK",
               "skill_display_name": "clipShape in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5880,13 +5904,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "oN3Dgx2EUK",
               "skill_display_name": "ViewBuilder in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "View Modifiers in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -5919,9 +5943,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Zy6Y0eNHbu",
               "skill_display_name": "NavigationStack in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5946,9 +5970,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Zy6Y0eNHbu",
               "skill_display_name": "NavigationPath in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -5978,9 +6002,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Zy6Y0eNHbu",
               "skill_display_name": "TabView in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6005,13 +6029,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Zy6Y0eNHbu",
               "skill_display_name": "NavigationLink in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Navigation Views in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6049,9 +6073,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fFPKRYcS2d",
               "skill_display_name": "Text in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6081,9 +6105,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fFPKRYcS2d",
               "skill_display_name": "Image in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6118,9 +6142,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fFPKRYcS2d",
               "skill_display_name": "Button in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6150,9 +6174,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fFPKRYcS2d",
               "skill_display_name": "List in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6177,13 +6201,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fFPKRYcS2d",
               "skill_display_name": "Form in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Basic Views in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6221,9 +6245,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HVxds33kBP",
               "skill_display_name": "HStack in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6253,9 +6277,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HVxds33kBP",
               "skill_display_name": "VStack in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6280,9 +6304,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HVxds33kBP",
               "skill_display_name": "ZStack in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6317,9 +6341,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HVxds33kBP",
               "skill_display_name": "Grid in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6344,13 +6368,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HVxds33kBP",
               "skill_display_name": "GeometryReader in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Layout Views in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6382,7 +6406,7 @@
           ],
           "skill_order_in_track": 35,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Views in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6414,7 +6438,7 @@
           ],
           "skill_order_in_track": 36,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Data Flow in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6468,9 +6492,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5aziXDYgc6",
               "skill_display_name": "Implicit animations in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6490,9 +6514,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5aziXDYgc6",
               "skill_display_name": "Explicit animations in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6527,9 +6551,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5aziXDYgc6",
               "skill_display_name": "Transitions in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6559,13 +6583,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5aziXDYgc6",
               "skill_display_name": "Animatable Protocol in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Animations in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6603,9 +6627,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8EQ7EiQQKw",
               "skill_display_name": "@State in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6630,9 +6654,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8EQ7EiQQKw",
               "skill_display_name": "@Binding in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6662,9 +6686,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8EQ7EiQQKw",
               "skill_display_name": "@StateObject in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6689,9 +6713,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8EQ7EiQQKw",
               "skill_display_name": "@ObservedObject in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6716,13 +6740,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8EQ7EiQQKw",
               "skill_display_name": "@EnvironmentObject in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "State Management in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -6766,9 +6790,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Core Data in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6813,9 +6837,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "UI Controls in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6840,9 +6864,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Gestures in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6877,9 +6901,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Drag & Drop in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6914,9 +6938,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Localization in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6946,9 +6970,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Accessibility in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -6973,9 +6997,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "SwiftData in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7005,9 +7029,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "CloudKit in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7032,9 +7056,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Firabase in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7064,9 +7088,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Realm in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7101,9 +7125,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "GRDB in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7123,9 +7147,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "Databases in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7155,13 +7179,13 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Bx3BSWIoiF",
               "skill_display_name": "FileManager in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "User Interaction in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7193,7 +7217,7 @@
           ],
           "skill_order_in_track": 40,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Access Control in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7225,7 +7249,7 @@
           ],
           "skill_order_in_track": 41,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "ARC in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7262,7 +7286,7 @@
           ],
           "skill_order_in_track": 42,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Result Builders in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7326,9 +7350,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "lEOlNLjob3",
               "skill_display_name": "Using Packages in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7363,13 +7387,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "lEOlNLjob3",
               "skill_display_name": "Creating Packages in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Macros in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7443,13 +7467,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "jznlTMO7dJ",
               "skill_display_name": "UserDefaults, AppStorage in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Data persistance in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7477,9 +7501,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "Asynchronous Functions in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7509,9 +7533,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "Asynchronous Sequences in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7551,9 +7575,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "Tasks & Task Groups in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7578,9 +7602,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "Unstructured Concurrency in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7605,9 +7629,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "Actors in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7637,9 +7661,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "Strict Concurrency Checking in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7674,13 +7698,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "To1hhq9rkU",
               "skill_display_name": "SwiftUI with Async/Await in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Async. Programming in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7719,13 +7743,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "UNRitIUDVq",
               "skill_display_name": "MongoKitten in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Server Frameworks in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7759,9 +7783,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "p3eJp6Epso",
               "skill_display_name": "Xcode in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7781,9 +7805,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "p3eJp6Epso",
               "skill_display_name": "VSCode in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7798,9 +7822,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "p3eJp6Epso",
               "skill_display_name": "Emacs in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7825,13 +7849,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "p3eJp6Epso",
               "skill_display_name": "Neovim in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "IDEs in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7865,9 +7889,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "xRt5pCEFTf",
               "skill_display_name": "Alamofire in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7892,9 +7916,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "xRt5pCEFTf",
               "skill_display_name": "swift-nio in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7914,13 +7938,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "xRt5pCEFTf",
               "skill_display_name": "Moya in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Networking Libraries in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -7953,9 +7977,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Lm3R5ESCDn",
               "skill_display_name": "DocC in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -7980,9 +8004,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Lm3R5ESCDn",
               "skill_display_name": "Swift Charts in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8002,13 +8026,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Lm3R5ESCDn",
               "skill_display_name": "Swift Playgrounds in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "More tools in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -8025,7 +8049,7 @@
           ],
           "skill_order_in_track": 50,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Static Linux SDK in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -8042,7 +8066,7 @@
           ],
           "skill_order_in_track": 51,
           "sub_skills": [],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "SDKs for Wasm in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -8091,13 +8115,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "4GFSNRTvEa",
               "skill_display_name": "XCTest in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Testing in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -8156,9 +8180,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "isPXwOkp6c",
               "skill_display_name": "XCode debugging in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8183,9 +8207,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "isPXwOkp6c",
               "skill_display_name": "swift-log in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8215,9 +8239,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "isPXwOkp6c",
               "skill_display_name": "SwiftUI inspector in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8237,13 +8261,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "isPXwOkp6c",
               "skill_display_name": "CocoaLumberjack in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "Logging & Debugging in SwiftUI",
           "track_id": "0m0o9MiLZj"
         },
@@ -8302,9 +8326,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ZOFE0k0DFT",
               "skill_display_name": "Swift Testing in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8329,9 +8353,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ZOFE0k0DFT",
               "skill_display_name": "MVVM in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8356,9 +8380,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ZOFE0k0DFT",
               "skill_display_name": "Clean Architecture in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8378,9 +8402,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ZOFE0k0DFT",
               "skill_display_name": "Dependency Injection in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8410,9 +8434,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ZOFE0k0DFT",
               "skill_display_name": "Vapor in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8442,20 +8466,20 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ZOFE0k0DFT",
               "skill_display_name": "Hummingbird in SwiftUI",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "PBPXq88oVB",
+          "parent_id": "swift-ui",
           "skill_display_name": "App Architecture in SwiftUI",
           "track_id": "0m0o9MiLZj"
         }
       ]
     },
     {
-      "framework_id": "YjjmyUvN1a",
+      "framework_id": "flutter",
       "framework_name": "Flutter",
       "source_roadmap": "flutter",
       "content_source_roadmap": null,
@@ -8500,9 +8524,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Dart Pad in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8527,9 +8551,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Flutter CLI in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8549,9 +8573,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "FVM in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8566,9 +8590,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Variables in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8588,9 +8612,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Built-in Types in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8605,9 +8629,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Functions in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8622,9 +8646,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Operators in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8644,13 +8668,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8nno4yDIM3",
               "skill_display_name": "Control Flow Statements in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Basics of Dart in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -8704,9 +8728,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "D4ToBlJzrB",
               "skill_display_name": "GitHub in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8726,9 +8750,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "D4ToBlJzrB",
               "skill_display_name": "GitHub Actions in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8743,13 +8767,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "D4ToBlJzrB",
               "skill_display_name": "Firebase App Dist in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Repo Hosting Services in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -8782,9 +8806,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YP3mgcTsqS",
               "skill_display_name": "VS Code in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8804,9 +8828,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YP3mgcTsqS",
               "skill_display_name": "Android Studio in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8831,13 +8855,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YP3mgcTsqS",
               "skill_display_name": "IntelliJ Idea in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "IDEs in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -8859,7 +8883,7 @@
           ],
           "skill_order_in_track": 4,
           "sub_skills": [],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Development Environment in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -8898,9 +8922,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Responsive Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8915,9 +8939,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Inherited Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8937,9 +8961,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Stateless Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8959,9 +8983,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Stateful Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -8991,9 +9015,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Styled Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9018,9 +9042,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Material Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9045,13 +9069,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "qmCs7lYi40",
               "skill_display_name": "Cupertino Widgets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Widgets in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9110,13 +9134,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "FCUF7mSAhq",
               "skill_display_name": "Git in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Version Control Systems in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9155,9 +9179,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "JfmWfXaTOj",
               "skill_display_name": "Fonts in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9177,9 +9201,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "JfmWfXaTOj",
               "skill_display_name": "Images in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9194,13 +9218,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "JfmWfXaTOj",
               "skill_display_name": "Other File Types in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Working with Assets in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9239,9 +9263,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "Dependency Injection in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9266,9 +9290,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "Design Patterns in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9298,9 +9322,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "SOLID Principles in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9325,13 +9349,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "pQ5kaujykz",
               "skill_display_name": "OOP in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Design Principles in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9370,9 +9394,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XHnPCsHjj4",
               "skill_display_name": "pub.dev in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9387,13 +9411,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XHnPCsHjj4",
               "skill_display_name": "flutter pub / dart pub in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Package Managers in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9437,9 +9461,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "JSON Serialize / Deserialize in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9464,9 +9488,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "Web Sockets in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9491,9 +9515,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "GraphQL in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9518,9 +9542,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "RESTful APIs in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9535,9 +9559,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "Lists in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9557,13 +9581,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EQm6gjye1g",
               "skill_display_name": "Collections in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Working with APIs in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9602,9 +9626,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Core Libraries in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9624,9 +9648,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "SQLite in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9646,9 +9670,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Shared Preferences in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9663,9 +9687,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Firebase in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9680,9 +9704,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Authentication in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9707,9 +9731,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Streams in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9729,9 +9753,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Storage in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9751,9 +9775,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Firestore in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9768,9 +9792,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Futures in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9785,9 +9809,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Push Notifications in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9807,9 +9831,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Remote Config in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9829,13 +9853,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "zUZVQ3YVEV",
               "skill_display_name": "Cloud Functions in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Storage in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -9879,9 +9903,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Lambdas in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9901,9 +9925,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Functional Programming in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9923,9 +9947,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Isolates in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9945,9 +9969,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Async / Await in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9967,9 +9991,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "ChangeNotifier in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -9994,9 +10018,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "Redux in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10026,9 +10050,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "BLoC in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10048,13 +10072,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "YQ7ZF7KAKS",
               "skill_display_name": "GetX in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Advanced Dart in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10088,9 +10112,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "ValueNotifier in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10120,9 +10144,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Riverpod in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10142,9 +10166,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Provider in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10164,9 +10188,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Render Objects in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10186,9 +10210,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "3 Trees in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10203,13 +10227,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "XacXnpSwRy",
               "skill_display_name": "Immutability in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "State Management in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10243,13 +10267,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EhNRGPWL35",
               "skill_display_name": "RxDart in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Reactive Programming in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10288,9 +10312,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Animation Controller in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10310,9 +10334,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Animated Builder in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10332,9 +10356,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Animated Widget in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10354,9 +10378,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Curved Animation in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10376,9 +10400,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Hero in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10398,13 +10422,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fpw74HcAz2",
               "skill_display_name": "Opacity in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Animations in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10443,9 +10467,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Integration Testing in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10465,9 +10489,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Unit Testing in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10487,9 +10511,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Widget Testing in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10509,9 +10533,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "TDD in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10531,9 +10555,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "BDD in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10553,9 +10577,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Guidelines & Protocols in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10570,9 +10594,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "AppStore in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10597,13 +10621,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "iTpI8zc4xu",
               "skill_display_name": "Playstore in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Testing in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10642,9 +10666,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8GYQqOhYys",
               "skill_display_name": "Flutter Inspector in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10659,9 +10683,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8GYQqOhYys",
               "skill_display_name": "Flutter Outline in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10676,13 +10700,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8GYQqOhYys",
               "skill_display_name": "Memory Allocation in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Dev Tools in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10726,9 +10750,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fT2t5okkTQ",
               "skill_display_name": "Fast Lane in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10748,9 +10772,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fT2t5okkTQ",
               "skill_display_name": "Codemagic in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10765,13 +10789,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "fT2t5okkTQ",
               "skill_display_name": "Bitrise in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Flutter Internals in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10788,7 +10812,7 @@
           ],
           "skill_order_in_track": 19,
           "sub_skills": [],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "CI / CD in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10822,9 +10846,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Segment in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10844,9 +10868,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Mix Panel in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10866,9 +10890,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Firebase Analytics in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10883,13 +10907,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "gwJtspGEnD",
               "skill_display_name": "Google Analytics in Flutter",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Analytics in Flutter",
           "track_id": "0m0o9MiLZj"
         },
@@ -10906,14 +10930,14 @@
           ],
           "skill_order_in_track": 21,
           "sub_skills": [],
-          "parent_id": "YjjmyUvN1a",
+          "parent_id": "flutter",
           "skill_display_name": "Deployment in Flutter",
           "track_id": "0m0o9MiLZj"
         }
       ]
     },
     {
-      "framework_id": "EpBHLQsEnT",
+      "framework_id": "react-native",
       "framework_name": "React Native",
       "source_roadmap": "react-native",
       "content_source_roadmap": null,
@@ -10953,9 +10977,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "TCrwsfFjkK",
               "skill_display_name": "What is React Native? in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10970,9 +10994,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "TCrwsfFjkK",
               "skill_display_name": "Why use React Native? in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -10997,13 +11021,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "TCrwsfFjkK",
               "skill_display_name": "React Native Alternatives in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Introduction in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11036,9 +11060,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "JSX in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11058,9 +11082,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "Components in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11075,9 +11099,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "State in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11097,13 +11121,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "5qNBZm9Mcv",
               "skill_display_name": "Props in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "React Basics in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11142,9 +11166,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "jQbQn0CEHJ",
               "skill_display_name": "JavaScript Basics in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11169,13 +11193,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "jQbQn0CEHJ",
               "skill_display_name": "CSS Basics in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Learn the Pre-requisites in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11219,9 +11243,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "React Native CLI in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11241,9 +11265,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Metro Bundler in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11258,9 +11282,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Expo in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11275,9 +11299,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "create-expo-app in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11292,9 +11316,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Expo Snack in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11309,9 +11333,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Expo Tradeoffs in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11326,9 +11350,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "SafeAreaView in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11343,9 +11367,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "KeyboardAvoidingView in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11360,9 +11384,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Text Input in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11377,9 +11401,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Image in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11394,9 +11418,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "Switch in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11411,13 +11435,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "kEvv6loMnz",
               "skill_display_name": "StatusBar in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Environment Setup in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11451,9 +11475,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "we41RtOUmh",
               "skill_display_name": "Running on Device in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11468,13 +11492,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "we41RtOUmh",
               "skill_display_name": "View in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Development Workflow in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11497,9 +11521,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "In-App Developer Menu in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11514,9 +11538,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "Enabling Fast Refresh in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11531,9 +11555,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "LogBox in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11553,9 +11577,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "Sourcemaps in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11575,13 +11599,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "HjAOB7S6Ii",
               "skill_display_name": "DevTools in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Debugging in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11615,9 +11639,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Text in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11632,9 +11656,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Button in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11659,9 +11683,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Listings in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11676,9 +11700,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ImageBackground in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11693,9 +11717,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ActivityIndicator in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11710,9 +11734,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ScrollView in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11727,9 +11751,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Modal in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11744,9 +11768,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "Pressable in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11771,9 +11795,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "ListViews in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11788,9 +11812,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "FlatList in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11805,9 +11829,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "SectionList in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11832,13 +11856,13 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "hPcMFmojLS",
               "skill_display_name": "RefreshControl in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Core Components in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11877,9 +11901,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EA9u5pRCWu",
               "skill_display_name": "Platform Module in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11899,9 +11923,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EA9u5pRCWu",
               "skill_display_name": "File Extensions in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11921,13 +11945,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "EA9u5pRCWu",
               "skill_display_name": "react-native-web in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Writing Platform Specific Code in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -11956,9 +11980,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "CEKLXr6E1H",
               "skill_display_name": "Stylesheets in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11978,9 +12002,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "CEKLXr6E1H",
               "skill_display_name": "Layouts & Flexbox in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -11995,13 +12019,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "CEKLXr6E1H",
               "skill_display_name": "Accessibility in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Styling in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12050,9 +12074,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Z5Frra4ZvU",
               "skill_display_name": "Connectivity Status in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12082,9 +12106,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Z5Frra4ZvU",
               "skill_display_name": "WebSockets in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12104,13 +12128,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "Z5Frra4ZvU",
               "skill_display_name": "Fetch in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Networking in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12142,7 +12166,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Push Notifications in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12181,9 +12205,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Touchables in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12208,9 +12232,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Gesture Handling in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12235,9 +12259,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Scrolling & Swiping in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12252,9 +12276,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Screen Navigation in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12279,13 +12303,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ITFJAetwAc",
               "skill_display_name": "Animations in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Interactions in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12324,13 +12348,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "uwcS3vyF1B",
               "skill_display_name": "react-native-async-storage in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "DeepLinking in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12358,9 +12382,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "9ENEyTCTmI",
               "skill_display_name": "expo-secure-store in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12375,9 +12399,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "9ENEyTCTmI",
               "skill_display_name": "expo-file-system in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12392,13 +12416,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "9ENEyTCTmI",
               "skill_display_name": "expo-sqlite in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Expo Ecosystem in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12426,9 +12450,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8SytxZPN6W",
               "skill_display_name": "React Native Testing Library in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12448,13 +12472,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "8SytxZPN6W",
               "skill_display_name": "React Test Renderer in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Component Tests in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12477,9 +12501,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "xlyq4kLZtb",
               "skill_display_name": "Detox in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12494,13 +12518,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "xlyq4kLZtb",
               "skill_display_name": "Appium in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "E2E Testing in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12534,9 +12558,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Authentication in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12556,9 +12580,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Networking in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12578,9 +12602,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Storage in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12620,13 +12644,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "df9XG7vt7x",
               "skill_display_name": "Permissions in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Security in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12665,13 +12689,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "NOH5tIJpEg",
               "skill_display_name": "Other Storage Options in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Storage in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12720,13 +12744,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "J7EwzvefoP",
               "skill_display_name": "Jest in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Testing in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12755,9 +12779,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Understand Frame Rates in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12772,9 +12796,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Common Problem Sources in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12789,9 +12813,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Speeding up Builds in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12806,9 +12830,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Optimizing Flatlist Config in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12823,9 +12847,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "RAM Bundles + Inline Requires in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12840,13 +12864,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "yyJGVEddmS",
               "skill_display_name": "Profiling in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Performance in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12875,9 +12899,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ytPuJn8ZgH",
               "skill_display_name": "For iOS in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12892,13 +12916,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "ytPuJn8ZgH",
               "skill_display_name": "For Android in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Using Native Modules in React Native",
           "track_id": "0m0o9MiLZj"
         },
@@ -12932,9 +12956,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "DsWsI3q1Ey",
               "skill_display_name": "Apple App store in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             },
             {
@@ -12949,13 +12973,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "0m0o9MiLZj",
               "parent_id": "DsWsI3q1Ey",
               "skill_display_name": "Google Play Store in React Native",
-              "track_id": "0m0o9MiLZj",
               "sub_skills": []
             }
           ],
-          "parent_id": "EpBHLQsEnT",
+          "parent_id": "react-native",
           "skill_display_name": "Publishing Apps in React Native",
           "track_id": "0m0o9MiLZj"
         }

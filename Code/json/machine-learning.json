@@ -1,5 +1,6 @@
 {
   "track_id": "KBVeftjjaC",
+  "track_slug": "machine-learning",
   "track_name": "Machine Learning",
   "skills": [
     {
@@ -32,9 +33,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "yDTUlGwgvo",
           "skill_display_name": "What is an ML Engineer? in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -54,9 +55,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "yDTUlGwgvo",
           "skill_display_name": "ML Engineer vs AI Engineer in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -71,9 +72,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "yDTUlGwgvo",
           "skill_display_name": "Skills and Responsibilities in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -93,9 +94,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "yDTUlGwgvo",
           "skill_display_name": "Derivatives, Partial Derivatives in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -115,9 +116,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "yDTUlGwgvo",
           "skill_display_name": "Chain rule of derivation in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -160,9 +161,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EXxz6Zf2SQ",
           "skill_display_name": "Perceptron, Multi-layer Perceptrons in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -182,9 +183,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EXxz6Zf2SQ",
           "skill_display_name": "Forward propagation in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -204,9 +205,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EXxz6Zf2SQ",
           "skill_display_name": "Back Propagation in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -231,9 +232,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EXxz6Zf2SQ",
           "skill_display_name": "Activation Functions in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -258,9 +259,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EXxz6Zf2SQ",
           "skill_display_name": "Loss Functions in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -355,9 +356,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Matrix & Matrix Operations in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -382,9 +383,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Scalars, Vectors, Tensors in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -409,9 +410,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Singular Value Decomposition in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -441,9 +442,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Determinants, inverse of Matrix in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -473,9 +474,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Eigenvalues, Diagonalization in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -505,9 +506,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Basics of Probability in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -532,9 +533,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Bayes Theorem in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -559,9 +560,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "KBVeftjjaC",
           "parent_id": "wcEeQzetuH",
           "skill_display_name": "Random Variances, PDFs in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -629,9 +630,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "jsaRY2e6YI",
           "skill_display_name": "Gradient, Jacobian, Hessian in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -696,9 +697,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Basic concepts in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -718,9 +719,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Descriptive Statistics in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -735,9 +736,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Graphs & Charts in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -752,9 +753,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Inferential Statistics in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -774,9 +775,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Databases (SQL, No-SQL) in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -791,9 +792,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Internet in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -813,9 +814,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "APIs in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -830,9 +831,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "Mobile Apps in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -862,9 +863,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "KBVeftjjaC",
           "parent_id": "uA5nugq6L4",
           "skill_display_name": "IoT in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -917,9 +918,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "ciltW6T4xs",
           "skill_display_name": "Types of Distribution in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -972,9 +973,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Cl0QN3XfPL",
           "skill_display_name": "Matplotlib in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1004,9 +1005,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Cl0QN3XfPL",
           "skill_display_name": "Numpy in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1026,9 +1027,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Cl0QN3XfPL",
           "skill_display_name": "Seaborn in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1048,9 +1049,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Cl0QN3XfPL",
           "skill_display_name": "Pandas in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -1103,9 +1104,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "T64SedSSL5",
           "skill_display_name": "Variables and Data Types in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1125,9 +1126,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "T64SedSSL5",
           "skill_display_name": "Data Structures in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1147,9 +1148,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "T64SedSSL5",
           "skill_display_name": "Loops in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1169,9 +1170,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "T64SedSSL5",
           "skill_display_name": "Conditionals in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1196,9 +1197,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "T64SedSSL5",
           "skill_display_name": "Exceptions in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1223,9 +1224,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KBVeftjjaC",
           "parent_id": "T64SedSSL5",
           "skill_display_name": "Functions, Builtin Functions in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -1297,9 +1298,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "gvzz4MFNy3",
           "skill_display_name": "CSV in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1314,9 +1315,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "gvzz4MFNy3",
           "skill_display_name": "Excel in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1336,9 +1337,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "gvzz4MFNy3",
           "skill_display_name": "JSON in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1358,9 +1359,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "gvzz4MFNy3",
           "skill_display_name": "Parquet in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1375,9 +1376,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "gvzz4MFNy3",
           "skill_display_name": "Other Data Formats in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -1415,9 +1416,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Q8QWwPrrBo",
           "skill_display_name": "Data Cleaning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1442,9 +1443,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Q8QWwPrrBo",
           "skill_display_name": "Feature Engineering in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1464,9 +1465,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Q8QWwPrrBo",
           "skill_display_name": "Feature Scaling & Normalization in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1486,9 +1487,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Q8QWwPrrBo",
           "skill_display_name": "Dimensionality Reduction in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1503,9 +1504,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Q8QWwPrrBo",
           "skill_display_name": "Feature Selection in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -1580,9 +1581,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kAt3nuneyY",
           "skill_display_name": "Supervised Learning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1607,9 +1608,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kAt3nuneyY",
           "skill_display_name": "Unsupervised Learning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1629,9 +1630,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kAt3nuneyY",
           "skill_display_name": "Semi-supervised Learning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1656,9 +1657,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kAt3nuneyY",
           "skill_display_name": "Self-supervised Learning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1688,9 +1689,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kAt3nuneyY",
           "skill_display_name": "Reinforcement Learning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -1738,9 +1739,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Daa7OiRAq7",
           "skill_display_name": "Data Loading in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1765,9 +1766,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Daa7OiRAq7",
           "skill_display_name": "Train - Test Data in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1787,9 +1788,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Daa7OiRAq7",
           "skill_display_name": "Data Preparation in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1809,9 +1810,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Daa7OiRAq7",
           "skill_display_name": "Model Selection in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1836,9 +1837,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Daa7OiRAq7",
           "skill_display_name": "Tuning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1858,9 +1859,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KBVeftjjaC",
           "parent_id": "Daa7OiRAq7",
           "skill_display_name": "Prediction in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -1940,9 +1941,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kQWT14Qwx8",
           "skill_display_name": "K-Nearest Neighbors (KNN) in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1967,9 +1968,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kQWT14Qwx8",
           "skill_display_name": "Logistic Regression in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -1994,9 +1995,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kQWT14Qwx8",
           "skill_display_name": "Support Vector Machines in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2011,9 +2012,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kQWT14Qwx8",
           "skill_display_name": "Decision Trees, Random Forest in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2048,9 +2049,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "kQWT14Qwx8",
           "skill_display_name": "Gradient Boosting Machines in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2093,9 +2094,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "is8btCMzIG",
           "skill_display_name": "Linear Regression in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2120,9 +2121,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "is8btCMzIG",
           "skill_display_name": "Polynomial Regression in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2147,9 +2148,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "is8btCMzIG",
           "skill_display_name": "Lasso in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2169,9 +2170,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "is8btCMzIG",
           "skill_display_name": "Ridge in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2191,9 +2192,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "is8btCMzIG",
           "skill_display_name": "ElasticNet Regularization in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2263,9 +2264,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Exclusive in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2280,9 +2281,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Overlapping in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2302,9 +2303,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Hierarchical in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2319,9 +2320,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Probabilistic in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2336,9 +2337,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Precision in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2353,9 +2354,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Recall in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2375,9 +2376,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KBVeftjjaC",
           "parent_id": "3rtM06bkOy",
           "skill_display_name": "Log Loss in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2425,9 +2426,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "aaB5vkRz2I",
           "skill_display_name": "Principal Component Analysis in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2442,9 +2443,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "aaB5vkRz2I",
           "skill_display_name": "Autoencoders in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2497,9 +2498,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EJjnWQ3dbq",
           "skill_display_name": "Deep-Q Networks in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2519,9 +2520,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EJjnWQ3dbq",
           "skill_display_name": "Policy Gradient in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2541,9 +2542,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EJjnWQ3dbq",
           "skill_display_name": "Actor-Critic Methods in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2568,9 +2569,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "EJjnWQ3dbq",
           "skill_display_name": "Q-Learning in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2642,9 +2643,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "iJMfaD9fCm",
           "skill_display_name": "Accuracy in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2659,9 +2660,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "iJMfaD9fCm",
           "skill_display_name": "F1-Score in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2686,9 +2687,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "iJMfaD9fCm",
           "skill_display_name": "ROC-AUC in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2708,9 +2709,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "iJMfaD9fCm",
           "skill_display_name": "Confusion Matrix in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2768,9 +2769,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "C3I7RAGqOi",
           "skill_display_name": "K-Fold Cross Validation in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2785,9 +2786,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "C3I7RAGqOi",
           "skill_display_name": "LOOCV in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -2835,9 +2836,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "UlyBTu9sld",
           "skill_display_name": "TensorFlow in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2867,9 +2868,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "UlyBTu9sld",
           "skill_display_name": "Keras in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2889,9 +2890,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "UlyBTu9sld",
           "skill_display_name": "Scikit-learn in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2916,9 +2917,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "UlyBTu9sld",
           "skill_display_name": "PyTorch in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2938,9 +2939,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "UlyBTu9sld",
           "skill_display_name": "Convolution in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -2960,9 +2961,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KBVeftjjaC",
           "parent_id": "UlyBTu9sld",
           "skill_display_name": "Padding in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -3027,9 +3028,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "tNfG7gGEjb",
           "skill_display_name": "Pooling in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3049,9 +3050,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "tNfG7gGEjb",
           "skill_display_name": "Strides in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -3084,9 +3085,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "W8nXv1g88r",
           "skill_display_name": "Image & Video Recognition in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3101,9 +3102,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "W8nXv1g88r",
           "skill_display_name": "Image Classification in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3118,9 +3119,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "W8nXv1g88r",
           "skill_display_name": "Image Segmentation in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3135,9 +3136,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "W8nXv1g88r",
           "skill_display_name": "Recommendation Systems in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -3180,9 +3181,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "x4E4YaUF0L",
           "skill_display_name": "RNN in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3207,9 +3208,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "x4E4YaUF0L",
           "skill_display_name": "GRU in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3234,9 +3235,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "x4E4YaUF0L",
           "skill_display_name": "LSTM in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -3284,9 +3285,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "LPiIalmlSC",
           "skill_display_name": "Self-Attention in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3316,9 +3317,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "LPiIalmlSC",
           "skill_display_name": "Transformers in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3338,9 +3339,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "LPiIalmlSC",
           "skill_display_name": "Multi-head Attention in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -3452,9 +3453,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KBVeftjjaC",
           "parent_id": "riRRJaUTWG",
           "skill_display_name": "Tokenization in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3474,9 +3475,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KBVeftjjaC",
           "parent_id": "riRRJaUTWG",
           "skill_display_name": "Lemmatization in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3496,9 +3497,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KBVeftjjaC",
           "parent_id": "riRRJaUTWG",
           "skill_display_name": "Embeddings in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3513,9 +3514,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KBVeftjjaC",
           "parent_id": "riRRJaUTWG",
           "skill_display_name": "Attention Models in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         },
         {
@@ -3530,9 +3531,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KBVeftjjaC",
           "parent_id": "riRRJaUTWG",
           "skill_display_name": "Stemming in Machine Learning",
-          "track_id": "KBVeftjjaC",
           "sub_skills": []
         }
       ],
@@ -3570,7 +3571,7 @@
   ],
   "frameworks": [
     {
-      "framework_id": "mk9Woi8gDQ",
+      "framework_id": "pytorch",
       "framework_name": "PyTorch",
       "source_roadmap": null,
       "content_source_roadmap": "machine-learning",
@@ -3598,14 +3599,14 @@
           ],
           "skill_order_in_track": 1,
           "sub_skills": [],
-          "parent_id": "mk9Woi8gDQ",
+          "parent_id": "pytorch",
           "skill_display_name": "PyTorch in PyTorch",
           "track_id": "KBVeftjjaC"
         }
       ]
     },
     {
-      "framework_id": "1lBWtD22Rx",
+      "framework_id": "tensorflow",
       "framework_name": "TensorFlow",
       "source_roadmap": null,
       "content_source_roadmap": "machine-learning",
@@ -3638,14 +3639,14 @@
           ],
           "skill_order_in_track": 1,
           "sub_skills": [],
-          "parent_id": "1lBWtD22Rx",
+          "parent_id": "tensorflow",
           "skill_display_name": "TensorFlow in TensorFlow",
           "track_id": "KBVeftjjaC"
         }
       ]
     },
     {
-      "framework_id": "80r8K0H2x7",
+      "framework_id": "keras",
       "framework_name": "Keras",
       "source_roadmap": null,
       "content_source_roadmap": "machine-learning",
@@ -3678,7 +3679,7 @@
           ],
           "skill_order_in_track": 1,
           "sub_skills": [],
-          "parent_id": "80r8K0H2x7",
+          "parent_id": "keras",
           "skill_display_name": "Keras in Keras",
           "track_id": "KBVeftjjaC"
         }
@@ -3687,7 +3688,7 @@
   ],
   "related_topics": [
     {
-      "related_id": "0d9WkmgMXu",
+      "related_id": "python",
       "related_name": "Python",
       "source_roadmap": "python",
       "skills": [
@@ -3741,9 +3742,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Basic Syntax in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3773,9 +3774,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Lists in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3805,9 +3806,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Dictionaries in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3842,9 +3843,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Variables and Data Types in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3864,9 +3865,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Type Casting in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3906,9 +3907,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Operators in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3917,9 +3918,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "@ in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3954,9 +3955,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Functions, Builtin Functions in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -3986,9 +3987,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Working with Strings in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4018,9 +4019,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Exceptions in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4055,9 +4056,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Conditionals in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4077,9 +4078,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Comments in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4099,9 +4100,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Type Annot. in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4126,9 +4127,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Loops in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4153,9 +4154,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "PyPI in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4170,9 +4171,9 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Conda in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4192,13 +4193,13 @@
                 }
               ],
               "skill_order_in_parent": 17,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N6j4Mkw0V4",
               "skill_display_name": "Poetry in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Learn the Basics in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4215,7 +4216,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Learn a Framework in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4274,9 +4275,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Arrays and Linked Lists in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4306,9 +4307,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "HashMaps in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4333,9 +4334,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Heaps, Stacks and Queues in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4365,9 +4366,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Binary Search Tree in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4392,9 +4393,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Recursion in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4419,13 +4420,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Xt3msO3F2j",
               "skill_display_name": "Sorting Algorithms in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Data Structures & Algorithms in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4474,9 +4475,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Tuples in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4501,9 +4502,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Sets in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4533,9 +4534,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Builtin in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4560,13 +4561,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eOG7sJYfxY",
               "skill_display_name": "Custom in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Modules in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4598,7 +4599,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Error Handling in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4630,7 +4631,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Lambdas in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4657,7 +4658,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Decorators in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4689,7 +4690,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Iterators in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4736,7 +4737,7 @@
           ],
           "skill_order_in_track": 9,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Common Packages in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4763,7 +4764,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Regular Expressions in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4786,13 +4787,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N60jf0naz9",
               "skill_display_name": "pyproject.toml in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Configuration in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4851,9 +4852,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Classes in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4878,9 +4879,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Methods in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4900,9 +4901,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Inheritance in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4927,13 +4928,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "nszMQSwdv7",
               "skill_display_name": "Encapsulation in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Object Oriented Programming in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -4967,9 +4968,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "Pip in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -4994,9 +4995,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "uv in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5021,13 +5022,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "flaOzqSkju",
               "skill_display_name": "pdm in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Package Managers in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5066,9 +5067,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "typing in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5088,9 +5089,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "mypy in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5105,9 +5106,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "pyright in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5122,13 +5123,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "v92GXFxInG",
               "skill_display_name": "pyre in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Variable Scope in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5155,7 +5156,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "List Comprehensions in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5187,7 +5188,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Generator Expressions in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5209,7 +5210,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Paradigms in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5236,7 +5237,7 @@
           ],
           "skill_order_in_track": 18,
           "sub_skills": [],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Context Manager in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5280,13 +5281,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "nUGtGkohI3",
               "skill_display_name": "Pydantic in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Static Typing in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5340,9 +5341,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Multiprocessing in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5362,9 +5363,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Asynchrony in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5384,9 +5385,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "GIL in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5411,13 +5412,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "sFdRTtLS0R",
               "skill_display_name": "Threading in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Concurrency in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5440,9 +5441,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "Pipenv in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5457,9 +5458,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "virtualenv in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5474,13 +5475,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EAgjRU1bqU",
               "skill_display_name": "pyenv in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Environments in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5514,9 +5515,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "yapf in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5536,9 +5537,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "black in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5553,13 +5554,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "p2SyYCdNSn",
               "skill_display_name": "ruff in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Code Formatting in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5592,9 +5593,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "gevent in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5619,9 +5620,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "aiohttp in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5646,9 +5647,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "Tornado in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5678,13 +5679,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "gJkEIqwFsH",
               "skill_display_name": "Sanic in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Asynchronous in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5712,9 +5713,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "460Atqkwey",
               "skill_display_name": "Plotly Dash in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5739,13 +5740,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "460Atqkwey",
               "skill_display_name": "Pyramid in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Synchronous in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5773,9 +5774,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Fast API in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5805,9 +5806,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Django in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5827,13 +5828,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "XmVvIKwJHz",
               "skill_display_name": "Flask in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Synchronous + Asynchronous in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5882,13 +5883,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "xGUztjTdV1",
               "skill_display_name": "glob in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "File Handling in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5911,13 +5912,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oLFVxfYEMa",
               "skill_display_name": "Sphinx in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Documentation in Python",
           "track_id": "KBVeftjjaC"
         },
@@ -5951,9 +5952,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "tox in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5973,9 +5974,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "unittest / pyUnit in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -5995,9 +5996,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "doctest in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6027,20 +6028,20 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Ueszo8W5YV",
               "skill_display_name": "pytest in Python",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "0d9WkmgMXu",
+          "parent_id": "python",
           "skill_display_name": "Testing in Python",
           "track_id": "KBVeftjjaC"
         }
       ]
     },
     {
-      "related_id": "uE98Ag3828",
+      "related_id": "python-data-analysis",
       "related_name": "Python Data Analysis",
       "source_roadmap": "python-data-analysis",
       "skills": [
@@ -6073,9 +6074,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "6x7Ic9AVqn",
               "skill_display_name": "Integers in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6095,9 +6096,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "6x7Ic9AVqn",
               "skill_display_name": "Floats in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6117,9 +6118,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "6x7Ic9AVqn",
               "skill_display_name": "Booleans in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6139,9 +6140,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "6x7Ic9AVqn",
               "skill_display_name": "Strings in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6161,13 +6162,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "6x7Ic9AVqn",
               "skill_display_name": "Null in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Data Types in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6200,9 +6201,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "Lists in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6222,9 +6223,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "Tuples in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6244,9 +6245,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "Sets in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6276,9 +6277,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "Dictionaries in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6298,9 +6299,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "Type Casting in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6330,9 +6331,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "Working with Strings in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6357,13 +6358,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "oqQyMKJauN",
               "skill_display_name": "List Comprehensions in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Data Structures in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6396,9 +6397,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "AaaKrfDvTu",
               "skill_display_name": "pip in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6423,9 +6424,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "AaaKrfDvTu",
               "skill_display_name": "conda in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6450,9 +6451,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "AaaKrfDvTu",
               "skill_display_name": "uv in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6477,13 +6478,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "AaaKrfDvTu",
               "skill_display_name": "virtualenv / venv in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Package Management in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6532,9 +6533,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "zflzgahYbi",
               "skill_display_name": "Built-in Functions in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6554,9 +6555,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "zflzgahYbi",
               "skill_display_name": "Defining Functions in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6581,9 +6582,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "zflzgahYbi",
               "skill_display_name": "args & kwargs in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6603,13 +6604,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "zflzgahYbi",
               "skill_display_name": "Lambda Functions in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Functions & Methods in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6668,9 +6669,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Arithmetic in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6690,9 +6691,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Comparison in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6717,9 +6718,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Operators in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6749,9 +6750,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Logical in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6781,9 +6782,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Printing Variables in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6808,9 +6809,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Conditionals in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6840,13 +6841,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SaiAQkYVlp",
               "skill_display_name": "Loops in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Introduction in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6874,9 +6875,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eml7UVbzo9",
               "skill_display_name": "JupyterLab in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6901,9 +6902,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eml7UVbzo9",
               "skill_display_name": "Google Colab in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -6923,13 +6924,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "eml7UVbzo9",
               "skill_display_name": "VS Code in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "IDEs in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6951,7 +6952,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Environment Setup in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -6979,9 +6980,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "kqk8PNOxOj",
               "skill_display_name": "sqlite3 in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7006,13 +7007,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "kqk8PNOxOj",
               "skill_display_name": "DuckDB in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Packages for SQL in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7061,9 +7062,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "SQLAlchemy in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7083,9 +7084,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Pandas in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7115,9 +7116,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Series and DataFrame in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7142,9 +7143,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Reading Data in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7174,9 +7175,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Indexing & Slicing in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7206,9 +7207,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Filtering & Querying in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7233,9 +7234,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Groupby & Aggregation in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7260,9 +7261,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Merging & Joining in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7287,13 +7288,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fnTvWVfOpk",
               "skill_display_name": "Reshaping in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "SQL Fundamentals in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7347,9 +7348,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "W3l2xZR5o2",
               "skill_display_name": "Arrays & ndarray in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7374,9 +7375,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "W3l2xZR5o2",
               "skill_display_name": "Array Operations in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7406,9 +7407,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "W3l2xZR5o2",
               "skill_display_name": "Indexing & Slicing in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7433,9 +7434,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "W3l2xZR5o2",
               "skill_display_name": "Linear Algebra Basics in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7460,13 +7461,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "W3l2xZR5o2",
               "skill_display_name": "Random Module in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "NumPy in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7510,13 +7511,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "fz1fgyMeN4",
               "skill_display_name": "Polars in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Pandas in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7544,9 +7545,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "drkAL0VH0X",
               "skill_display_name": "Excel in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7566,13 +7567,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "drkAL0VH0X",
               "skill_display_name": "Parquet in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "File Formats in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7610,9 +7611,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ayaA57J4LI",
               "skill_display_name": "isnull, isna in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7637,9 +7638,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ayaA57J4LI",
               "skill_display_name": "Dropping vs. Imputing in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7664,13 +7665,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ayaA57J4LI",
               "skill_display_name": "Forward / Backward Fill in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Missing Values in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7709,9 +7710,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "WIHBnduWSa",
               "skill_display_name": "APIs with requests in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7736,9 +7737,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "WIHBnduWSa",
               "skill_display_name": "BeautifulSoup in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7763,13 +7764,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "WIHBnduWSa",
               "skill_display_name": "scrapy in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Reading Web Data in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7813,9 +7814,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SIizIBjV4n",
               "skill_display_name": "CSV in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7835,13 +7836,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "SIizIBjV4n",
               "skill_display_name": "JSON in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Reading Local Files in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7869,9 +7870,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "68AMstUl1c",
               "skill_display_name": "strip, replace, split in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7901,9 +7902,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "68AMstUl1c",
               "skill_display_name": "re in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -7928,13 +7929,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "68AMstUl1c",
               "skill_display_name": "Pandas String Methods in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "String Cleaning in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7961,7 +7962,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Data Cleaning in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -7994,9 +7995,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "MtkJAtt2Sq",
               "skill_display_name": "IQR in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8016,9 +8017,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "MtkJAtt2Sq",
               "skill_display_name": "Z-score in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8038,13 +8039,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "MtkJAtt2Sq",
               "skill_display_name": "Visual Inspection in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Outlier Detection in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8072,9 +8073,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "NfujA03j2L",
               "skill_display_name": "Casting Types in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8099,9 +8100,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "NfujA03j2L",
               "skill_display_name": "Parsing Dates in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8121,13 +8122,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "NfujA03j2L",
               "skill_display_name": "Encoding Categories in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Data Type Conversion in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8155,9 +8156,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "VKfsI1q9N2",
               "skill_display_name": "Mean, Median, Mode in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8177,9 +8178,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "VKfsI1q9N2",
               "skill_display_name": "Variance & Std. Deviation in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8199,13 +8200,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "VKfsI1q9N2",
               "skill_display_name": "Correlation & Covariance in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Descriptive Statistics in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8232,7 +8233,7 @@
           ],
           "skill_order_in_track": 21,
           "sub_skills": [],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Exploratory Data Analysis in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8265,9 +8266,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "p7pSe0jYpL",
               "skill_display_name": "Histogram in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8292,13 +8293,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "p7pSe0jYpL",
               "skill_display_name": "Boxplot in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Distribution Analysis in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8347,9 +8348,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "xz162i7a9p",
               "skill_display_name": "Plot Categories in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8374,9 +8375,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "xz162i7a9p",
               "skill_display_name": "Subplots and figures in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8406,9 +8407,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "xz162i7a9p",
               "skill_display_name": "Customizing Plots in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8428,13 +8429,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "xz162i7a9p",
               "skill_display_name": "Saving figures in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Matplotlib in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8467,9 +8468,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "cJcNnUGFUC",
               "skill_display_name": "Scatterplot in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8489,9 +8490,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "cJcNnUGFUC",
               "skill_display_name": "Correlation Matrix in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8516,13 +8517,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "cJcNnUGFUC",
               "skill_display_name": "Cross-tabulation in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Relationship Analysis in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8566,9 +8567,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "r7XqFCyH0X",
               "skill_display_name": "Distribution plots in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8583,9 +8584,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "r7XqFCyH0X",
               "skill_display_name": "Categorical Plots in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8610,9 +8611,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "r7XqFCyH0X",
               "skill_display_name": "Regression Plots in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8637,9 +8638,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "r7XqFCyH0X",
               "skill_display_name": "Heatmaps in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8659,13 +8660,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "r7XqFCyH0X",
               "skill_display_name": "Customizing Plots in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Seaborn in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8709,9 +8710,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "tjjvVYnCLr",
               "skill_display_name": "Plotly in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8736,13 +8737,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "tjjvVYnCLr",
               "skill_display_name": "Streamlit in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Interactive Visualization in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8781,9 +8782,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "4SxxWV3GTK",
               "skill_display_name": "Dash in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8803,13 +8804,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "4SxxWV3GTK",
               "skill_display_name": "Power BI / Tableau in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Dashboards in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8836,7 +8837,7 @@
           ],
           "skill_order_in_track": 28,
           "sub_skills": [],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "OOP for Data Analysis in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8885,9 +8886,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "m6g6DyqaxS",
               "skill_display_name": "SciPy in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -8907,13 +8908,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "m6g6DyqaxS",
               "skill_display_name": "Scikit-learn in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Statistics & ML in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -8962,13 +8963,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "yrtuV6sbom",
               "skill_display_name": "GeoPandas in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Geospatial Analysis in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -9002,9 +9003,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "9801R9CxoD",
               "skill_display_name": "Dask in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9029,13 +9030,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "9801R9CxoD",
               "skill_display_name": "PySpark in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Big Data Tools in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         },
@@ -9079,20 +9080,20 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "jCQowJtP0e",
               "skill_display_name": "Airflow in Python Data Analysis",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "uE98Ag3828",
+          "parent_id": "python-data-analysis",
           "skill_display_name": "Data Pipelines in Python Data Analysis",
           "track_id": "KBVeftjjaC"
         }
       ]
     },
     {
-      "related_id": "eNv99qXrQ5",
+      "related_id": "sql",
       "related_name": "SQL",
       "source_roadmap": "sql",
       "skills": [
@@ -9131,9 +9132,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "PRzM05qlur",
               "skill_display_name": "What are Relational Databases? in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9148,9 +9149,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "PRzM05qlur",
               "skill_display_name": "RDBMS Benefits and Limitations in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9170,13 +9171,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "PRzM05qlur",
               "skill_display_name": "SQL vs NoSQL Databases in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Learn the Basics in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -9210,9 +9211,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "jQ8qx9ZqGq",
               "skill_display_name": "SQL Keywords in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9232,9 +9233,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "jQ8qx9ZqGq",
               "skill_display_name": "Data Types in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9249,13 +9250,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "jQ8qx9ZqGq",
               "skill_display_name": "Operators in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Basic SQL Syntax in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -9294,9 +9295,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Truncate Table in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9316,9 +9317,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Alter Table in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9338,9 +9339,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Create Table in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9355,9 +9356,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Drop Table in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9372,9 +9373,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Primary Key in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9394,9 +9395,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Foreign Key in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9411,9 +9412,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "Unique in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9433,9 +9434,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "NOT NULL in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9450,13 +9451,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EGt72KiwZ0",
               "skill_display_name": "CHECK in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Definition Language (DDL) in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -9495,9 +9496,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "Select in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9512,9 +9513,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "FROM in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9534,9 +9535,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "WHERE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9551,9 +9552,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "JOINs in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9573,9 +9574,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "GROUP BY in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9590,9 +9591,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "ORDER BY in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9612,9 +9613,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "HAVING in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9629,9 +9630,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "INSERT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9646,9 +9647,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "UPDATE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9663,13 +9664,13 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UElroXUoO3",
               "skill_display_name": "DELETE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Manipulation Language (DML) in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -9692,9 +9693,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "SELECT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9709,9 +9710,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "INSERT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9726,9 +9727,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "DELETE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9743,9 +9744,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "UPDATE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9760,9 +9761,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "SUM in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9782,13 +9783,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "EuXqKkUOlw",
               "skill_display_name": "AVG in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Statements in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -9817,9 +9818,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "COUNT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9839,9 +9840,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "MIN in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9861,9 +9862,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "MAX in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9883,9 +9884,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "GROUP BY in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9905,9 +9906,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "HAVING in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9927,9 +9928,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "Scalar in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9944,9 +9945,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "Column in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -9966,13 +9967,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YCNhqK3Iei",
               "skill_display_name": "Row in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Aggregate Queries in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10001,9 +10002,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "INNER JOIN in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10018,9 +10019,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "LEFT JOIN in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10035,9 +10036,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "RIGHT JOIN in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10052,9 +10053,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "FULL OUTER JOIN in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10074,9 +10075,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Self Join in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10091,9 +10092,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Cross Join in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10113,9 +10114,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Managing Indexes in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10135,13 +10136,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lqPLXkitQf",
               "skill_display_name": "Query Optimization in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Constraints in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10163,7 +10164,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "JOIN Queries in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10202,9 +10203,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "D4YuLCK2B7",
               "skill_display_name": "Table in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10224,9 +10225,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "D4YuLCK2B7",
               "skill_display_name": "Nested Subqueries in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10246,13 +10247,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "D4YuLCK2B7",
               "skill_display_name": "Correlated Subqueries in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Subqueries in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10269,7 +10270,7 @@
           ],
           "skill_order_in_track": 10,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Advanced Functions in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10292,9 +10293,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "FLOOR in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10314,9 +10315,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "ABS in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10331,9 +10332,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "MOD in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10348,9 +10349,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "CEILING in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10365,13 +10366,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "P2N0MFkozi",
               "skill_display_name": "ROUND in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Numeric Functions in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10394,9 +10395,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "CONCAT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10416,9 +10417,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "LENGTH in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10438,9 +10439,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "SUBSTRING in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10455,9 +10456,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "REPLACE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10472,9 +10473,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "UPPER in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10494,13 +10495,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "aW0OKvCzCF",
               "skill_display_name": "LOWER in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "String Functions in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10534,9 +10535,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Creating Views in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10556,9 +10557,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Modifying Views in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10578,9 +10579,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Dropping Views in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10595,13 +10596,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "YLhQFtSr7d",
               "skill_display_name": "Data Integrity Constraints in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Views in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10624,9 +10625,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UvPzhVd0AY",
               "skill_display_name": "CASE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10641,9 +10642,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UvPzhVd0AY",
               "skill_display_name": "NULLIF in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10663,13 +10664,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UvPzhVd0AY",
               "skill_display_name": "COALESCE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Conditional in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10686,7 +10687,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Indexes in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10709,9 +10710,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "DATE in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10726,9 +10727,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "TIME in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10743,9 +10744,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "TIMESTAMP in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10760,9 +10761,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "DATEPART in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10782,13 +10783,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8yCD2dKHy7",
               "skill_display_name": "DATEADD in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Date and Time in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10827,9 +10828,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "Transaction Isolation Levels in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10849,9 +10850,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "ACID in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10871,9 +10872,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "BEGIN in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10888,9 +10889,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "COMMIT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10910,9 +10911,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "ROLLBACK in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10932,13 +10933,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "HSOnIbLEsw",
               "skill_display_name": "SAVEPOINT in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Transactions in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -10966,9 +10967,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Using Indexes in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -10988,9 +10989,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Optimizing Joins in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11005,9 +11006,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Reducing Subqueries in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11022,13 +11023,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "grgoYW6p23",
               "skill_display_name": "Selective Projection in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Query Optimization Techniques in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -11062,9 +11063,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "GRANT and Revoke in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11079,9 +11080,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "DB Security Best Practices in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11101,9 +11102,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "rank in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11123,9 +11124,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "dense_rank in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11145,9 +11146,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "lead in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11162,9 +11163,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "lag in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11184,9 +11185,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "row_number in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11195,13 +11196,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "JigxX810a8",
               "skill_display_name": "first_value in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Data Integrity & Security in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -11218,7 +11219,7 @@
           ],
           "skill_order_in_track": 20,
           "sub_skills": [],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Stored Procedures & Functions in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -11257,13 +11258,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "N8UENlRoCL",
               "skill_display_name": "Query Analysis Techniques in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Performance Optimization in SQL",
           "track_id": "KBVeftjjaC"
         },
@@ -11297,9 +11298,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Window Functions in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11319,9 +11320,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Recursive Queries in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11341,9 +11342,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Pivot / Unpivot Operations in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11363,9 +11364,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Common Table Expressions in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11385,20 +11386,20 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "ovOmwDZAhp",
               "skill_display_name": "Dynamic SQL in SQL",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "eNv99qXrQ5",
+          "parent_id": "sql",
           "skill_display_name": "Advanced SQL in SQL",
           "track_id": "KBVeftjjaC"
         }
       ]
     },
     {
-      "related_id": "cmvA7L1rls",
+      "related_id": "mlops",
       "related_name": "MLOps",
       "source_roadmap": "mlops",
       "skills": [
@@ -11482,9 +11483,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "wr6S70i1Lx",
               "skill_display_name": "Maths & Statistics in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11519,9 +11520,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "wr6S70i1Lx",
               "skill_display_name": "Machine Learning in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11556,9 +11557,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "wr6S70i1Lx",
               "skill_display_name": "Deep Learning in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11593,9 +11594,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "wr6S70i1Lx",
               "skill_display_name": "Scikit-learn in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11625,9 +11626,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "wr6S70i1Lx",
               "skill_display_name": "Model Evaluation in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11667,13 +11668,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "wr6S70i1Lx",
               "skill_display_name": "PyTorch in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "ML Fundamentals in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -11737,9 +11738,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "S3fKXvDrxY",
               "skill_display_name": "Terraform in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11774,9 +11775,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "S3fKXvDrxY",
               "skill_display_name": "Ansible in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11816,13 +11817,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "S3fKXvDrxY",
               "skill_display_name": "Airflow in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Infrastructure as Code in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -11881,9 +11882,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UXcQv7NaoH",
               "skill_display_name": "Data Pipelines in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11918,9 +11919,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UXcQv7NaoH",
               "skill_display_name": "Data Lakes & Warehouses in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11955,9 +11956,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UXcQv7NaoH",
               "skill_display_name": "Spark in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -11987,9 +11988,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UXcQv7NaoH",
               "skill_display_name": "Data Ingestion Arch. in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12019,9 +12020,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UXcQv7NaoH",
               "skill_display_name": "Kafka in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12051,13 +12052,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "UXcQv7NaoH",
               "skill_display_name": "Flink in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Data Engineering Basics in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12121,13 +12122,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "Jpx1WnkoIX",
               "skill_display_name": "Docker in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Containerization in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12201,9 +12202,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8il0zJr8Pu",
               "skill_display_name": "Cloud-native ML Services in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12233,13 +12234,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "8il0zJr8Pu",
               "skill_display_name": "AWS / Azure / GCP in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Cloud Computing in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12293,9 +12294,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "hd6tiM8Som",
               "skill_display_name": "Kubernetes in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12335,9 +12336,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "hd6tiM8Som",
               "skill_display_name": "KubeFlow in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12377,13 +12378,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "hd6tiM8Som",
               "skill_display_name": "Grafana in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Orchestration in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12442,9 +12443,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "5VTqRQkqtf",
               "skill_display_name": "GItLab in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12474,9 +12475,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "5VTqRQkqtf",
               "skill_display_name": "GitHub Actions in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12511,9 +12512,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "5VTqRQkqtf",
               "skill_display_name": "TensorFlow in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12558,13 +12559,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "5VTqRQkqtf",
               "skill_display_name": "MLFlow in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "CI/CD in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12628,9 +12629,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "H1fKFss42g",
               "skill_display_name": "Git in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12665,9 +12666,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "H1fKFss42g",
               "skill_display_name": "GitHub in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12702,9 +12703,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "H1fKFss42g",
               "skill_display_name": "Jenkins in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12729,13 +12730,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "H1fKFss42g",
               "skill_display_name": "CML in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Version Control Systems in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12779,9 +12780,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "RoGrDUhcU0",
               "skill_display_name": "Python in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12821,9 +12822,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "RoGrDUhcU0",
               "skill_display_name": "Go in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12858,13 +12859,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "RoGrDUhcU0",
               "skill_display_name": "DVC in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Programming Basics in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -12913,9 +12914,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "MLOps Components in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12950,9 +12951,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Version Control in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -12977,9 +12978,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "CI/CD in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13004,9 +13005,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Orchestration in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13026,9 +13027,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Experiment Tracking in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13048,9 +13049,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Data Lineage in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13065,9 +13066,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "MLOps Principles in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13097,9 +13098,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Model Training & Serving in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13129,9 +13130,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Bash in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13156,9 +13157,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "Monitoring & Observability in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13193,13 +13194,13 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "KBVeftjjaC",
               "parent_id": "CSinsaYZYq",
               "skill_display_name": "SQL in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "What is MLOps? in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -13263,13 +13264,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "VNfnS8OrXU",
               "skill_display_name": "SHAP in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Explainable AI in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -13333,9 +13334,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "al4miIvGCA",
               "skill_display_name": "PyTorch Mobile in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13360,9 +13361,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KBVeftjjaC",
               "parent_id": "al4miIvGCA",
               "skill_display_name": "Jetson in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13392,9 +13393,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KBVeftjjaC",
               "parent_id": "al4miIvGCA",
               "skill_display_name": "TFLite in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             },
             {
@@ -13419,13 +13420,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KBVeftjjaC",
               "parent_id": "al4miIvGCA",
               "skill_display_name": "LIME in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Edge AI in MLOps",
           "track_id": "KBVeftjjaC"
         },
@@ -13484,13 +13485,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KBVeftjjaC",
               "parent_id": "lVvaLgRkav",
               "skill_display_name": "Prometheus in MLOps",
-              "track_id": "KBVeftjjaC",
               "sub_skills": []
             }
           ],
-          "parent_id": "cmvA7L1rls",
+          "parent_id": "mlops",
           "skill_display_name": "Monitoring & Observability in MLOps",
           "track_id": "KBVeftjjaC"
         }

@@ -1,5 +1,6 @@
 {
   "track_id": "KifT1gdntb",
+  "track_slug": "software-architect",
   "track_name": "Software Architect",
   "skills": [
     {
@@ -32,9 +33,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "What is Software Architecture in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -49,9 +50,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "What is a Software Architect in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -66,9 +67,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Levels of Architecture in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -83,9 +84,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Application Architecture in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -100,9 +101,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Solution Architecture in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -122,9 +123,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Enterprise Architecture in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -164,9 +165,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Java / Kotlin / Scala / Swift in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -201,9 +202,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Python in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -223,9 +224,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Ruby in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -255,9 +256,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "Go in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -282,9 +283,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "KifT1gdntb",
           "parent_id": "myzpRLM01T",
           "skill_display_name": "JavaScript / TypeScript in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -322,9 +323,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "BHvT64Irvb",
           "skill_display_name": "Design & Architecture in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -339,9 +340,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "BHvT64Irvb",
           "skill_display_name": "Decision Making in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -356,9 +357,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "BHvT64Irvb",
           "skill_display_name": "Simplifying Things in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -401,9 +402,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "How to Code in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -423,9 +424,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "Documentation in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -440,9 +441,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "Communication in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -462,9 +463,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "Estimate and Evaluate in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -479,9 +480,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "Balance in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -496,9 +497,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "Consult & Coach in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -513,9 +514,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KifT1gdntb",
           "parent_id": "3pvvHgjIHH",
           "skill_display_name": "Marketing Skills in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -573,9 +574,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "ZOrIydU81F",
           "skill_display_name": "GitHub in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -633,9 +634,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "ki8CxZJgB3",
           "skill_display_name": ".NET Framework Based in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -668,9 +669,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "MVC, MVP, MVVM in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -690,9 +691,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "CQRS, Eventual Consistency in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -722,9 +723,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "OOP in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -744,9 +745,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "Actors in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -786,9 +787,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "ACID, CAP Theorem in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -813,9 +814,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "TDD in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -835,9 +836,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KifT1gdntb",
           "parent_id": "5MXZWqEd5u",
           "skill_display_name": "DDD in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -890,9 +891,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "nvknjex74i",
           "skill_display_name": "Git in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -917,9 +918,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "nvknjex74i",
           "skill_display_name": "Slack in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -944,9 +945,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "nvknjex74i",
           "skill_display_name": "Trello in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -996,9 +997,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "nvknjex74i",
           "skill_display_name": "Atlassian Tools in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1029,9 +1030,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "YzpmkrD0y7",
           "skill_display_name": "Apache Spark in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1051,9 +1052,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "YzpmkrD0y7",
           "skill_display_name": "Hadoop in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1068,9 +1069,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "YzpmkrD0y7",
           "skill_display_name": "Datawarehouse Principles in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1097,9 +1098,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "Cj1ZqBTgzn",
           "skill_display_name": "PMI in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1119,9 +1120,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "Cj1ZqBTgzn",
           "skill_display_name": "ITIL in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1136,9 +1137,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "Cj1ZqBTgzn",
           "skill_display_name": "RUP in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1158,9 +1159,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "Cj1ZqBTgzn",
           "skill_display_name": "Prince2 in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1192,9 +1193,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "wnTdtiIRqi",
           "skill_display_name": "LeSS in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1214,9 +1215,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "wnTdtiIRqi",
           "skill_display_name": "SaFE in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1241,9 +1242,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "wnTdtiIRqi",
           "skill_display_name": "XP in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1268,9 +1269,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "wnTdtiIRqi",
           "skill_display_name": "Kanban in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1300,9 +1301,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "wnTdtiIRqi",
           "skill_display_name": "Scrum in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1350,9 +1351,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "lVCKBbSs95",
           "skill_display_name": "Microservices in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1372,9 +1373,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "lVCKBbSs95",
           "skill_display_name": "Serverless in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1389,9 +1390,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "lVCKBbSs95",
           "skill_display_name": "Client / Server in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1406,9 +1407,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "lVCKBbSs95",
           "skill_display_name": "Layered in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1428,9 +1429,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "lVCKBbSs95",
           "skill_display_name": "Distributed Systems in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1445,9 +1446,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "lVCKBbSs95",
           "skill_display_name": "Service Oriented in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1500,9 +1501,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Hashing Algorithms in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1522,9 +1523,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "PKI in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1554,9 +1555,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "OWASP in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1601,9 +1602,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "ywam5BDhEb",
           "skill_display_name": "Auth Strategies in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1646,9 +1647,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "DGGFB8ybci",
           "skill_display_name": "Hadoop, Spark, MapReduce in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1668,9 +1669,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "DGGFB8ybci",
           "skill_display_name": "ETL, Datawarehouses in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1695,9 +1696,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "DGGFB8ybci",
           "skill_display_name": "SQL Databases in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1717,9 +1718,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "DGGFB8ybci",
           "skill_display_name": "NoSQL Databases in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1777,9 +1778,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "nqpfWOoO5Y",
           "skill_display_name": "gRPC in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1804,9 +1805,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "nqpfWOoO5Y",
           "skill_display_name": "ESB, SOAP in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1831,9 +1832,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "nqpfWOoO5Y",
           "skill_display_name": "REST in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1868,9 +1869,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "nqpfWOoO5Y",
           "skill_display_name": "GraphQL in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1895,9 +1896,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "nqpfWOoO5Y",
           "skill_display_name": "BPM, BPEL in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1917,9 +1918,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "nqpfWOoO5Y",
           "skill_display_name": "Messaging Queues in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -1952,9 +1953,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "mLK8fL1USR",
           "skill_display_name": "Reactive Programming in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -1979,9 +1980,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "mLK8fL1USR",
           "skill_display_name": "Functional Programming in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2006,9 +2007,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "mLK8fL1USR",
           "skill_display_name": "React, Vue, Angular in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2028,9 +2029,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "mLK8fL1USR",
           "skill_display_name": "SPA, SSR, SSG in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2050,9 +2051,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "mLK8fL1USR",
           "skill_display_name": "Microfrontends in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2072,9 +2073,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "mLK8fL1USR",
           "skill_display_name": "W3C and WHATWG in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -2117,9 +2118,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "6jLi9T2DiE",
           "skill_display_name": "SOLID in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2139,9 +2140,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "6jLi9T2DiE",
           "skill_display_name": "BABOK in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2161,9 +2162,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "6jLi9T2DiE",
           "skill_display_name": "IAF in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2193,9 +2194,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "6jLi9T2DiE",
           "skill_display_name": "UML in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2215,9 +2216,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "6jLi9T2DiE",
           "skill_display_name": "TOGAF in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -2277,9 +2278,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "F8ozUZh7bJ",
           "skill_display_name": "OSI in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2299,9 +2300,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "F8ozUZh7bJ",
           "skill_display_name": "TCP/IP Model in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2351,9 +2352,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "F8ozUZh7bJ",
           "skill_display_name": "HTTP, HTTPS in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2368,9 +2369,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "F8ozUZh7bJ",
           "skill_display_name": "Proxies in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2390,9 +2391,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "F8ozUZh7bJ",
           "skill_display_name": "Firewalls in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -2440,9 +2441,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Infrastructure as Code in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2467,9 +2468,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Cloud Providers in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2494,9 +2495,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Serverless Concepts in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2531,9 +2532,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Linux / Unix in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2558,9 +2559,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Service Mesh in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2585,9 +2586,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "CI / CD in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2632,9 +2633,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Containers in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2649,9 +2650,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "KifT1gdntb",
           "parent_id": "vvv0mrYzQJ",
           "skill_display_name": "Cloud Design Patterns in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -2689,9 +2690,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "KifT1gdntb",
           "parent_id": "fIWuSQ3tv9",
           "skill_display_name": "MS Dynamics in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2706,9 +2707,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "KifT1gdntb",
           "parent_id": "fIWuSQ3tv9",
           "skill_display_name": "SAP ERP, HANA, Business Objects in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2728,9 +2729,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "KifT1gdntb",
           "parent_id": "fIWuSQ3tv9",
           "skill_display_name": "EMC DMS in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2750,9 +2751,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "KifT1gdntb",
           "parent_id": "fIWuSQ3tv9",
           "skill_display_name": "IBM BPM in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         },
         {
@@ -2772,9 +2773,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "KifT1gdntb",
           "parent_id": "fIWuSQ3tv9",
           "skill_display_name": "Salesforce in Software Architect",
-          "track_id": "KifT1gdntb",
           "sub_skills": []
         }
       ],
@@ -2786,7 +2787,7 @@
   "frameworks": [],
   "related_topics": [
     {
-      "related_id": "GbkWeFVBvq",
+      "related_id": "system-design",
       "related_name": "System Design",
       "source_roadmap": "system-design",
       "skills": [
@@ -2820,9 +2821,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "jG1LvqD7fi",
               "skill_display_name": "What is System Design? in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -2852,13 +2853,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "jG1LvqD7fi",
               "skill_display_name": "How to approach System Design? in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Introduction in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -2896,13 +2897,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "8C9lvcLT4q",
               "skill_display_name": "CAP Theorem in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "CP - Consistency + Partition Tolerance in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -2929,7 +2930,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Latency vs Throughput in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -2961,7 +2962,7 @@
           ],
           "skill_order_in_track": 4,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Availability vs Consistency in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -2990,9 +2991,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "8h3nO1yUI3",
               "skill_display_name": "Weak Consistency in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3007,9 +3008,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "8h3nO1yUI3",
               "skill_display_name": "Eventual Consistency in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3024,13 +3025,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "8h3nO1yUI3",
               "skill_display_name": "Strong Consistency in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Consistency Patterns in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3058,13 +3059,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "TLicGfChC5",
               "skill_display_name": "Fail-Over in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Active - Passive in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3092,13 +3093,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "sda2ERMQxD",
               "skill_display_name": "Replication in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Master - Master in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3125,7 +3126,7 @@
           ],
           "skill_order_in_track": 8,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Availability Patterns in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3153,13 +3154,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "hoLaIZDpsz",
               "skill_display_name": "Availability in Numbers in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Availability in Parallel vs Sequence in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3188,9 +3189,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "HGXLyMgBL1",
               "skill_display_name": "Event-Driven in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3205,9 +3206,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "HGXLyMgBL1",
               "skill_display_name": "Schedule Driven in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3222,13 +3223,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "HGXLyMgBL1",
               "skill_display_name": "Returning Results in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Background Jobs in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3282,13 +3283,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "d91oHBIxYU",
               "skill_display_name": "Microservices in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Domain Name System in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3332,9 +3333,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "FJszRwPr8q",
               "skill_display_name": "Pull CDNs in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3349,13 +3350,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "FJszRwPr8q",
               "skill_display_name": "Push CDNs in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Content Delivery Networks in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3409,9 +3410,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "x54Hk1OOjh",
               "skill_display_name": "LB vs Reverse Proxy in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3426,9 +3427,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "x54Hk1OOjh",
               "skill_display_name": "Load Balancing Algorithms in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3443,9 +3444,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "x54Hk1OOjh",
               "skill_display_name": "Layer 7 Load Balancing in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3460,9 +3461,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "x54Hk1OOjh",
               "skill_display_name": "Layer 4 Load Balancing in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3477,13 +3478,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "x54Hk1OOjh",
               "skill_display_name": "Horizontal Scaling in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Load Balancers in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3517,13 +3518,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "xZxNF3SU6I",
               "skill_display_name": "Service Discovery in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Application Layer in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3551,9 +3552,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "wbhhXtFxIQ",
               "skill_display_name": "Key-Value Store in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3568,9 +3569,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "wbhhXtFxIQ",
               "skill_display_name": "Document Store in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3585,9 +3586,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "wbhhXtFxIQ",
               "skill_display_name": "Wide Column Store in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3607,13 +3608,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "wbhhXtFxIQ",
               "skill_display_name": "Graph Databases in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "NoSQL in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3657,13 +3658,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "xEO4emTzhJ",
               "skill_display_name": "SQL vs NoSQL in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Databases in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3680,7 +3681,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Caching in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3724,9 +3725,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "I9Z7sMkPAL",
               "skill_display_name": "Back Pressure in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3741,9 +3742,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "I9Z7sMkPAL",
               "skill_display_name": "Task Queues in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3773,13 +3774,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "I9Z7sMkPAL",
               "skill_display_name": "Message Queues in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Asynchronism in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -3802,9 +3803,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "Replication in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3824,9 +3825,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "Sharding in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3841,9 +3842,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "Federation in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3858,9 +3859,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "Denormalization in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3880,9 +3881,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "SQL Tuning in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3907,9 +3908,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "HTTP in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3939,9 +3940,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "TCP in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3956,9 +3957,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "RPC in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -3973,9 +3974,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "gRPC in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4000,9 +4001,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "REST in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4027,13 +4028,13 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "KifT1gdntb",
               "parent_id": "RsrR07cEr8",
               "skill_display_name": "GraphQL in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "RDBMS in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4061,9 +4062,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "KsEms1Q1Vs",
               "skill_display_name": "Refresh Ahead in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4078,9 +4079,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "KsEms1Q1Vs",
               "skill_display_name": "Write-behind in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4095,9 +4096,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "KsEms1Q1Vs",
               "skill_display_name": "Write-through in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4112,13 +4113,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "KsEms1Q1Vs",
               "skill_display_name": "Cache Aside in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Strategies in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4140,7 +4141,7 @@
           ],
           "skill_order_in_track": 21,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Idempotent Operations in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4179,13 +4180,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sMHpLm3Dl",
               "skill_display_name": "UDP in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Communication in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4208,9 +4209,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "ejO4FI9SbV",
               "skill_display_name": "Client Caching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4225,9 +4226,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "ejO4FI9SbV",
               "skill_display_name": "CDN Caching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4242,9 +4243,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "ejO4FI9SbV",
               "skill_display_name": "Web Server Caching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4269,9 +4270,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "ejO4FI9SbV",
               "skill_display_name": "Database Caching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4286,13 +4287,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "ejO4FI9SbV",
               "skill_display_name": "Application Caching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Types of Caching in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4309,7 +4310,7 @@
           ],
           "skill_order_in_track": 24,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Cloud Design Patterns in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4338,9 +4339,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Strangler Fig in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4355,9 +4356,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Sidecar in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4372,9 +4373,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Static Content Hosting in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4389,9 +4390,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Leader Election in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4406,9 +4407,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "CQRS in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4423,9 +4424,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Pipes & Filters in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4440,9 +4441,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Ambassador in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4457,9 +4458,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Gateway Routing in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4474,9 +4475,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Gateway Offloading in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4491,9 +4492,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Gateway Aggregation in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4508,9 +4509,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "External Config Store in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4525,9 +4526,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Compute Resource Consolidation in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4542,9 +4543,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Backends for Frontend in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4559,13 +4560,13 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "KifT1gdntb",
               "parent_id": "LSQsymzMmc",
               "skill_display_name": "Anti-Corruption Layer in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Design & Implementation in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4594,9 +4595,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Valet Key in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4611,9 +4612,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Static Content Hosting in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4628,9 +4629,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Sharding in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4645,9 +4646,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Materialized View in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4662,9 +4663,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Index Table in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4684,9 +4685,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Event Sourcing in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4701,9 +4702,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "CQRS in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4718,13 +4719,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "VQqnyoXO7w",
               "skill_display_name": "Cache-Aside in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Data Management in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4758,9 +4759,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Sequential Convoy in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4775,9 +4776,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Scheduling Agent Supervisor in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4792,9 +4793,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Queue-Based Load Leveling in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4809,9 +4810,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Publisher/Subscriber in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4826,9 +4827,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Priority Queue in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4843,9 +4844,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Pipes and Filters in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4860,9 +4861,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Competing Consumers in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4877,9 +4878,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Choreography in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4894,9 +4895,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Claim Check in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4911,13 +4912,13 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "i18qsI44c5",
               "skill_display_name": "Async Request Reply in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Messaging in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4934,7 +4935,7 @@
           ],
           "skill_order_in_track": 28,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Reliability Patterns in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -4968,9 +4969,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "WxN8beTgBI",
               "skill_display_name": "Deployment Stamps in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -4985,9 +4986,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "WxN8beTgBI",
               "skill_display_name": "Throttling in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5007,9 +5008,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "WxN8beTgBI",
               "skill_display_name": "Geodes in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5029,9 +5030,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "WxN8beTgBI",
               "skill_display_name": "Health Endpoint Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5046,13 +5047,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "WxN8beTgBI",
               "skill_display_name": "Queue-Based Load Leveling in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Availability in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -5086,9 +5087,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "AV15Dm5rD6",
               "skill_display_name": "Deployment Stamps in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5103,9 +5104,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "AV15Dm5rD6",
               "skill_display_name": "Geodes in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5125,9 +5126,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "AV15Dm5rD6",
               "skill_display_name": "Bulkhead in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5147,9 +5148,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "AV15Dm5rD6",
               "skill_display_name": "Health Endpoint Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5169,13 +5170,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "AV15Dm5rD6",
               "skill_display_name": "Circuit Breaker in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "High Availability in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -5209,9 +5210,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Bulkhead in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5231,9 +5232,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Circuit Breaker in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5253,9 +5254,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Compensating Transaction in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5275,9 +5276,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Health Endpoint Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5292,9 +5293,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Leader Election in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5309,9 +5310,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Queue-Based Load Leveling in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5326,9 +5327,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Retry in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5343,13 +5344,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "TtpGGApPLh",
               "skill_display_name": "Scheduler Agent Supervisor in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Resiliency in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -5378,9 +5379,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "mb6hnkSoH9",
               "skill_display_name": "Federated Identity in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5395,9 +5396,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "mb6hnkSoH9",
               "skill_display_name": "Gatekeeper in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5412,13 +5413,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "mb6hnkSoH9",
               "skill_display_name": "Valet Key in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Security in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -5445,7 +5446,7 @@
           ],
           "skill_order_in_track": 33,
           "sub_skills": [],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Performance vs Scalability in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -5474,9 +5475,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Busy Database in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5491,9 +5492,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Improper Instantiation in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5508,9 +5509,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Busy Frontend in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5525,9 +5526,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Monolithic Persistence in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5542,9 +5543,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Chatty I/O in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5559,9 +5560,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Noisy Neighbor in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5581,9 +5582,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Retry Storm in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5598,9 +5599,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Synchronous I/O in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5615,9 +5616,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "No Caching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5632,13 +5633,13 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "miO3uuqYUR",
               "skill_display_name": "Extraneous Fetching in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Performance Antipatterns in System Design",
           "track_id": "KifT1gdntb"
         },
@@ -5667,9 +5668,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Health Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5684,9 +5685,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Availability Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5701,9 +5702,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Security Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5718,9 +5719,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Usage Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5740,9 +5741,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Instrumentation in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5757,9 +5758,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Visualization & Alerts in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5774,20 +5775,20 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "hTeQb3DFOi",
               "skill_display_name": "Performance Monitoring in System Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "GbkWeFVBvq",
+          "parent_id": "system-design",
           "skill_display_name": "Monitoring in System Design",
           "track_id": "KifT1gdntb"
         }
       ]
     },
     {
-      "related_id": "2HCAwNkIum",
+      "related_id": "api-design",
       "related_name": "API Design",
       "source_roadmap": "api-design",
       "skills": [
@@ -5831,9 +5832,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5863,9 +5864,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "What are APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5885,9 +5886,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Versions in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5912,9 +5913,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "URL, Query & Path Parameters in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5934,9 +5935,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Methods in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5956,9 +5957,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Content Negotiation in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -5988,9 +5989,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Status Codes in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6015,9 +6016,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Understand TCP / IP in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6042,9 +6043,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Headers in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6074,9 +6075,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Basics of DNS in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6096,9 +6097,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "Cookies in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6123,9 +6124,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "CORS in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6150,13 +6151,13 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "KifT1gdntb",
               "parent_id": "RDgPY6O1OY",
               "skill_display_name": "HTTP Caching in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Learn the Basics in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6183,7 +6184,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Building JSON / RESTful APIs in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6232,9 +6233,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Basic Auth in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6264,9 +6265,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Web Sockets in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6286,9 +6287,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Server Sent Events in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6308,13 +6309,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "7lXZ8J5YA8",
               "skill_display_name": "Streaming Responses in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Real-time APIs in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6342,9 +6343,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "REST Principles in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6364,9 +6365,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "URI Design in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6391,9 +6392,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "Resource modeling in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6413,9 +6414,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "Naming Conventions in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6440,9 +6441,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "Versioning Strategies in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6467,13 +6468,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "3sm6z9TKDR",
               "skill_display_name": "HATEOAS in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Design First in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6517,9 +6518,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "RESTful APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6539,9 +6540,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "Simple JSON APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6561,9 +6562,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "SOAP APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6588,9 +6589,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "gRPC APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6620,13 +6621,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "jDpR9NAdC7",
               "skill_display_name": "GraphQL APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Different API Styles in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6659,9 +6660,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "CRUD Operations in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6681,9 +6682,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "Filtering, Sorting & Search in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6708,9 +6709,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "Pagination in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6750,13 +6751,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "2Sj3YHhkDC",
               "skill_display_name": "Idempotency in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Handling data & requests in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6794,9 +6795,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "wmDYXFWeIu",
               "skill_display_name": "Rate Limiting in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6821,9 +6822,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "wmDYXFWeIu",
               "skill_display_name": "Error Handling in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6843,13 +6844,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
-              "parent_id": "wmDYXFWeIu",
-              "skill_display_name": "RFC 7807 - Problem Details in API Design",
               "track_id": "KifT1gdntb",
+              "parent_id": "wmDYXFWeIu",
+              "skill_display_name": "RFC 7807 -  Problem Details in API Design",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Traffic control & Error handling in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6893,9 +6894,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "peTHVLmuwz",
               "skill_display_name": "PII in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6915,13 +6916,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "peTHVLmuwz",
               "skill_display_name": "HIPAA in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Standards and Compliance in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -6965,9 +6966,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "JWT in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -6992,9 +6993,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "Token Based Auth in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7024,9 +7025,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "OAuth 2.0 in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7046,9 +7047,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "OIDC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7073,9 +7074,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "DAC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7100,9 +7101,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "PBAC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7127,9 +7128,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "Session Based Auth in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7154,9 +7155,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "MAC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7181,13 +7182,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "AMS2yaJZzX",
               "skill_display_name": "ReBAC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Authentication Methods in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7221,9 +7222,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "fco75XJGiI",
               "skill_display_name": "ABAC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7248,13 +7249,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "fco75XJGiI",
               "skill_display_name": "RBAC in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Authorization Methods in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7293,9 +7294,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "Pz6SJlPPEB",
               "skill_display_name": "Key Generation & Rotation in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7310,13 +7311,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "Pz6SJlPPEB",
               "skill_display_name": "Scopes & Permissions in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Keys & Management in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7355,9 +7356,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Best Practices in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7377,9 +7378,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Common Vulnerabilities in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7404,9 +7405,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Caching Strategies in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7431,9 +7432,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Load Balancing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7458,9 +7459,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Rate Limiting / Throttling in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7480,9 +7481,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Profiling and Monitoring in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7517,9 +7518,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Error Handling / Retries in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7539,9 +7540,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Performance Metrics in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7561,13 +7562,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "fBXA8N3V7L",
               "skill_display_name": "Performance Testing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Security in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7616,9 +7617,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Swagger / Open API in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7638,9 +7639,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Readme.com in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7660,9 +7661,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Stoplight in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7687,13 +7688,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "5NuPaKOa7k",
               "skill_display_name": "Postman in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Documentation Tools in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7737,9 +7738,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Synchronous vs Asynchronous APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7764,9 +7765,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Event Driven Architecture in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7791,9 +7792,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "API Gateways in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7818,9 +7819,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Microservices Architecture in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7855,9 +7856,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Webhooks vs Polling in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7877,9 +7878,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "BFF Pattern in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7899,9 +7900,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Batch Processing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -7921,13 +7922,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "f2bOLdWKBm",
               "skill_display_name": "Messaging Queues in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Performance in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7944,7 +7945,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Integration Patterns in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -7983,9 +7984,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Unit Testing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8005,9 +8006,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Integration Testing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8027,9 +8028,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Functional Testing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8054,9 +8055,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Load Testing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8081,9 +8082,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Mocking APIs in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8108,13 +8109,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "5L6H3JGcpH",
               "skill_display_name": "Contract Testing in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Testing in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -8158,9 +8159,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "2gamNhOVdj",
               "skill_display_name": "Kafka in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8180,13 +8181,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "2gamNhOVdj",
               "skill_display_name": "Rabbit MQ in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "Observability in API Design",
           "track_id": "KifT1gdntb"
         },
@@ -8230,9 +8231,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "5bhfh70llQ",
               "skill_display_name": "GDPR in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8252,9 +8253,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "5bhfh70llQ",
               "skill_display_name": "CCPA in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8274,20 +8275,20 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "5bhfh70llQ",
               "skill_display_name": "PCI DSS in API Design",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "2HCAwNkIum",
+          "parent_id": "api-design",
           "skill_display_name": "API Lifecycle Management in API Design",
           "track_id": "KifT1gdntb"
         }
       ]
     },
     {
-      "related_id": "qLHpBCRMoz",
+      "related_id": "design-system",
       "related_name": "Design System",
       "source_roadmap": "design-system",
       "skills": [
@@ -8341,9 +8342,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "7nUT6P6ThY",
               "skill_display_name": "What is a Design System? in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8363,9 +8364,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "7nUT6P6ThY",
               "skill_display_name": "What is Atomic Design in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8390,9 +8391,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "7nUT6P6ThY",
               "skill_display_name": "Need of Design System in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8412,9 +8413,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "7nUT6P6ThY",
               "skill_display_name": "Design System vs Component Library in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8429,9 +8430,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "7nUT6P6ThY",
               "skill_display_name": "Stakeholders Involved in Building in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8461,13 +8462,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "7nUT6P6ThY",
               "skill_display_name": "Design System Examples in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Understand the Basics in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -8496,9 +8497,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Component in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8523,9 +8524,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Component Library in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8555,9 +8556,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Design Language in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8587,9 +8588,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Governance in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8604,9 +8605,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8621,9 +8622,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Pattern in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8638,9 +8639,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Pilot in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8655,9 +8656,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "Token in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8672,13 +8673,13 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "TXr65yte9X",
               "skill_display_name": "UI Kit in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Terminology in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -8701,9 +8702,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "A7gMA7yYB6",
               "skill_display_name": "Icons in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8718,9 +8719,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "A7gMA7yYB6",
               "skill_display_name": "Sizing in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8735,9 +8736,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "A7gMA7yYB6",
               "skill_display_name": "Visual Forms in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8752,9 +8753,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "A7gMA7yYB6",
               "skill_display_name": "Color in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8769,9 +8770,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "A7gMA7yYB6",
               "skill_display_name": "Spaces in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8786,13 +8787,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "A7gMA7yYB6",
               "skill_display_name": "Typography in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Identify Design Elements in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -8815,9 +8816,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Avatar in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8832,9 +8833,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Banners in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8849,9 +8850,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Badges in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8866,9 +8867,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Cards in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8883,9 +8884,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Forms in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8900,9 +8901,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Buttons in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8917,9 +8918,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "Dropdowns in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8934,13 +8935,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "mw8xkS8FXm",
               "skill_display_name": "...other in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Identify Components in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -8963,9 +8964,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "ggoWYYKAew",
               "skill_display_name": "Writing Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8980,9 +8981,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "ggoWYYKAew",
               "skill_display_name": "Tone of Voice in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -8997,9 +8998,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "ggoWYYKAew",
               "skill_display_name": "Terminology in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9014,9 +9015,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "ggoWYYKAew",
               "skill_display_name": "Design Principles in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9036,13 +9037,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "ggoWYYKAew",
               "skill_display_name": "Vision in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Brand in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9074,7 +9075,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Creating Design Language in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9097,9 +9098,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "IErDUAe5S3",
               "skill_display_name": "Accessibility in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9114,9 +9115,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "IErDUAe5S3",
               "skill_display_name": "Functional Colors in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9131,9 +9132,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "IErDUAe5S3",
               "skill_display_name": "Dark Mode in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9148,13 +9149,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "IErDUAe5S3",
               "skill_display_name": "Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Colors in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9177,9 +9178,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "qLKzZ9QGZm",
               "skill_display_name": "Units in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9194,9 +9195,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "qLKzZ9QGZm",
               "skill_display_name": "Grid in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9211,9 +9212,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "qLKzZ9QGZm",
               "skill_display_name": "Breakpoints in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9228,13 +9229,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "qLKzZ9QGZm",
               "skill_display_name": "Spacking in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Layout in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9257,9 +9258,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "AJ0oGsAWmQ",
               "skill_display_name": "Monochrome Version in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9274,9 +9275,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "AJ0oGsAWmQ",
               "skill_display_name": "Small Use Guidance in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9291,9 +9292,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "AJ0oGsAWmQ",
               "skill_display_name": "Placement Guidance in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9318,9 +9319,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "AJ0oGsAWmQ",
               "skill_display_name": "Usage Guidance in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9335,13 +9336,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "AJ0oGsAWmQ",
               "skill_display_name": "File Formats in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Logo in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9370,9 +9371,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Avatar in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9387,9 +9388,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Input Text in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9404,9 +9405,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Banner in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9421,9 +9422,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Input Checkbox in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9438,9 +9439,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Badge in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9455,9 +9456,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Input Radio in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9472,9 +9473,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Button in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9489,9 +9490,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Input Switch in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9506,9 +9507,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Card in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9523,9 +9524,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "List in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9540,9 +9541,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Carousel in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9557,9 +9558,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Loading Indicator in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9574,9 +9575,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Dropdown in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9591,9 +9592,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Modal in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9608,9 +9609,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Icon in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9625,9 +9626,9 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Tabs in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9642,9 +9643,9 @@
                 }
               ],
               "skill_order_in_parent": 17,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Select in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9659,9 +9660,9 @@
                 }
               ],
               "skill_order_in_parent": 18,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Toast in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9676,9 +9677,9 @@
                 }
               ],
               "skill_order_in_parent": 19,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Textarea in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9693,13 +9694,13 @@
                 }
               ],
               "skill_order_in_parent": 20,
+              "track_id": "KifT1gdntb",
               "parent_id": "tsX6ZWbOO6",
               "skill_display_name": "Tooltip in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Defining Design Tokens in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9722,9 +9723,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "9oFwLLFUJM",
               "skill_display_name": "Responsiveness in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9739,9 +9740,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "9oFwLLFUJM",
               "skill_display_name": "Grid Relation in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9756,9 +9757,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "9oFwLLFUJM",
               "skill_display_name": "Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9773,9 +9774,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "9oFwLLFUJM",
               "skill_display_name": "Readability in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9790,13 +9791,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "9oFwLLFUJM",
               "skill_display_name": "Performance in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Typography in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9834,9 +9835,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "4koBG2YJbC",
               "skill_display_name": "Accessibility in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9851,9 +9852,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "4koBG2YJbC",
               "skill_display_name": "User Onboarding in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9868,13 +9869,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "4koBG2YJbC",
               "skill_display_name": "Microcopy Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Guidelines in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -9897,9 +9898,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Accessibility in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9914,9 +9915,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Style in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9931,9 +9932,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Naming in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9948,9 +9949,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Grid Relation in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9965,9 +9966,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Sizes in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9982,9 +9983,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Keywords in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -9999,9 +10000,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Reserved Icons in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10016,13 +10017,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "w1f1tipUUD",
               "skill_display_name": "Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Iconography in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10045,9 +10046,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "jynio93KMH",
               "skill_display_name": "Design Editor in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10062,9 +10063,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "jynio93KMH",
               "skill_display_name": "Plugins in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10079,9 +10080,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "jynio93KMH",
               "skill_display_name": "Version Control in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10096,13 +10097,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "jynio93KMH",
               "skill_display_name": "Contribution Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Design in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10119,7 +10120,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Creating Core Components in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10136,7 +10137,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Tooling in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10159,9 +10160,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Component Catalog in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10176,9 +10177,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Documentation in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10193,9 +10194,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Code Style in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10210,9 +10211,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Unit Testing in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10227,9 +10228,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Accessibility Testing in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10244,9 +10245,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Semantic Versioning in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10261,9 +10262,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Release Strategy in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10278,9 +10279,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Commit Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10295,9 +10296,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "PR Templates in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10312,13 +10313,13 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "KifT1gdntb",
               "parent_id": "JiMb3MvfR3",
               "skill_display_name": "Contribution Guidelines in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Development in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10341,9 +10342,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "lwAgRTVlpO",
               "skill_display_name": "Roadmap in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10358,9 +10359,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "lwAgRTVlpO",
               "skill_display_name": "Milestones in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10375,13 +10376,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "lwAgRTVlpO",
               "skill_display_name": "Ticketing in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Task Management in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10398,7 +10399,7 @@
           ],
           "skill_order_in_track": 19,
           "sub_skills": [],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Project Management in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10421,9 +10422,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "g8mJau1VNM",
               "skill_display_name": "Component Analytics in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10438,9 +10439,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "g8mJau1VNM",
               "skill_display_name": "Logging in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10455,9 +10456,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "g8mJau1VNM",
               "skill_display_name": "Tooling Analytics in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10472,13 +10473,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "g8mJau1VNM",
               "skill_display_name": "Service and Health Metrics in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Analytics in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10501,9 +10502,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "stmJpVQ4US",
               "skill_display_name": "Community Meetings in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10518,9 +10519,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "stmJpVQ4US",
               "skill_display_name": "Communication Channel in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10535,9 +10536,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "stmJpVQ4US",
               "skill_display_name": "Open Hours in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10552,13 +10553,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "stmJpVQ4US",
               "skill_display_name": "FAQs in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Communications in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10602,9 +10603,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "0M8cJlPqXX",
               "skill_display_name": "Making it from Scratch in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10619,9 +10620,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "0M8cJlPqXX",
               "skill_display_name": "Making it from Existing Design in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10636,9 +10637,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "0M8cJlPqXX",
               "skill_display_name": "Performing a Visual Audit in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10653,13 +10654,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "KifT1gdntb",
               "parent_id": "0M8cJlPqXX",
               "skill_display_name": "Identify Existing Design Process in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Making a Design System in Design System",
           "track_id": "KifT1gdntb"
         },
@@ -10688,9 +10689,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "5a8fZDVXTC",
               "skill_display_name": "A/B Tests & Experiments in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10705,9 +10706,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "5a8fZDVXTC",
               "skill_display_name": "Regional Requirements in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10722,20 +10723,20 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "KifT1gdntb",
               "parent_id": "5a8fZDVXTC",
               "skill_display_name": "Documentation in Design System",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "qLHpBCRMoz",
+          "parent_id": "design-system",
           "skill_display_name": "Existing Design Analysis in Design System",
           "track_id": "KifT1gdntb"
         }
       ]
     },
     {
-      "related_id": "8cGpwVkfWj",
+      "related_id": "code-review",
       "related_name": "Code Review",
       "source_roadmap": "code-review",
       "skills": [
@@ -10752,9 +10753,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 1,
+              "track_id": "KifT1gdntb",
               "parent_id": "cWJxdPJSDV",
               "skill_display_name": "Code Styles in Code Review",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             },
             {
@@ -10763,13 +10764,13 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 2,
+              "track_id": "KifT1gdntb",
               "parent_id": "cWJxdPJSDV",
               "skill_display_name": "Tests in Code Review",
-              "track_id": "KifT1gdntb",
               "sub_skills": []
             }
           ],
-          "parent_id": "8cGpwVkfWj",
+          "parent_id": "code-review",
           "skill_display_name": "Documentation in Code Review",
           "track_id": "KifT1gdntb"
         },
@@ -10780,7 +10781,7 @@
           "rsc": [],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "8cGpwVkfWj",
+          "parent_id": "code-review",
           "skill_display_name": "Implementation Semantics in Code Review",
           "track_id": "KifT1gdntb"
         },
@@ -10802,7 +10803,7 @@
           ],
           "skill_order_in_track": 3,
           "sub_skills": [],
-          "parent_id": "8cGpwVkfWj",
+          "parent_id": "code-review",
           "skill_display_name": "API Semantics in Code Review",
           "track_id": "KifT1gdntb"
         }

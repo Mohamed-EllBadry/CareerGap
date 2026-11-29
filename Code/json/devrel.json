@@ -1,5 +1,6 @@
 {
   "track_id": "BbMwT9xSJP",
+  "track_slug": "devrel",
   "track_name": "Developer Relations",
   "skills": [
     {
@@ -27,9 +28,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "gBG6GYpL8Y",
           "skill_display_name": "Understanding APIs in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -54,9 +55,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "gBG6GYpL8Y",
           "skill_display_name": "Building SDKs in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -71,9 +72,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "gBG6GYpL8Y",
           "skill_display_name": "Writing Documentation in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -131,9 +132,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Git in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -153,9 +154,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "GitHub in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -170,9 +171,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Collaborations in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -192,9 +193,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Cross-Promotion in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -209,9 +210,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Guest Blogging in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -226,9 +227,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "SEO Basics in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -243,9 +244,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "1bpSf3q8zj",
           "skill_display_name": "Writing Process in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -283,9 +284,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Advocacy in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -305,9 +306,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "History and Evolution in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -327,9 +328,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Education in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -354,9 +355,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Importance of DevRel in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -381,9 +382,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Community Support in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -403,9 +404,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Developer Experience in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -430,9 +431,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Content Creation in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -457,9 +458,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Developer Journey in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -479,9 +480,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Feedback Loop in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -501,9 +502,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "PV7fH61AJw",
           "skill_display_name": "Developer Marketing in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -553,9 +554,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ckB47566vw",
           "skill_display_name": "Rules of Three in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -570,9 +571,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ckB47566vw",
           "skill_display_name": "PechaKucha in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -587,9 +588,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ckB47566vw",
           "skill_display_name": "Storytelling in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -604,9 +605,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ckB47566vw",
           "skill_display_name": "Mind Mapping in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -621,9 +622,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ckB47566vw",
           "skill_display_name": "Visualization in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -666,9 +667,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "QbAo5wKyy8",
           "skill_display_name": "Social Media in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -693,9 +694,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "QbAo5wKyy8",
           "skill_display_name": "Technical Documentation in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -720,9 +721,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "QbAo5wKyy8",
           "skill_display_name": "Blog Posts in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -787,9 +788,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "9Yk7tPppRx",
           "skill_display_name": "Networking in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -804,9 +805,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "9Yk7tPppRx",
           "skill_display_name": "Online Communities in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -821,9 +822,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "9Yk7tPppRx",
           "skill_display_name": "Event Participation in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -866,9 +867,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "JetBrains IDEs in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -903,9 +904,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "VS Code in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -920,9 +921,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "Managing Discussions in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -937,9 +938,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "Issues & Pull Requests in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -954,9 +955,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "Labelling and Cleanup in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -971,9 +972,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "Milestones & Releases in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -988,9 +989,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "eWnTAhS2j1",
           "skill_display_name": "Public Backlog in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1023,9 +1024,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ieSZNhmRKZ",
           "skill_display_name": "The Hook in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1045,9 +1046,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ieSZNhmRKZ",
           "skill_display_name": "Contrast Principle in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1062,9 +1063,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ieSZNhmRKZ",
           "skill_display_name": "Handouts in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1079,9 +1080,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ieSZNhmRKZ",
           "skill_display_name": "Repetition & Reinforcement in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1119,9 +1120,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Active Listening in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1136,9 +1137,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Anticipate Questions in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1158,9 +1159,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Be Concise in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1175,9 +1176,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Managing Difficult Questions in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1192,9 +1193,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Recognition Programs in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1214,9 +1215,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Encouraging Participation in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1236,9 +1237,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "yfQPrKWbhi",
           "skill_display_name": "Conflict Resolution in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1276,9 +1277,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Identifying Audience in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1293,9 +1294,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Platform Selection in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1310,9 +1311,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Initial Outreach in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1332,9 +1333,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Community Guidelines in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1354,9 +1355,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Feedback Collection in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1376,9 +1377,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Code of Conduct in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1393,9 +1394,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Surveys in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1410,9 +1411,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Rules and Policies in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1427,9 +1428,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Post Event Followup in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1449,9 +1450,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Execution in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1466,9 +1467,9 @@
             }
           ],
           "skill_order_in_parent": 11,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Y6bblBbXKe",
           "skill_display_name": "Promotion in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1506,9 +1507,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "JW74aVnlz3",
           "skill_display_name": "Moderation in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1523,9 +1524,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "JW74aVnlz3",
           "skill_display_name": "Technical Setup in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1540,9 +1541,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "JW74aVnlz3",
           "skill_display_name": "Video in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1562,9 +1563,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "JW74aVnlz3",
           "skill_display_name": "Audio in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1584,9 +1585,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "JW74aVnlz3",
           "skill_display_name": "Animations & Graphics in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1624,9 +1625,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ybbBJqj1Tp",
           "skill_display_name": "Planning in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1646,9 +1647,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ybbBJqj1Tp",
           "skill_display_name": "Animations & Graphics in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1673,9 +1674,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ybbBJqj1Tp",
           "skill_display_name": "Editing in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1690,9 +1691,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "ybbBJqj1Tp",
           "skill_display_name": "Recording in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1725,9 +1726,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "7HGln5H0Op",
           "skill_display_name": "Topic Selection in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -1754,9 +1755,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Twitch in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1771,9 +1772,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Facebook in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1788,9 +1789,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Streamyard in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1805,9 +1806,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Instagram in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1822,9 +1823,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "YouTube in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1839,9 +1840,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "LinkedIn in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1861,9 +1862,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "X in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": [],
           "skill_content_variants": [
             "X (formerly Twitter) remains a primary platform for developer conversations, announcements, and real-time discussion. For live streaming, X allows broadcasts directly to followers and integrates with Streamyard and other tools. It is useful for reaching developers who follow technical accounts and for amplifying live event announcements.",
@@ -1887,9 +1888,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Content Strategy in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1909,9 +1910,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Data-Driven Strategy Shift in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1926,9 +1927,9 @@
             }
           ],
           "skill_order_in_parent": 7,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Platform Specific Analytics in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1943,9 +1944,9 @@
             }
           ],
           "skill_order_in_parent": 8,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Social Media Analytics in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1965,9 +1966,9 @@
             }
           ],
           "skill_order_in_parent": 9,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Analytics and Optimization in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -1982,9 +1983,9 @@
             }
           ],
           "skill_order_in_parent": 10,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "D7Z3GLC3jU",
           "skill_display_name": "Tracking Engagement in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2026,9 +2027,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "y3IF9keWhn",
           "skill_display_name": "Scripting in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2048,9 +2049,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "y3IF9keWhn",
           "skill_display_name": "Consistent Posting in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2070,9 +2071,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "y3IF9keWhn",
           "skill_display_name": "Engaging Content in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2097,9 +2098,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "y3IF9keWhn",
           "skill_display_name": "Creating Brand Voice in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2157,9 +2158,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "Tutorials in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2179,9 +2180,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "API References in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2196,9 +2197,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "07SU5ufYeO",
           "skill_display_name": "User Guides in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2248,9 +2249,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "G4rUbypNzR",
           "skill_display_name": "Code Samples in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2265,9 +2266,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "G4rUbypNzR",
           "skill_display_name": "Example Apps in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2282,9 +2283,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "G4rUbypNzR",
           "skill_display_name": "Use Case Based in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2317,9 +2318,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "t55a2xuY6g",
           "skill_display_name": "Forums in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2334,9 +2335,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "t55a2xuY6g",
           "skill_display_name": "Issue Tracking in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2356,9 +2357,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "t55a2xuY6g",
           "skill_display_name": "FAQs in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2373,9 +2374,9 @@
             }
           ],
           "skill_order_in_parent": 4,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "t55a2xuY6g",
           "skill_display_name": "Community Growth in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2395,9 +2396,9 @@
             }
           ],
           "skill_order_in_parent": 5,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "t55a2xuY6g",
           "skill_display_name": "Engagement Rates in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2417,9 +2418,9 @@
             }
           ],
           "skill_order_in_parent": 6,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "t55a2xuY6g",
           "skill_display_name": "Content Performance in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2446,9 +2447,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Pl5UAWJsgP",
           "skill_display_name": "Office Hours in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2463,9 +2464,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "Pl5UAWJsgP",
           "skill_display_name": "Webinars in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2498,9 +2499,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "vflWcR9d04",
           "skill_display_name": "Regular Reports in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2520,9 +2521,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "vflWcR9d04",
           "skill_display_name": "Data Visualization in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2537,9 +2538,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "vflWcR9d04",
           "skill_display_name": "Insights & Recommendations in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2577,9 +2578,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "wBEhYK212R",
           "skill_display_name": "Developer Satisfaction in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2617,9 +2618,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "nvknjex74i",
           "skill_display_name": "Google Analytics in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2652,9 +2653,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "wrcMWk7Uq4",
           "skill_display_name": "Publishing in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2669,9 +2670,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "wrcMWk7Uq4",
           "skill_display_name": "Media Appearances in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2691,9 +2692,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "wrcMWk7Uq4",
           "skill_display_name": "Conference Speaking in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2748,9 +2749,9 @@
             }
           ],
           "skill_order_in_parent": 1,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "52bKDjEWYc",
           "skill_display_name": "Meetups in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2765,9 +2766,9 @@
             }
           ],
           "skill_order_in_parent": 2,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "52bKDjEWYc",
           "skill_display_name": "Online Communities in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         },
         {
@@ -2782,9 +2783,9 @@
             }
           ],
           "skill_order_in_parent": 3,
+          "track_id": "BbMwT9xSJP",
           "parent_id": "52bKDjEWYc",
           "skill_display_name": "Open-Source in Developer Relations",
-          "track_id": "BbMwT9xSJP",
           "sub_skills": []
         }
       ],
@@ -2813,7 +2814,7 @@
   "frameworks": [],
   "related_topics": [
     {
-      "related_id": "rqevyiKGXY",
+      "related_id": "technical-writer",
       "related_name": "Technical Writer",
       "source_roadmap": "technical-writer",
       "skills": [
@@ -2857,9 +2858,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "What is Technical Writing? in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2884,9 +2885,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Who is a Technical Writer? in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2901,9 +2902,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Role of Technical Writers inOrganizations in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2918,9 +2919,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Forms of Technical Writing in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2935,9 +2936,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Growth as a Technical Writer in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2952,9 +2953,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "SEO Tools in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2969,9 +2970,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Editing Tools in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -2986,13 +2987,13 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pNHt9BB7EV",
               "skill_display_name": "Markdown in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Introduction in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3021,9 +3022,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "hQyAKn4Qdo",
               "skill_display_name": "Technology Expertise in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3038,9 +3039,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "hQyAKn4Qdo",
               "skill_display_name": "Language Proficiency in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3055,13 +3056,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "hQyAKn4Qdo",
               "skill_display_name": "Written Communication Proficiency in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Required Skills in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3090,9 +3091,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Research Tools in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3107,9 +3108,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Blogging Platforms in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3124,9 +3125,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Publishing Tools in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3141,9 +3142,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Plagiarism Checker in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3158,13 +3159,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "ep7rKlRNU9",
               "skill_display_name": "Git / Version Control in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Tooling in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3193,9 +3194,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Story Telling in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3210,9 +3211,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Subtle Selling in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3227,9 +3228,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Content Structure in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3244,9 +3245,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Call to Actions in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3261,9 +3262,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "References in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3278,9 +3279,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Crafting Great Titles in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3295,9 +3296,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Product Content in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3312,9 +3313,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Content Objectives & Intent in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3329,9 +3330,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "General Product Prose in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3346,9 +3347,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "User Persona in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3363,9 +3364,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Writing Style Guides in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3380,9 +3381,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "ICP & Buyer Persona in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3397,13 +3398,13 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "sHmDs1mRjB",
               "skill_display_name": "Buyer Journey & Content Funnel in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Best Practices in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3432,9 +3433,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Topic Score in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3449,9 +3450,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Keyword Volume in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3466,9 +3467,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Communities & Forums in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3483,9 +3484,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Search Trends in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3500,13 +3501,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "2brunPm8fG",
               "skill_display_name": "Support Request Evaluation in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Research in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3535,13 +3536,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "IfXLgw4wF8",
               "skill_display_name": "How-to Guides in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Types of Technical Content in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3570,9 +3571,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "PuzrwoSUCV",
               "skill_display_name": "User Goals in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3587,9 +3588,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "PuzrwoSUCV",
               "skill_display_name": "Developer Journey in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3604,13 +3605,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "PuzrwoSUCV",
               "skill_display_name": "Docs Structure in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Developer Docs in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3639,9 +3640,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "40G625ZRVv",
               "skill_display_name": "Docs Generation Tools in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3656,13 +3657,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "40G625ZRVv",
               "skill_display_name": "API Definitions in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "API Reference in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3691,9 +3692,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "qRjy6v7N3D",
               "skill_display_name": "Troubleshooting in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3708,9 +3709,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "qRjy6v7N3D",
               "skill_display_name": "Developer Support in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3725,13 +3726,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "qRjy6v7N3D",
               "skill_display_name": "Platform Support in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Help Content in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3760,9 +3761,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gC0WvQChjq",
               "skill_display_name": "Short-tail Keywords in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3777,9 +3778,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gC0WvQChjq",
               "skill_display_name": "Long-Tail Keywords in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3794,13 +3795,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gC0WvQChjq",
               "skill_display_name": "SEO Keywords in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Technical Content Marketing in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3829,9 +3830,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Backlinking in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3846,9 +3847,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Link Shorteners / Tracking in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3863,9 +3864,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Platform Tracking and Metrics in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3880,13 +3881,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7vjjTQpBS9",
               "skill_display_name": "Conversion Tracking in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content SEO in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3915,9 +3916,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "RRP91OonJo",
               "skill_display_name": "Pillar Content in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3932,9 +3933,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "RRP91OonJo",
               "skill_display_name": "Awareness Blog Posts in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -3949,13 +3950,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "RRP91OonJo",
               "skill_display_name": "Research Reports in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Top-funnel Content in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -3984,9 +3985,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "Comparative Posts in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4001,9 +4002,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "Generic Gated Content in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4018,9 +4019,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "White-papers in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4035,13 +4036,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "KI0h7624BL",
               "skill_display_name": "eBook in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Mid-funnel Content in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4070,13 +4071,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "pnR4qaaR2h",
               "skill_display_name": "Tutorials in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Bottom-funnel Content in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4093,7 +4094,7 @@
           ],
           "skill_order_in_track": 15,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Release Notes / Product Announcements in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4110,7 +4111,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Customer Case-Studies in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4127,7 +4128,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Technical Website Copy in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4144,7 +4145,7 @@
           ],
           "skill_order_in_track": 18,
           "sub_skills": [],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Optimization in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4173,13 +4174,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "toBuc2aTDD",
               "skill_display_name": "Content Aging & Timelines in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Analysis in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4208,13 +4209,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "04EHF3iIYs",
               "skill_display_name": "OpenGraph Data in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Frequently Asked Questions in Technical Writer",
           "track_id": "BbMwT9xSJP"
         },
@@ -4243,9 +4244,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "n0IlASCAyT",
               "skill_display_name": "Canonical Link in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4260,9 +4261,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "n0IlASCAyT",
               "skill_display_name": "Content Distribution Channels in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4277,20 +4278,20 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "n0IlASCAyT",
               "skill_display_name": "Content Distribution Amplification Strategies in Technical Writer",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "rqevyiKGXY",
+          "parent_id": "technical-writer",
           "skill_display_name": "Content Distribution in Technical Writer",
           "track_id": "BbMwT9xSJP"
         }
       ]
     },
     {
-      "related_id": "i1kngB56VK",
+      "related_id": "git-github",
       "related_name": "Git & GitHub",
       "source_roadmap": "git-github",
       "skills": [
@@ -4344,9 +4345,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "GaJmCWUWYi",
               "skill_display_name": "What is Version Control? in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4371,9 +4372,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "GaJmCWUWYi",
               "skill_display_name": "Why use Version Control? in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4388,9 +4389,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "GaJmCWUWYi",
               "skill_display_name": "Git vs Other VCS in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4410,13 +4411,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "GaJmCWUWYi",
               "skill_display_name": "Installing Git Locally in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Learn the Basics in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4443,7 +4444,7 @@
           ],
           "skill_order_in_track": 2,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Git Stash Basics in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4481,9 +4482,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7W8fgBWyKj",
               "skill_display_name": ".gitignore in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4503,13 +4504,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7W8fgBWyKj",
               "skill_display_name": "Viewing Commit History in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Intro and Git Commands in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4543,9 +4544,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Creating Account in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4565,9 +4566,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "GitHub Interface in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4587,9 +4588,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Setting up Profile in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4609,9 +4610,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Profile Readme in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4626,9 +4627,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Creating Repositories in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4643,9 +4644,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Private vs Public in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4675,9 +4676,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Commit Messages in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4697,9 +4698,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Markdown in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4719,9 +4720,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Branch Naming in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4741,9 +4742,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Project Readme in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4763,9 +4764,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "PR Guidelines in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4785,9 +4786,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "GitHub Wikis in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4807,13 +4808,13 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "YeYAtN8sj1",
               "skill_display_name": "Code Reviews in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Essentials in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4835,7 +4836,7 @@
           ],
           "skill_order_in_track": 5,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Git Remotes in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4862,7 +4863,7 @@
           ],
           "skill_order_in_track": 6,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Collaboration on GitHub in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4884,7 +4885,7 @@
           ],
           "skill_order_in_track": 7,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Git Patch in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -4928,9 +4929,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "HIqdVgtO1n",
               "skill_display_name": "Installation and Setup in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4955,9 +4956,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "HIqdVgtO1n",
               "skill_display_name": "Repository management in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4977,9 +4978,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "HIqdVgtO1n",
               "skill_display_name": "Issue Management in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -4999,9 +5000,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "HIqdVgtO1n",
               "skill_display_name": "Pull Requests in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5021,9 +5022,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "HIqdVgtO1n",
               "skill_display_name": "Use in Automation in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5038,13 +5039,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "HIqdVgtO1n",
               "skill_display_name": "GitHub Apps in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub CLI in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5093,13 +5094,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "ue2hFZTHgM",
               "skill_display_name": "Usecases in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Actions in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5143,9 +5144,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "4rg34lBgbN",
               "skill_display_name": "REST API in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5170,13 +5171,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "4rg34lBgbN",
               "skill_display_name": "GraphQL API in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub API in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5203,7 +5204,7 @@
           ],
           "skill_order_in_track": 11,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Copilot in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5225,7 +5226,7 @@
           ],
           "skill_order_in_track": 12,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Gists in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5247,7 +5248,7 @@
           ],
           "skill_order_in_track": 13,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Models in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5269,7 +5270,7 @@
           ],
           "skill_order_in_track": 14,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Packages in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5313,9 +5314,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "a3IUO7qfSr",
               "skill_display_name": "Custom Domains in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5335,13 +5336,13 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "a3IUO7qfSr",
               "skill_display_name": "Static Site Generators in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Pages in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5363,7 +5364,7 @@
           ],
           "skill_order_in_track": 16,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Marketplace in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5385,7 +5386,7 @@
           ],
           "skill_order_in_track": 17,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Codespaces in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5419,9 +5420,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "O3gXmQaqg5",
               "skill_display_name": "Student Developer Pack in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5441,9 +5442,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "O3gXmQaqg5",
               "skill_display_name": "GitHub Classroom in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5458,13 +5459,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "O3gXmQaqg5",
               "skill_display_name": "Campus Program in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Education in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5496,7 +5497,7 @@
           ],
           "skill_order_in_track": 19,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Security in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5518,7 +5519,7 @@
           ],
           "skill_order_in_track": 20,
           "sub_skills": [],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Sponsors in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5551,9 +5552,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "Z3eNh73s3M",
               "skill_display_name": "git init in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5583,9 +5584,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "Z3eNh73s3M",
               "skill_display_name": "git config in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5605,9 +5606,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "Z3eNh73s3M",
               "skill_display_name": "Local vs Global Config in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5627,9 +5628,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "Z3eNh73s3M",
               "skill_display_name": "Working Directory in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5654,9 +5655,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "Z3eNh73s3M",
               "skill_display_name": "Staging Area in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5686,13 +5687,13 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "Z3eNh73s3M",
               "skill_display_name": "Committing Changes in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Repository Initialization in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5746,9 +5747,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "AMP3HyMQx4",
               "skill_display_name": "Cloning Repositories in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5763,9 +5764,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "AMP3HyMQx4",
               "skill_display_name": "Managing Remotes in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5785,9 +5786,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "AMP3HyMQx4",
               "skill_display_name": "Pushing / Pulling Changes in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5812,13 +5813,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "AMP3HyMQx4",
               "skill_display_name": "Fetch without Merge in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "What is a Repository in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -5862,9 +5863,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "8RoELfQv5o",
               "skill_display_name": "Creating Branch in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5884,9 +5885,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "8RoELfQv5o",
               "skill_display_name": "Renaming Branch in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5906,9 +5907,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "8RoELfQv5o",
               "skill_display_name": "Deleting Branch in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5933,9 +5934,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "8RoELfQv5o",
               "skill_display_name": "Checkout Branch in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -5960,13 +5961,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "8RoELfQv5o",
               "skill_display_name": "Merging Basics in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Branching Basics in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6015,9 +6016,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Fast-Forward vs Non-FF in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6032,9 +6033,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Rebase in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6059,9 +6060,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Squash in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6086,9 +6087,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Handling Conflicts in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6118,9 +6119,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Cherry Picking Commits in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6150,9 +6151,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Forking vs Cloning in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6172,9 +6173,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Issues in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6199,9 +6200,9 @@
                 }
               ],
               "skill_order_in_parent": 8,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Pull Requests in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6221,9 +6222,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "PR from a Fork in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6253,9 +6254,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Collaborators in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6270,13 +6271,13 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "QHNFFX8MTk",
               "skill_display_name": "Labelling Issues / PRs in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Merge Strategies in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6305,9 +6306,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "N9y1pCujNu",
               "skill_display_name": "CITATION files in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6337,9 +6338,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "N9y1pCujNu",
               "skill_display_name": "Contribution Guidelines in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6359,13 +6360,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "N9y1pCujNu",
               "skill_display_name": "Clean Git History in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Documentation in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6393,9 +6394,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "oYMm1PyHzm",
               "skill_display_name": "Saved Replies in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6410,9 +6411,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "oYMm1PyHzm",
               "skill_display_name": "Mentions in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6427,9 +6428,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "oYMm1PyHzm",
               "skill_display_name": "Reactions in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6449,13 +6450,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "oYMm1PyHzm",
               "skill_display_name": "GitHub Discussions in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Commenting in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6494,9 +6495,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "o9kWDhFMGY",
               "skill_display_name": "Collaborators / Members in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6516,9 +6517,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "o9kWDhFMGY",
               "skill_display_name": "GitHub Organizations in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6538,13 +6539,13 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "o9kWDhFMGY",
               "skill_display_name": "Teams within Organization in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Working in a Team in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6583,9 +6584,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "OZH6oHSOio",
               "skill_display_name": "Project Planning in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6605,9 +6606,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "OZH6oHSOio",
               "skill_display_name": "Kanban Boards in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6627,9 +6628,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "OZH6oHSOio",
               "skill_display_name": "Roadmaps in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6649,13 +6650,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "OZH6oHSOio",
               "skill_display_name": "Automations in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "GitHub Projects in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6689,9 +6690,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "BS2imN7rmh",
               "skill_display_name": "Linear vs Non-Linear in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6711,9 +6712,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "BS2imN7rmh",
               "skill_display_name": "HEAD in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6733,9 +6734,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "BS2imN7rmh",
               "skill_display_name": "Detached HEAD in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6755,9 +6756,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "BS2imN7rmh",
               "skill_display_name": "git log options in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6782,13 +6783,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "BS2imN7rmh",
               "skill_display_name": "git revert in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "History in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6837,9 +6838,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "G9Uy8aBvv7",
               "skill_display_name": "git reset in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6854,9 +6855,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "G9Uy8aBvv7",
               "skill_display_name": "--soft in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6871,9 +6872,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "G9Uy8aBvv7",
               "skill_display_name": "--hard in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6888,9 +6889,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "G9Uy8aBvv7",
               "skill_display_name": "--mixed in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6910,13 +6911,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "G9Uy8aBvv7",
               "skill_display_name": "What and Why use? in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Undoing Changes in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -6955,9 +6956,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "UODheDsJGL",
               "skill_display_name": "Between Commits in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6977,9 +6978,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "UODheDsJGL",
               "skill_display_name": "Between Branches in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -6999,9 +7000,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "UODheDsJGL",
               "skill_display_name": "Staged Changes in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7021,13 +7022,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "UODheDsJGL",
               "skill_display_name": "Unstaged Changes in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Viewing Diffs in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7071,9 +7072,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "shW2cY9AtQ",
               "skill_display_name": "git commit --amend in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7108,9 +7109,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "shW2cY9AtQ",
               "skill_display_name": "git rebase in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7135,9 +7136,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "shW2cY9AtQ",
               "skill_display_name": "git filter-branch in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7157,13 +7158,13 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "shW2cY9AtQ",
               "skill_display_name": "git push --force in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Rewriting History in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7202,13 +7203,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "vWI2EjrVKd",
               "skill_display_name": "Adding / Updating in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Submodules in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7236,9 +7237,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "zsyZxjOk1L",
               "skill_display_name": "commit-msg in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7253,9 +7254,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "zsyZxjOk1L",
               "skill_display_name": "post-checkout in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7270,9 +7271,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "zsyZxjOk1L",
               "skill_display_name": "post-update in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7292,9 +7293,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "zsyZxjOk1L",
               "skill_display_name": "pre-commit in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7314,13 +7315,13 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "zsyZxjOk1L",
               "skill_display_name": "pre-push in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Common Hooks in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7364,9 +7365,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "YAML Syntax in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7386,9 +7387,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Managing Tags in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7413,9 +7414,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Pushing Tags in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7440,9 +7441,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Checkout Tags in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7462,9 +7463,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "What are these? in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7484,9 +7485,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "GitHub Releases in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7506,9 +7507,9 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Workflow Triggers in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7517,9 +7518,9 @@
               "skill_content": null,
               "rsc": [],
               "skill_order_in_parent": 8,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Workflow Expressions in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7539,9 +7540,9 @@
                 }
               ],
               "skill_order_in_parent": 9,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Scheduled Worfklows in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7561,9 +7562,9 @@
                 }
               ],
               "skill_order_in_parent": 10,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Workflow Runners in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7588,9 +7589,9 @@
                 }
               ],
               "skill_order_in_parent": 11,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Workflow Context in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7620,9 +7621,9 @@
                 }
               ],
               "skill_order_in_parent": 12,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Secrets and Env Vars in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7642,9 +7643,9 @@
                 }
               ],
               "skill_order_in_parent": 13,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Caching Dependencies in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7659,9 +7660,9 @@
                 }
               ],
               "skill_order_in_parent": 14,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Storing Artifacts in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7676,9 +7677,9 @@
                 }
               ],
               "skill_order_in_parent": 15,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Workflow Status in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7693,13 +7694,13 @@
                 }
               ],
               "skill_order_in_parent": 16,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "0JjhHjQ1BE",
               "skill_display_name": "Marketplace Actions in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Tagging in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7743,9 +7744,9 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "What and Why? in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7770,9 +7771,9 @@
                 }
               ],
               "skill_order_in_parent": 2,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "Client vs Server Hooks in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7807,9 +7808,9 @@
                 }
               ],
               "skill_order_in_parent": 3,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "Git Reflog in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7834,9 +7835,9 @@
                 }
               ],
               "skill_order_in_parent": 4,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "Git Bisect in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7856,9 +7857,9 @@
                 }
               ],
               "skill_order_in_parent": 5,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "Git Worktree in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7883,9 +7884,9 @@
                 }
               ],
               "skill_order_in_parent": 6,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "Git Attributes in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             },
             {
@@ -7905,13 +7906,13 @@
                 }
               ],
               "skill_order_in_parent": 7,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "gPD9adyMIh",
               "skill_display_name": "Git LFS in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Git hooks in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7945,13 +7946,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "7KtnAeBzm7",
               "skill_display_name": "OAuth Apps in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Creating Apps in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         },
@@ -7990,13 +7991,13 @@
                 }
               ],
               "skill_order_in_parent": 1,
+              "track_id": "BbMwT9xSJP",
               "parent_id": "APAmxqx0ng",
               "skill_display_name": "Deploying Static Websites in Git & GitHub",
-              "track_id": "BbMwT9xSJP",
               "sub_skills": []
             }
           ],
-          "parent_id": "i1kngB56VK",
+          "parent_id": "git-github",
           "skill_display_name": "Webhooks in Git & GitHub",
           "track_id": "BbMwT9xSJP"
         }
