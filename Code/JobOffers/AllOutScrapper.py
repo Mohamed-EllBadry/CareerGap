@@ -18,32 +18,31 @@ SCRAPER_STATE_FILE = Path(__file__).with_name("scraper_state.json")
 LOCATION = "Egypt"
 COUNTRY_CODE = "EG"
 
-# Indeed uses these 45 specific queries + offset pagination to go deeper each run
+# Hard Coded part to get job offers in Indeed...
 INDEED_SEARCH_QUERIES = [
-    # Roles
     "Software Engineer", "Backend Developer", "Frontend Developer", "Full Stack Developer",
     "Mobile Developer", "Android Developer", "iOS Developer", "React Developer",
     "Node.js Developer", "Python Developer", "Java Developer", ".NET Developer",
     "PHP Developer", "Flutter Developer", "Embedded Systems Engineer",
-    # Data & AI
+
     "Data Analyst", "Data Scientist", "Data Engineer", "Business Intelligence",
     "Machine Learning Engineer", "AI Engineer", "NLP Engineer",
-    # Infrastructure & Cloud
+
     "DevOps Engineer", "Cloud Engineer", "AWS Engineer", "Site Reliability Engineer",
     "Linux Administrator", "System Administrator", "Network Engineer",
     "Database Administrator", "IT Support",
-    # Security
+
     "Cybersecurity Engineer", "Information Security", "Penetration Tester",
-    # Design & Product
+
     "UI UX Designer", "Product Manager", "Scrum Master", "Agile Coach",
-    # QA
+
     "QA Engineer", "Test Automation Engineer", "Software Tester",
-    # Management & Other
+
     "IT Manager", "Technical Lead", "Solution Architect", "ERP Consultant",
     "CRM Developer", "Odoo Developer"
 ]
 
-# LinkedIn uses only broad umbrella queries — kept small to avoid bans
+# Hard Coded part to get job offers in LinkedIn...
 LINKEDIN_SEARCH_QUERIES = [
     "Software Engineer",
     "Data",
@@ -55,7 +54,6 @@ LINKEDIN_SEARCH_QUERIES = [
     "Mobile Developer"
 ]
 
-# Controls which platforms to scrape in this run
 ENABLE_WUZZUF = True
 ENABLE_INDEED = True
 ENABLE_LINKEDIN = True
@@ -65,25 +63,24 @@ INDEED_RESULTS_PER_QUERY = 25
 INDEED_OFFSET_STEP = 25
 LINKEDIN_RESULTS_PER_QUERY = 15
 
-# Verification of active links
 VERIFY_ACTIVE_LINKS = True
 # VERIFY_ACTIVE_LINKS = False
 
+# Hard coded part to get the tech keywords from the job description and skills
 TECH_KEYWORDS = [
-    # Languages
     "Python", "C++", "C#", "C", "Java", "JavaScript", "TypeScript", "Go", "Golang",
     "Rust", "PHP", "Ruby", "Swift", "Kotlin", "Scala", "Dart", "R", "MATLAB",
-    # Frameworks & Libraries
+
     "React", "React Native", "Angular", "Vue", "Node.js", "Django", "FastAPI",
     "Flask", "Spring Boot", ".NET", "ASP.NET", "Express", "Laravel", "Next.js",
     "Tailwind", "Bootstrap", "jQuery", "Pandas", "NumPy", "PyTorch", "TensorFlow",
-    # Databases & Caching
+
     "SQL", "NoSQL", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Oracle",
     "SQLite", "Elasticsearch", "Cassandra", "DynamoDB", "Firebase",
-    # Cloud & DevOps
+
     "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Linux", "Git", "GitHub",
     "GitLab", "CI/CD", "Jenkins", "Terraform", "Ansible", "Nginx",
-    # Core Concepts
+
     "OOP", "REST API", "GraphQL", "Microservices", "Data Structures", "Algorithms",
     "Machine Learning", "Deep Learning", "AI", "Agile", "Scrum", "DevOps"
 ]
@@ -178,12 +175,14 @@ def extract_seniority(title: str, board_level: str = "") -> str:
     return "Experienced"
 
 def get_consistent_job_id(url: str, existing_url_map: dict) -> str:
-    """Returns a deterministic, non-random job_id."""
+    # If there is an id that is already assigned to the url then return it 
     if url in existing_url_map:
         return existing_url_map[url]
     match = re.search(r'/jobs/p/([a-zA-Z0-9]+)', url)
+    # If there is an alphanumeric job id in the url then return it
     if match:
         return match.group(1)
+    # If no id is found, generate a consistent hash-based id from the URL and return the first 12 characters
     return hashlib.sha256(url.encode("utf-8")).hexdigest()[:12]
 
 def check_link_live(url: str, platform: str) -> bool:
@@ -255,7 +254,6 @@ def verify_and_clean_links(existing_jobs: dict, current_links: list) -> list:
             print("EXPIRED / CLOSED -> Purging from links")
             purged_count += 1
             if job_id in existing_jobs:
-                # Keep all data for dashboard analysis, mark as inactive
                 existing_jobs[job_id]["is_active"] = False
 
         time.sleep(0.3)
@@ -283,37 +281,37 @@ def scrape_wuzzuf(existing_jobs: dict, url_registry: dict) -> list:
         browser = p.chromium.launch(**launch_kwargs)
         page = browser.new_page()
 
-        # Step 1: Collect Links
+        # Collecting IT & Software Development job links from Wuzzuf
         print("Collecting all IT & Software Development job links across Egypt from Wuzzuf...")
         page_num = 0
         while True:
-            if WUZZUF_MAX_PAGES and page_num >= WUZZUF_MAX_PAGES:
+            if WUZZUF_MAX_PAGES and page_num >= WUZZUF_MAX_PAGES: #indicates how many pages we are going to explore...
                 print(f"Reached page limit ({WUZZUF_MAX_PAGES} pages).")
                 break
 
             url = f"https://wuzzuf.net/a/IT-Software-Development-Jobs-in-Egypt?start={page_num}&filters%5Broles%5D%5B0%5D=IT%2FSoftware%20Development&ref=browse-jobs"
-            page.goto(url, wait_until="domcontentloaded")
+            page.goto(url, wait_until="domcontentloaded") # Opens the link and waites till the page is fully loaded
             
             first_try = page.locator("a.css-o171kl").evaluate_all(
                 """elements => elements.map(e => e.href).filter(h => h.includes("/jobs/p/"))"""
-            )
-            time.sleep(1.5)
+            ) # gets all job offer links in the specific css class in the HTML code (First Try)
+            time.sleep(1.5) # to avoid getting banned / wait if we already got banned before we try again
             second_try = page.locator("a.css-o171kl").evaluate_all(
                 """elements => elements.map(e => e.href).filter(h => h.includes("/jobs/p/"))"""
             )
 
-            links = list(dict.fromkeys(first_try + second_try))
-            if not links:
-                break
+            links = list(dict.fromkeys(first_try + second_try)) # to get all the unique links in the page (First Try + Second Try)
+            if not links: break # if there is no more links there are 2 possabilities => (we got temp banned - there are no pages to scrape) "most likely the later option"
 
-            wuzzuf_links.extend(links)
+            wuzzuf_links.extend(links) # add the new links to the old ones 
             page_num += 1
 
         wuzzuf_links = list(dict.fromkeys(wuzzuf_links))
         print(f"Found {len(wuzzuf_links)} Wuzzuf job links.")
 
-        # Step 2: Visit Each Job & Extract Data
+        # Visit Each Job & Extract Data
         for idx, job_url in enumerate(wuzzuf_links, start=1):
+            # Generate a consistent job_id for this URL, using the registry to avoid duplicates
             job_id = get_consistent_job_id(job_url, url_registry)
             url_registry[job_url] = job_id
 
@@ -322,11 +320,12 @@ def scrape_wuzzuf(existing_jobs: dict, url_registry: dict) -> list:
                 continue
 
             print(f"[{idx}/{len(wuzzuf_links)}] Wuzzuf: Scraping {job_id}...")
+
             try:
                 page.goto(job_url, wait_until="domcontentloaded", timeout=25000)
                 html_content = page.content()
 
-                # Extract JSON-LD
+                # Extract JSON linked data (JobPosting schema) if available
                 job_posting = None
                 for script in re.findall(r'<script[^>]*type=[\"\']application/ld\+json[\"\'][^>]*>(.*?)</script>', html_content, re.DOTALL):
                     try:
@@ -540,13 +539,12 @@ def _build_job_record(row, existing_jobs: dict) -> dict | None:
     }
 
 def scrape_indeed(existing_jobs: dict, state: dict) -> list:
-    """
-    Scrapes Indeed using 45 specific tech queries.
-    Uses offset pagination: each run picks up where the last left off per keyword.
-    State is saved after every keyword so progress is never lost.
-    """
+
+    # Scrapes Indeed using the previous 47 hard coded tech queries.
+    # Uses offset pagination: each run picks up where the last left off per keyword.
+
     print("\n" + "="*50)
-    print("▶ Starting Indeed Scraper (offset pagination)...")
+    print("The ALMIGHTY SCRAPPER is now gonna go to indeed (OMG HE IS MY HERO ♡)") # itso me MO2 and im just missing with u I'm the actual hero here ;)
     print("="*50)
 
     collected_jobs = []
@@ -581,21 +579,21 @@ def scrape_indeed(existing_jobs: dict, state: dict) -> list:
         # Advance offset for next run regardless of how many were new
         indeed_offsets[query] = offset + INDEED_OFFSET_STEP
         state["indeed_offsets"] = indeed_offsets
-        save_scraper_state(state)  # Save after every keyword — never lose progress
+        save_scraper_state(state) # Save after every keyword
 
         print(f"  → {new_this_query} new jobs added for '{query}'.")
-        time.sleep(3)  # Polite delay between Indeed queries
+        time.sleep(3)  # Delay between Indeed queries
 
     print(f"\n✓ Indeed Finished: {len(collected_jobs)} new jobs added this run.")
     return collected_jobs
 
 def scrape_linkedin(existing_jobs: dict) -> list:
-    """
-    Scrapes LinkedIn using a small set of broad queries.
-    Kept intentionally conservative (no offset, low result count) to avoid bans.
-    """
+
+    # Scrapes LinkedIn using a small set of broad queries.
+    # Kept intentionally conservative (no offset, low result count) to avoid bans.
     print("\n" + "="*50)
-    print("▶ Starting LinkedIn Scraper (conservative mode)...")
+    print("BEHOOOOOOOOOOOOOOOOLD THE ALMIGHTY SCRAPPER IS NOW GONNA GO TO LINKEDIN (SUCH BLINDING CHARISMA)")
+    # its MO2 again folks, hope we wont face any issues cause this will be pretty embarrassing after all those damn comments :)
     print("="*50)
 
     collected_jobs = []
@@ -611,8 +609,8 @@ def scrape_linkedin(existing_jobs: dict) -> list:
             )
             print(f"  → Retrieved {len(df)} listings.")
         except Exception as e:
-            print(f"  → Skipped '{query}': {e}")
-            time.sleep(5)
+            print(f"  → Skipped '{query}': {e}") # LOL LinkedIn did not appreciate the charisma :)
+            time.sleep(5) # taking some time to regain the charisma and avoid getting banned
             continue
 
         new_this_query = 0
@@ -632,10 +630,9 @@ def scrape_linkedin(existing_jobs: dict) -> list:
 
 def main():
     print("="*60)
-    print(" UNIFIED MULTI-PLATFORM JOB SCRAPER (Wuzzuf, Indeed, LinkedIn)")
+    print("Welcome the The ALMIGHTY SCRAPPER :)")
     print("="*60)
 
-    # 1. Load History to Prevent Overwriting Existing Jobs
     existing_jobs = {}
     url_registry = {}
 
@@ -658,20 +655,12 @@ def main():
     # 2. Load persistent scraper state (Indeed offsets, etc.)
     scraper_state = load_scraper_state()
 
-    # 3. Run Wuzzuf Scraper
-    if ENABLE_WUZZUF:
-        scrape_wuzzuf(existing_jobs, url_registry)
+    if ENABLE_WUZZUF: scrape_wuzzuf(existing_jobs, url_registry)
 
-    # 4. Run Indeed Scraper (offset pagination — goes deeper every run)
-    if ENABLE_INDEED:
-        scrape_indeed(existing_jobs, scraper_state)
+    if ENABLE_INDEED: scrape_indeed(existing_jobs, scraper_state)
 
-    # 5. Run LinkedIn Scraper (conservative — no offset, low volume, avoid bans)
-    if ENABLE_LINKEDIN:
-        scrape_linkedin(existing_jobs)
+    if ENABLE_LINKEDIN: scrape_linkedin(existing_jobs)
 
-    # 4. Verify active links & purge expired ones from job_links.json
-    #    All historical data remains in jobs_data.json with is_active=True/False
     all_links = [
         {"job_id": j["job_id"], "platform": j["platform"], "url": j["url"]}
         for j in existing_jobs.values()
@@ -689,12 +678,12 @@ def main():
     final_jobs_list = list(existing_jobs.values())
     new_jobs_added = len(final_jobs_list) - initial_count
 
-    # 5. Save Unified Cumulative JSON Dataset (all jobs, active + historical)
+    # Save Unified Cumulative JSON Dataset
     with OUTPUT_JSON_FILE.open("w", encoding="utf-8") as f:
         json.dump(final_jobs_list, f, ensure_ascii=False, indent=2)
     print(f"\n[Saved] Updated JSON database: {OUTPUT_JSON_FILE.name}")
 
-    # 6. Save Active Links File ONLY (expired/closed links are removed)
+    # Save Active Links File ONLY (expired/closed links are removed)
     with OUTPUT_LINKS_FILE.open("w", encoding="utf-8") as f:
         json.dump(active_links, f, ensure_ascii=False, indent=2)
     print(f"[Saved] Active links registry ({len(active_links)} live links): {OUTPUT_LINKS_FILE.name}")
