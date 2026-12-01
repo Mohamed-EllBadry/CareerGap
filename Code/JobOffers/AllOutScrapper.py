@@ -60,10 +60,10 @@ ENABLE_WUZZUF = True
 ENABLE_INDEED = True
 ENABLE_LINKEDIN = True
 
-WUZZUF_MAX_PAGES = None     # None = crawl ALL available pages across Egypt
-INDEED_RESULTS_PER_QUERY = 25   # Results per keyword per run (safe limit)
-INDEED_OFFSET_STEP = 25         # How much offset advances each run (= INDEED_RESULTS_PER_QUERY)
-LINKEDIN_RESULTS_PER_QUERY = 15 # Keep LinkedIn conservative to avoid bans
+WUZZUF_MAX_PAGES = None
+INDEED_RESULTS_PER_QUERY = 25
+INDEED_OFFSET_STEP = 25
+LINKEDIN_RESULTS_PER_QUERY = 15
 
 # Verification of active links
 VERIFY_ACTIVE_LINKS = True
