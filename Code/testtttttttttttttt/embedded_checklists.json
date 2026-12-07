@@ -1,0 +1,78 @@
+{
+ "source": "https://roadmap.sh/api/v1-official-roadmap/<slug>",
+ "tracks": {
+  "aws": {
+   "9vu33RXjGoH98FVmqTndp": [
+    {"id": "Xp89QYw979KuVA0ebx5rw", "label": "IAM - Access Control"},
+    {"id": "77IypvJZKocauouUW0Te8", "label": "VPC - Network Layer"},
+    {"id": "IYmKI0P0nnrqqq0dpzWec", "label": "EC2 - Compute"}
+   ],
+   "ONTEcBOHsEZn5RV3ulSzo": [
+    {"id": "2iPr8PRgzEMJ5B5LS_Znj", "label": "S3 - Storage"},
+    {"id": "uFrNE6nF7BI1dhx1XFkkJ", "label": "SES - Emails"},
+    {"id": "0DWiRoKPlBF5ZTMvRKslF", "label": "Route53 - DNS"},
+    {"id": "CQnBhwDHjf1WKq9mwh8um", "label": "Cloudwatch - Monitoring"},
+    {"id": "Tlp2bOoimN1R1kbHxh6pN", "label": "Cloudfront - CDN"}
+   ],
+   "T0xEJk3s05nFqd0EWz6go": [
+    {"id": "3w33QM-w0Z6-lFr7fxJGV", "label": "RDS - Managed Database"},
+    {"id": "6CxAvxd_8QwAI_pj2-hB3", "label": "DynamoDB - NoSQL Storage"},
+    {"id": "NoNhv6OnOEmKFaG_LmEzk", "label": "ElastiCache - Redis/Memcached"},
+    {"id": "I-6mUyDuSeDFGXZMI-ol8", "label": "ECS - Containers"},
+    {"id": "ZtNB9pyJiMl977ZoqNqNC", "label": "EKS - Kubernetes"}
+   ],
+   "y8CCvjrJr4Uo0Nc3tlAbG": [
+    {"id": "CDlGaVHqDZUsJ8SCqKM6l", "label": "Lambda"},
+    {"id": "4yFM2n4L7YPbxS5ByY92s", "label": "ECS Fargate"}
+   ]
+  },
+  "git-github-beginner": {
+   "vj56JX-Q5c20XqoVFiNfr": [
+    {"id": "2q138gm47", "label": "git init :  initializing repositories"},
+    {"id": "m4vo83zl0", "label": "git add : adding changes to staging"},
+    {"id": "xpk5rrlz0", "label": "git commit : committing changes"},
+    {"id": "nhrrnkwns", "label": "git reset : unstaging changes"},
+    {"id": "uo50nzv0j", "label": ".gitignore file usage"},
+    {"id": "xzojstks7", "label": "Creating and Merging Branches"}
+   ],
+   "UcTZNhl15fF_6hbkDgfas": [
+    {"id": "w38r0hvqi", "label": "What are Version Control Systems?"},
+    {"id": "dbql3tn88", "label": "What is Git and why should you use it?"},
+    {"id": "vv4q2a3os", "label": "Install Git locally"},
+    {"id": "mdyuj82c2", "label": "Create a GitHub account"}
+   ],
+   "VqtoqEu-GlxesVDVuu41B": [
+    {"id": "2h0czqyv0", "label": "Creating private / public repositories"},
+    {"id": "qwgpvcpw4", "label": "Adding remote and pushing changes"}
+   ],
+   "tmdYR0tG1IRnpkeXUVQb9": [
+    {"id": "iv8n3h03q", "label": "Hard reset and reverting changes"},
+    {"id": "kt1btl0ex", "label": "Rebase vs Merge vs Squash"},
+    {"id": "necmff1cf", "label": "Stashing and applying stashes"},
+    {"id": "kht6t27s3", "label": "Cherry picking commits"}
+   ],
+   "Aj0SPmt8T85E9Rlp1GHRD": [
+    {"id": "ecgf6kmho", "label": "Learn about forking repositories"},
+    {"id": "ytk1yk93b", "label": "Learn about cloning repositories"},
+    {"id": "c45s3r8c8", "label": "Creating Pull Requests"},
+    {"id": "l3jrp4pcu", "label": "Pulling and pushing changes"},
+    {"id": "yshxusu17", "label": "Learn to resolve merge conflicts"},
+    {"id": "i62uv0ops", "label": "Learn the most common OSS licences"}
+   ],
+   "BDYD8XieOdQgFgb1Wygws": [
+    {"id": "lkf33ma1a", "label": "Learn about GitHub Actions"},
+    {"id": "xbvgvqv0l", "label": "Install and use GitHub CLI"},
+    {"id": "womb7xuqg", "label": "Learn about Markdown"}
+   ]
+  },
+  "leetcode": {
+   "wtHnFgYjheuu8nfI7BGJK": [
+    {"id": "fVZ9qcs-nv8Zqz6TOUi2v", "label": "Struggle before asking for help"},
+    {"id": "IYnw5igOuNK5PBH4mxQ6R", "label": "Ask for hints, not solutions"},
+    {"id": "6WQbnDG7LLdlrQkMhvxru", "label": "Always debrief after solving"},
+    {"id": "m-6Es6ToXq9skO2Jqlo37", "label": "Pattern first, code second"},
+    {"id": "xQDLkD2vjpPQzdMd1De0P", "label": "Revisit problems cold after 3 days"}
+   ]
+  }
+ }
+}

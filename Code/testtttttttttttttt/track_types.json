@@ -1,0 +1,688 @@
+[
+  [
+    "ai-agents",
+    "ai-agents",
+    "skill",
+    "AI Agents",
+    "ai-agents"
+  ],
+  [
+    "ai-data-scientist",
+    "ai-data-scientist",
+    "role",
+    "AI and Data Scientist Roadmap",
+    "ai-data-scientist"
+  ],
+  [
+    "ai-engineer",
+    "ai-engineer",
+    "role",
+    "AI Engineer",
+    "ai-engineer"
+  ],
+  [
+    "ai-product-builder",
+    "ai-product-builder",
+    "skill",
+    "AI Product Builder",
+    "ai-product-builder"
+  ],
+  [
+    "ai-red-teaming",
+    "ai-red-teaming",
+    "skill",
+    "AI Red Teaming",
+    "ai-red-teaming"
+  ],
+  [
+    "android",
+    "android",
+    "role",
+    "Android Developer",
+    "android"
+  ],
+  [
+    "angular",
+    "angular",
+    "skill",
+    "Angular Developer",
+    "angular"
+  ],
+  [
+    "api-design",
+    "api-design",
+    "skill",
+    "API Design",
+    "api-design"
+  ],
+  [
+    "aspnet-core",
+    "aspnet-core",
+    "skill",
+    "ASP.NET Core Developer",
+    "aspnet-core"
+  ],
+  [
+    "aws",
+    "aws",
+    "skill",
+    "AWS Roadmap",
+    "aws"
+  ],
+  [
+    "backend",
+    "backend",
+    "role",
+    "Backend Developer",
+    "backend"
+  ],
+  [
+    "backend-beginner",
+    "backend-beginner",
+    "skill",
+    "Backend Beginner",
+    "backend-beginner"
+  ],
+  [
+    "bi-analyst",
+    "bi-analyst",
+    "role",
+    "BI Analyst",
+    "bi-analyst"
+  ],
+  [
+    "blockchain",
+    "blockchain",
+    "role",
+    "Blockchain Developer",
+    "blockchain"
+  ],
+  [
+    "c",
+    "c",
+    "skill",
+    "C Programming",
+    "c"
+  ],
+  [
+    "claude-code",
+    "claude-code",
+    "skill",
+    "Claude Code",
+    "claude-code"
+  ],
+  [
+    "cloud-computing",
+    "cloud-computing",
+    "skill",
+    "Cloud Computing",
+    "cloud-computing"
+  ],
+  [
+    "cloudflare",
+    "cloudflare",
+    "skill",
+    "Cloudflare",
+    "cloudflare"
+  ],
+  [
+    "code-review",
+    "code-review",
+    "skill",
+    "Code Review Pyramid",
+    "code-review"
+  ],
+  [
+    "codex",
+    "codex",
+    "skill",
+    "Codex",
+    "codex"
+  ],
+  [
+    "computer-science",
+    "computer-science",
+    "skill",
+    "Computer Science",
+    "computer-science"
+  ],
+  [
+    "cpp",
+    "cpp",
+    "skill",
+    "C++ Developer Roadmap",
+    "cpp"
+  ],
+  [
+    "css",
+    "css",
+    "skill",
+    "CSS",
+    "css"
+  ],
+  [
+    "cursor",
+    "grok-build",
+    "skill",
+    "Grok Build",
+    "grok-build"
+  ],
+  [
+    "cyber-security",
+    "cyber-security",
+    "role",
+    "Cyber Security Expert",
+    "cyber-security"
+  ],
+  [
+    "data-analyst",
+    "data-analyst",
+    "role",
+    "Data Analyst Roadmap",
+    "data-analyst"
+  ],
+  [
+    "data-engineer",
+    "data-engineer",
+    "role",
+    "Data Engineer Roadmap",
+    "data-engineer"
+  ],
+  [
+    "datastructures-and-algorithms",
+    "datastructures-and-algorithms",
+    "skill",
+    "Data Structures & Algorithms",
+    "datastructures-and-algorithms"
+  ],
+  [
+    "design-system",
+    "design-system",
+    "skill",
+    "Design System",
+    "design-system"
+  ],
+  [
+    "devops",
+    "devops",
+    "role",
+    "DevOps Roadmap",
+    "devops"
+  ],
+  [
+    "devops-beginner",
+    "devops-beginner",
+    "skill",
+    "DevOps Beginner",
+    "devops-beginner"
+  ],
+  [
+    "devrel",
+    "devrel",
+    "role",
+    "Developer Relations",
+    "devrel"
+  ],
+  [
+    "devsecops",
+    "devsecops",
+    "role",
+    "DevSecOps",
+    "devsecops"
+  ],
+  [
+    "django",
+    "django",
+    "skill",
+    "Django",
+    "django"
+  ],
+  [
+    "docker",
+    "docker",
+    "skill",
+    "Docker Roadmap",
+    "docker"
+  ],
+  [
+    "elasticsearch",
+    "elasticsearch",
+    "skill",
+    "Elasticsearch",
+    "elasticsearch"
+  ],
+  [
+    "engineering-manager",
+    "engineering-manager",
+    "role",
+    "Engineering Manager",
+    "engineering-manager"
+  ],
+  [
+    "flutter",
+    "flutter",
+    "skill",
+    "Flutter Developer",
+    "flutter"
+  ],
+  [
+    "forward-deployed-engineer",
+    "forward-deployed-engineer",
+    "role",
+    "Forward Deployed Engineer",
+    "forward-deployed-engineer"
+  ],
+  [
+    "frontend",
+    "frontend",
+    "role",
+    "Frontend Developer",
+    "frontend"
+  ],
+  [
+    "frontend-beginner",
+    "frontend-beginner",
+    "skill",
+    "Frontend Beginner",
+    "frontend-beginner"
+  ],
+  [
+    "full-stack",
+    "full-stack",
+    "role",
+    "Full Stack Developer",
+    "full-stack"
+  ],
+  [
+    "game-developer",
+    "game-developer",
+    "role",
+    "Game Developer",
+    "game-developer"
+  ],
+  [
+    "git-github",
+    "git-github",
+    "skill",
+    "Learn Git and GitHub",
+    "git-github"
+  ],
+  [
+    "git-github-beginner",
+    "git-github-beginner",
+    "skill",
+    "Git and GitHub Beginner",
+    "git-github-beginner"
+  ],
+  [
+    "golang",
+    "golang",
+    "skill",
+    "Go Developer",
+    "golang"
+  ],
+  [
+    "graphql",
+    "graphql",
+    "skill",
+    "GraphQL",
+    "graphql"
+  ],
+  [
+    "html",
+    "html",
+    "skill",
+    "HTML",
+    "html"
+  ],
+  [
+    "inference-engineering",
+    "inference-engineering",
+    "role",
+    "Inference Engineering",
+    "inference-engineering"
+  ],
+  [
+    "ios",
+    "ios",
+    "role",
+    "iOS Developer",
+    "ios"
+  ],
+  [
+    "java",
+    "java",
+    "skill",
+    "Java Developer",
+    "java"
+  ],
+  [
+    "javascript",
+    "javascript",
+    "skill",
+    "JavaScript Roadmap",
+    "javascript"
+  ],
+  [
+    "kotlin",
+    "kotlin",
+    "skill",
+    "Kotlin",
+    "kotlin"
+  ],
+  [
+    "kubernetes",
+    "kubernetes",
+    "skill",
+    "Kubernetes Roadmap",
+    "kubernetes"
+  ],
+  [
+    "laravel",
+    "laravel",
+    "skill",
+    "Laravel",
+    "laravel"
+  ],
+  [
+    "leetcode",
+    "leetcode",
+    "skill",
+    "LeetCode",
+    "leetcode"
+  ],
+  [
+    "linux",
+    "linux",
+    "skill",
+    "Linux Roadmap",
+    "linux"
+  ],
+  [
+    "machine-learning",
+    "machine-learning",
+    "role",
+    "Machine Learning",
+    "machine-learning"
+  ],
+  [
+    "mlops",
+    "mlops",
+    "role",
+    "MLOps Roadmap",
+    "mlops"
+  ],
+  [
+    "mongodb",
+    "mongodb",
+    "skill",
+    "MongoDB",
+    "mongodb"
+  ],
+  [
+    "network-engineer",
+    "network-engineer",
+    "role",
+    "Network Engineer",
+    "network-engineer"
+  ],
+  [
+    "nextjs",
+    "nextjs",
+    "skill",
+    "Next.js",
+    "nextjs"
+  ],
+  [
+    "nodejs",
+    "nodejs",
+    "skill",
+    "Node.js Developer",
+    "nodejs"
+  ],
+  [
+    "openclaw",
+    "openclaw",
+    "skill",
+    "OpenClaw",
+    "openclaw"
+  ],
+  [
+    "php",
+    "php",
+    "skill",
+    "PHP Roadmap",
+    "php"
+  ],
+  [
+    "postgresql-dba",
+    "postgresql-dba",
+    "role",
+    "PostgreSQL DBA",
+    "postgresql-dba"
+  ],
+  [
+    "power-bi",
+    "power-bi",
+    "skill",
+    "Power BI",
+    "power-bi"
+  ],
+  [
+    "product-design",
+    "product-design",
+    "role",
+    "Product Design",
+    "product-design"
+  ],
+  [
+    "product-manager",
+    "product-manager",
+    "role",
+    "Product Manager",
+    "product-manager"
+  ],
+  [
+    "prompt-engineering",
+    "prompt-engineering",
+    "skill",
+    "Prompt & Context Engineering",
+    "prompt-engineering"
+  ],
+  [
+    "python",
+    "python",
+    "skill",
+    "Python Developer",
+    "python"
+  ],
+  [
+    "python-data-analysis",
+    "python-data-analysis",
+    "skill",
+    "Python for Data Analysis",
+    "python-data-analysis"
+  ],
+  [
+    "qa",
+    "qa",
+    "role",
+    "QA Engineer",
+    "qa"
+  ],
+  [
+    "r",
+    "r-programming",
+    "skill",
+    "R Programming",
+    "r-programming"
+  ],
+  [
+    "r-programming",
+    "r-programming",
+    "skill",
+    "R Programming",
+    "r-programming"
+  ],
+  [
+    "react",
+    "react",
+    "skill",
+    "React Developer",
+    "react"
+  ],
+  [
+    "react-native",
+    "react-native",
+    "skill",
+    "React Native Developer",
+    "react-native"
+  ],
+  [
+    "redis",
+    "redis",
+    "skill",
+    "Redis Roadmap",
+    "redis"
+  ],
+  [
+    "ruby",
+    "ruby",
+    "skill",
+    "Ruby",
+    "ruby"
+  ],
+  [
+    "ruby-on-rails",
+    "ruby-on-rails",
+    "skill",
+    "Ruby on Rails",
+    "ruby-on-rails"
+  ],
+  [
+    "rust",
+    "rust",
+    "skill",
+    "Rust Developer",
+    "rust"
+  ],
+  [
+    "scala",
+    "scala",
+    "skill",
+    "Scala",
+    "scala"
+  ],
+  [
+    "seo",
+    "seo",
+    "role",
+    "SEO",
+    "seo"
+  ],
+  [
+    "server-side-game-developer",
+    "server-side-game-developer",
+    "role",
+    "Server Side Game Developer",
+    "server-side-game-developer"
+  ],
+  [
+    "shell-bash",
+    "shell-bash",
+    "skill",
+    "Shell / Bash Roadmap",
+    "shell-bash"
+  ],
+  [
+    "software-architect",
+    "software-architect",
+    "role",
+    "Software Architect",
+    "software-architect"
+  ],
+  [
+    "software-design-architecture",
+    "software-design-architecture",
+    "skill",
+    "Software Design and Architecture",
+    "software-design-architecture"
+  ],
+  [
+    "spring-boot",
+    "spring-boot",
+    "skill",
+    "Spring Boot Developer",
+    "spring-boot"
+  ],
+  [
+    "sql",
+    "sql",
+    "skill",
+    "SQL Roadmap",
+    "sql"
+  ],
+  [
+    "swift-ui",
+    "swift-ui",
+    "skill",
+    "Swift & Swift UI",
+    "swift-ui"
+  ],
+  [
+    "system-design",
+    "system-design",
+    "skill",
+    "System Design Roadmap",
+    "system-design"
+  ],
+  [
+    "technical-writer",
+    "technical-writer",
+    "role",
+    "Technical Writer",
+    "technical-writer"
+  ],
+  [
+    "terraform",
+    "terraform",
+    "skill",
+    "Terraform Roadmap",
+    "terraform"
+  ],
+  [
+    "typescript",
+    "typescript",
+    "skill",
+    "TypeScript",
+    "typescript"
+  ],
+  [
+    "ux-design",
+    "ux-design",
+    "role",
+    "UX Design",
+    "ux-design"
+  ],
+  [
+    "vibe-coding",
+    "vibe-coding",
+    "skill",
+    "Vibe Coding",
+    "vibe-coding"
+  ],
+  [
+    "vue",
+    "vue",
+    "skill",
+    "Vue Developer",
+    "vue"
+  ],
+  [
+    "wordpress",
+    "wordpress",
+    "skill",
+    "WordPress",
+    "wordpress"
+  ]
+]

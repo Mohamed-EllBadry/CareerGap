@@ -1,0 +1,6185 @@
+{
+ "aws-best-practices": {
+  "_id": "691600837c7d1fa20e764b85",
+  "order": 4653056,
+  "title": {
+   "card": "AWS",
+   "page": "AWS Best Practices",
+   "_id": "692ea9690b7b842abb9f018c"
+  },
+  "description": "Detailed list of best practices for Amazon Web Services (AWS)",
+  "slug": "aws-best-practices",
+  "status": "published",
+  "nodes": [
+   {
+    "id": "xhCo8aaszK0oDbP4_Pz1o",
+    "type": "horizontal",
+    "position": {
+     "x": -706.6381872719935,
+     "y": 432.6123340392224
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "u7B6nQWTqGxj3GVVarb9S"
+    },
+    "zIndex": 999,
+    "width": 483,
+    "height": 20,
+    "measured": {
+     "width": 483,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "CcD4V1c4sbtjqJ7FUqlq7",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 401.90074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Security",
+     "checklists": [
+      {
+       "id": "G6vfVR8072jUWyGSK5d22",
+       "label": "Prefer EC2 roles over app level IAM account"
+      },
+      {
+       "id": "HSYnv9vG_NWq-3GLKGkUF",
+       "label": "Assign permissions to groups, not users"
+      },
+      {
+       "id": "ddnekDut-fXbs8e3DrKWF",
+       "label": "Set up automated security auditing"
+      },
+      {
+       "id": "K3ghlATLR1Ws5-edrAtpn",
+       "label": "Use CloudTrail to keep an audit log"
+      },
+      {
+       "id": "-o9B0Ka-G6Ph0Tu2pb8Yu",
+       "label": "Apply least-privilege permissions"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 229
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 229
+   },
+   {
+    "id": "t_1XYA0XN-qrqid8UKb1D",
+    "type": "horizontal",
+    "position": {
+     "x": -707.6381872719935,
+     "y": 316.4007482223489
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 483,
+    "height": 20,
+    "measured": {
+     "width": 483,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "fq0wBtmVFHqwahp2SxQ5b",
+    "type": "linksgroup",
+    "position": {
+     "x": -710.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Resources",
+     "links": [
+      {
+       "id": "xKZE1zJjB9IWlR3FharWg",
+       "label": "AWS Tips by Rich Adams",
+       "href": "",
+       "url": "https://wblinks.com/notes/aws-tips-i-wish-id-known-before-i-started/"
+      },
+      {
+       "id": "pPRN4ocHcPw5_-wStKLIT",
+       "label": "AWS Open Guide",
+       "url": "https://github.com/open-guides/og-aws"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 260,
+     "height": 128
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "hJTqFZ1Ot21tzcUzmnOxo",
+    "type": "title",
+    "position": {
+     "x": -273.6381872719935,
+     "y": -50.59925177765109
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "AWS",
+     "style": {
+      "fontSize": 28,
+      "justifyContent": "flex-start",
+      "textAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 98,
+     "height": 68
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "eHTAipqvkeuViUWq6jByT",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 71,
+    "measured": {
+     "width": 20,
+     "height": 71
+    },
+    "dragging": false,
+    "resizing": true,
+    "focusable": true
+   },
+   {
+    "id": "yHmHXymPNWwu8p1vvqD3o",
+    "type": "paragraph",
+    "position": {
+     "x": -11.502815208049242,
+     "y": -143.15106699547107
+    },
+    "selected": false,
+    "data": {
+     "label": "Find the detailed version of this roadmap along with other similar roadmaps",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "left",
+      "borderColor": "#ffffff",
+      "backgroundColor": "#FFFFFf"
+     }
+    },
+    "zIndex": 999,
+    "width": 355,
+    "height": 143,
+    "positionAbsolute": {
+     "x": -14.502815208049242,
+     "y": -270.15106699547107
+    },
+    "dragging": false,
+    "selectable": true,
+    "focusable": true,
+    "style": {
+     "width": 355,
+     "height": 143
+    },
+    "resizing": false,
+    "measured": {
+     "width": 355,
+     "height": 143
+    }
+   },
+   {
+    "id": "2zqZkyVgigifcRS1H7F_b",
+    "type": "button",
+    "position": {
+     "x": 1.7005592047509026,
+     "y": -61.16550357772579
+    },
+    "selected": false,
+    "data": {
+     "label": "roadmap.sh",
+     "href": "https://roadmap.sh",
+     "color": "#000000",
+     "backgroundColor": "#e3e3e3",
+     "style": {
+      "fontSize": 17
+     }
+    },
+    "zIndex": 999,
+    "width": 330,
+    "height": 49,
+    "dragging": false,
+    "style": {
+     "width": 330,
+     "height": 49
+    },
+    "resizing": false,
+    "positionAbsolute": {
+     "x": -1.2994407952490974,
+     "y": -188.1655035777258
+    },
+    "selectable": true,
+    "focusable": true,
+    "measured": {
+     "width": 330,
+     "height": 49
+    }
+   },
+   {
+    "id": "ZgXLJ6JC806le9Z0x6l8R",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": 22.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 1752,
+    "measured": {
+     "width": 20,
+     "height": 1752
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "ciObuPifR6S44OaNIQUrD",
+    "type": "horizontal",
+    "position": {
+     "x": -707.6381872719935,
+     "y": 91.40074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 1050,
+    "height": 20,
+    "measured": {
+     "width": 1050,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "Kp-d1-r3JdNxNCvAw7yLb",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 63.40074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Development",
+     "checklists": [
+      {
+       "id": "x76sb9Qvycx7ZCjzzyjHZ",
+       "label": "Do not store application state on servers"
+      },
+      {
+       "id": "2LpL7g_fNBjsJUMKaqndh",
+       "label": "Store extra information in your logs"
+      },
+      {
+       "id": "PoS3PKlFHrUB7UaSmVF6F",
+       "label": "If you need to interact with AWS, use the official SDK"
+      },
+      {
+       "id": "_03UVbcu4zD8ApEBzNy3q",
+       "label": "Have tools to view application logs"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 229
+    },
+    "dragging": false,
+    "focusable": true,
+    "resizing": false,
+    "width": 474,
+    "height": 229
+   },
+   {
+    "id": "oSA-vIqy3Jp1PrOjEUKid",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 63.40074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Operations",
+     "checklists": [
+      {
+       "id": "kyVW_c2vQMrxreyeSPx-z",
+       "label": "Disable SSH access to all servers (Optional)"
+      },
+      {
+       "id": "njMvOZXhj-PB5fm3yiGzo",
+       "label": "Care about services as a whole instead of servers"
+      },
+      {
+       "id": "mwqY8GV3-SoznDOmBSlFX",
+       "label": "Don't give servers static/elastic IPs"
+      },
+      {
+       "id": "rpWO0xRU1v4h7-fW0265l",
+       "label": "Automate everything"
+      },
+      {
+       "id": "3vpbWmtL4XgB1K4_d4hkb",
+       "label": "Everyone gets an IAM account. Never login to the master"
+      },
+      {
+       "id": "NqRpbFgJy76SGrjVLP9nj",
+       "label": "Get your alerts to become notifications"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 293
+    },
+    "dragging": false,
+    "focusable": true,
+    "resizing": false,
+    "width": 546,
+    "height": 293
+   },
+   {
+    "id": "HYtu-fW4GaaDVhibp3jBf",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 282.9007482223489
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Billing",
+     "checklists": [
+      {
+       "id": "PLsgUfDXrC2TxNdbdemTr",
+       "label": "Set up granular billing alerts"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 133
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 133
+   },
+   {
+    "id": "QwhQ2zqdPBDpDqfHKafbg",
+    "type": "horizontal",
+    "position": {
+     "x": -223.50281520804924,
+     "y": 399.4007482223489
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 567,
+    "height": 20,
+    "measured": {
+     "width": 567,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "F68U6qGmVAs5HO08MJgmc",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 367.85822358065445
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "S3",
+     "checklists": [
+      {
+       "id": "lm5yykUcEbN7rD7bUD8sM",
+       "label": "Use \"-\" instead of \".\" in bucket names for SSL"
+      },
+      {
+       "id": "I4LdivqXB1lsG02lSk1_C",
+       "label": "Avoid filesystem mounts (FUSE, etc)"
+      },
+      {
+       "id": "33U0KU8QIpwMnOOUpSbRn",
+       "label": "Having CloudFront in front of S3 is optional (but it can help)"
+      },
+      {
+       "id": "WIPJ5A12xDIgjt-aXGyxB",
+       "label": "Use random strings at the start of your keys"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 229
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 546,
+    "height": 229
+   },
+   {
+    "id": "IJI3fHLePP_vF8FT-fpAY",
+    "type": "horizontal",
+    "position": {
+     "x": -223.50281520804924,
+     "y": 655.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 567,
+    "height": 20,
+    "measured": {
+     "width": 567,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "1CJGFdhIs-iK7njGtpmxn",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 625.8582235806546
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "EC2 / VPC",
+     "checklists": [
+      {
+       "id": "qOq7-5IgSPxkGGG33Ms7K",
+       "label": "Assign tags to everything"
+      },
+      {
+       "id": "vfhXk4S1b09lnZ9JOsDpF",
+       "label": "Use termination protection for non-auto-scaling instances"
+      },
+      {
+       "id": "UzVOyi0eO4nBolEYaLAqa",
+       "label": "Use a VPC"
+      },
+      {
+       "id": "FQxoWh31xbskxOJSf7DYR",
+       "label": "Use reserved instances to save big $$$"
+      },
+      {
+       "id": "t1_PrPhqMCoks5t5cjYbg",
+       "label": "Lock down your security groups"
+      },
+      {
+       "id": "NoLAp2YmnZIaG34T5e_6K",
+       "label": "Don't keep unassociated Elastic IPs"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 293
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 546,
+    "height": 293
+   },
+   {
+    "id": "rHH6LTObQ8nS_uvJDnNFx",
+    "type": "horizontal",
+    "position": {
+     "x": -706.6381872719935,
+     "y": 669.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "u7B6nQWTqGxj3GVVarb9S"
+    },
+    "zIndex": 999,
+    "width": 483,
+    "height": 20,
+    "measured": {
+     "width": 483,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "-y1wgzW2VXta-MkIXLeNW",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 640.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "ELB",
+     "checklists": [
+      {
+       "id": "X5azAepYUaMNQBN_43bL0",
+       "label": "Terminate SSL on the load balancer"
+      },
+      {
+       "id": "nU-5BKfsI3pj32boxfYb7",
+       "label": "Pre-warm your ELBs if you're expecting heavy traffic"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 165
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 165
+   },
+   {
+    "id": "FeaEZrC4q8FOY-k7Tt1gG",
+    "type": "horizontal",
+    "position": {
+     "x": -708.6381872719935,
+     "y": 835.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "u7B6nQWTqGxj3GVVarb9S"
+    },
+    "zIndex": 999,
+    "width": 483,
+    "height": 20,
+    "measured": {
+     "width": 483,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "vvN8YoAteDUpiBv7ZgDtl",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 805.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "RDS",
+     "checklists": [
+      {
+       "id": "HIw7J6HwZTQ4ar6ErJNgm",
+       "label": "Set up event subscriptions for failover"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 133
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 133
+   },
+   {
+    "id": "fvrx2fcCS2dwbSRfMraO7",
+    "type": "horizontal",
+    "position": {
+     "x": -223.50281520804924,
+     "y": 975.0256384667146
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 567,
+    "height": 20,
+    "measured": {
+     "width": 567,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "m61GctazBT8fTLht_6O-W",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 946.8582235806545
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Elasticache",
+     "checklists": [
+      {
+       "id": "TRyUluezqO9kn9DRdY-hw",
+       "label": "Use configuration endpoints over individual endpoints"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 133
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 546,
+    "height": 133
+   },
+   {
+    "id": "MXkNOPS1kV4Rw3_mphbhr",
+    "type": "horizontal",
+    "position": {
+     "x": -224.50281520804924,
+     "y": 1114.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 569,
+    "height": 20,
+    "measured": {
+     "width": 569,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "mz28gFinMI28ThmztnFHT",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 1084.8582235806543
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Autoscaling",
+     "checklists": [
+      {
+       "id": "nT4TshryX4vGc2gl5Zfx3",
+       "label": "Scale down on INSUFFICIENT_DATA as well as ALARM"
+      },
+      {
+       "id": "flVr901p1fE3m0vzcJ4KT",
+       "label": "Use ELB health check instead of EC2 health checks"
+      },
+      {
+       "id": "rThIl_LJWF_L_m0hVkETF",
+       "label": "Only use the availability zones (AZs) your ELB is configured for"
+      },
+      {
+       "id": "MyuPXDi47Q8ad5-sufbj2",
+       "label": "Avoid multiple scaling triggers on the same group"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 229
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 546,
+    "height": 229,
+    "resizing": false
+   },
+   {
+    "id": "ZzNvP4ML2z5zxNipqQ_4f",
+    "type": "horizontal",
+    "position": {
+     "x": -224.50281520804924,
+     "y": 1353.8676136695444
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 569,
+    "height": 20,
+    "measured": {
+     "width": 569,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "SMrjL7AZ4ulRjUppdMDzU",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 1327.32508902785
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Route53",
+     "checklists": [
+      {
+       "id": "ybb5R4DNp_3kz5LNf3cj8",
+       "label": "Use ALIAS records"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 133
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 546,
+    "height": 133
+   },
+   {
+    "id": "uDuC1c6ubCmiQxHFkHgRB",
+    "type": "horizontal",
+    "position": {
+     "x": -223.50281520804924,
+     "y": 1493.0642327621074
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 568,
+    "height": 20,
+    "measured": {
+     "width": 568,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "lBfSQSjZ_nAJpw4T2ILGH",
+    "type": "checklist",
+    "position": {
+     "x": -199.1381872719935,
+     "y": 1464.8676136695444
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Elastic MapReduce",
+     "checklists": [
+      {
+       "id": "VZ_KuNU_3qpDfT-2-KSuz",
+       "label": "Specify a directory on S3 for Hive results"
+      }
+     ],
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 546,
+     "height": 133
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 546,
+    "height": 133
+   },
+   {
+    "id": "R6UpG604O6iuqPKIQ5fpg",
+    "type": "horizontal",
+    "position": {
+     "x": -708.6381872719935,
+     "y": 975.0256384667146
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "u7B6nQWTqGxj3GVVarb9S"
+    },
+    "zIndex": 999,
+    "width": 483,
+    "height": 20,
+    "measured": {
+     "width": 483,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "4rhjWqQZUDCT3u0lHe2MS",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 940.3582235806546
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "CloudWatch",
+     "checklists": [
+      {
+       "id": "cTgCx2m28TlUc_z9NF-K1",
+       "label": "Use CLI tools"
+      },
+      {
+       "id": "ceLSXaSMyYOA7slNWTecs",
+       "label": "Use the free metrics"
+      },
+      {
+       "id": "zzwur1KJIQaDBAapkhcNF",
+       "label": "Use the custom metrics"
+      },
+      {
+       "id": "t4y48MENBbYcP841NCe0l",
+       "label": "Use detailed monitoring"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 229
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 229
+   },
+   {
+    "id": "Xmt19RLhiuOLKI7gT80sH",
+    "type": "horizontal",
+    "position": {
+     "x": -708.6381872719935,
+     "y": 1203.7445318544437
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "u7B6nQWTqGxj3GVVarb9S"
+    },
+    "zIndex": 999,
+    "width": 483,
+    "height": 20,
+    "measured": {
+     "width": 483,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "QEiUHvHB0BbRHkCR08bhb",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 1171.8676136695444
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "IAM",
+     "checklists": [
+      {
+       "id": "PgPMZUf_cFUgVB9K6n52N",
+       "label": "Use IAM roles"
+      },
+      {
+       "id": "Faps_tsM5N_1h1uBtpkX0",
+       "label": "Use multiple API keys for different purposes"
+      },
+      {
+       "id": "5Ll7o3Im53PGk4kDwGmNy",
+       "label": "Use multi-factor auth for IAM users"
+      }
+     ],
+     "oldId": "pg2DwhyswIKd6jFhhnnQZ",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 197
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 197
+   },
+   {
+    "id": "u7B6nQWTqGxj3GVVarb9S",
+    "type": "horizontal",
+    "position": {
+     "x": -710.180711913688,
+     "y": 1408.5278831248943
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uDuC1c6ubCmiQxHFkHgRB"
+    },
+    "zIndex": 999,
+    "width": 485,
+    "height": 20,
+    "measured": {
+     "width": 485,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "pg2DwhyswIKd6jFhhnnQZ",
+    "type": "checklist",
+    "position": {
+     "x": -703.1381872719935,
+     "y": 1378.8676136695444
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Miscellaneous",
+     "checklists": [
+      {
+       "id": "sQuGmHIH55LGGhNOM977E",
+       "label": "Scale horizontally"
+      },
+      {
+       "id": "uclRazte14EkVuOZvN52x",
+       "label": "Your application may require changes to work on AWS"
+      },
+      {
+       "id": "LoJICWHoV34_98EHXijDu",
+       "label": "Always be redundant across availability zones (AZs)"
+      },
+      {
+       "id": "_SkFwb857XN2uWJyyZdou",
+       "label": "Be aware of AWS service limits before you deploy"
+      },
+      {
+       "id": "427EO5liwm_ry8KACh85_",
+       "label": "Decide on a naming convention early, and stick to it"
+      },
+      {
+       "id": "HeCNj_8vAKvpoSfvBGMyw",
+       "label": "Decide on a key-management strategy from the start"
+      },
+      {
+       "id": "ktE5s3PFLceCs_PxKcT2h",
+       "label": "Make sure AWS is right for your workload"
+      }
+     ],
+     "oldId": "lBfSQSjZ_nAJpw4T2ILGH",
+     "style": {
+      "labelAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 474,
+     "height": 325
+    },
+    "dragging": false,
+    "focusable": true,
+    "width": 474,
+    "height": 325,
+    "resizing": false
+   },
+   {
+    "width": 569,
+    "height": 115,
+    "id": "0vLaVNJaJSHZ_bHli6Qzs",
+    "type": "paragraph",
+    "position": {
+     "x": -508.1652303063154,
+     "y": 1775.722404840582
+    },
+    "selected": false,
+    "data": {
+     "label": "Continue Learning with following relevant tracks",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "center",
+      "borderColor": "#000000",
+      "backgroundColor": "WHITe"
+     },
+     "oldId": "m9eO0jLGuR_9w2JJbe_g2"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -264.6944045771742,
+     "y": 2625.163242675726
+    },
+    "dragging": false,
+    "style": {
+     "width": 410,
+     "height": 119
+    },
+    "resizing": false,
+    "focusable": true,
+    "measured": {
+     "width": 569,
+     "height": 115
+    },
+    "selectable": true
+   },
+   {
+    "width": 21,
+    "height": 85,
+    "id": "RLtk1C3gofHnLJ17x3o5b",
+    "type": "vertical",
+    "position": {
+     "x": -233.46471968647995,
+     "y": 1896.3166568159672
+    },
+    "selected": false,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     },
+     "oldId": "ExXFPDHXtcOMcvZttzxvD"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -71.75829520557221,
+     "y": 2748.163242675726
+    },
+    "dragging": false,
+    "focusable": true,
+    "style": {
+     "width": 21,
+     "height": 85
+    },
+    "resizing": false,
+    "measured": {
+     "width": 21,
+     "height": 85
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "slf6jmim4p9ti6ZRHOZe_",
+    "type": "button",
+    "position": {
+     "x": -493.180711913688,
+     "y": 1829.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "Backend Roadmap",
+     "href": "https://roadmap.sh/backend",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "Df3nTlTvSQkMGzpufRo9q",
+    "type": "button",
+    "position": {
+     "x": -221.18071191368801,
+     "y": 1829.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "DevOps Roadmap",
+     "href": "https://roadmap.sh/devops",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   }
+  ],
+  "edges": [],
+  "draft": null,
+  "seo": {
+   "title": "AWS Best Practices",
+   "description": "Detailed list of best practices for Amazon Web Services (AWS). Each best practice carries further details and how to implement that best practice.",
+   "keywords": [],
+   "_id": "692ea9690b7b842abb9f018d"
+  },
+  "type": "best-practice",
+  "dimensions": {
+   "height": 2164,
+   "width": 1098
+  },
+  "relatedRoadmaps": [
+   "aws",
+   "backend",
+   "full-stack"
+  ],
+  "courses": [],
+  "questions": [],
+  "createdAt": "2024-11-13T16:00:03.391Z",
+  "updatedAt": "2025-12-02T08:55:07.437Z",
+  "aiCourses": [
+   "AWS Security Best Practices",
+   "Cost Optimization in AWS",
+   "High Availability Design",
+   "AWS Monitoring and Logging",
+   "Infrastructure as Code with AWS",
+   "AWS Backup Strategies",
+   "Network Security in AWS",
+   "IAM Best Practices",
+   "AWS Resource Tagging",
+   "Performance Optimization in AWS"
+  ]
+ },
+ "api-security-best-practices": {
+  "_id": "69176b9f7c7d1fa20e76529f",
+  "order": 4718592,
+  "title": {
+   "card": "API Security",
+   "page": "API Security Best Practices",
+   "_id": "691d96247c7d1fa20e765f86"
+  },
+  "description": "Detailed list of best practices to make your APIs secure",
+  "slug": "api-security-best-practices",
+  "status": "published",
+  "nodes": [
+   {
+    "id": "ErB9t4mcATu2Gm3MYi4OH",
+    "type": "horizontal",
+    "position": {
+     "x": -709.1381872719935,
+     "y": 1191.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 484,
+    "height": 20,
+    "measured": {
+     "width": 484,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "xPCtDEdF2q43xXf7k7YeR",
+    "type": "horizontal",
+    "position": {
+     "x": -222.46471968647995,
+     "y": 1017
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 569,
+    "height": 20,
+    "measured": {
+     "width": 569,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "AUM90d1gNzQUmWTp5YUIw",
+    "type": "horizontal",
+    "position": {
+     "x": -712.1381872719935,
+     "y": 861.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 487,
+    "height": 20,
+    "measured": {
+     "width": 487,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "cmPhVgpf1DrmzbAJ7zhl_",
+    "type": "horizontal",
+    "position": {
+     "x": -225.1381872719935,
+     "y": 598.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 572,
+    "height": 20,
+    "measured": {
+     "width": 572,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "SXalYLCC_IeGbuJTzzJUl",
+    "type": "horizontal",
+    "position": {
+     "x": -223.18071191368801,
+     "y": 364.40074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 568,
+    "height": 20,
+    "measured": {
+     "width": 568,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "lg0iIEPm3goBMjKZylhmb",
+    "type": "horizontal",
+    "position": {
+     "x": -711.1381872719935,
+     "y": 598.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 486,
+    "height": 20,
+    "measured": {
+     "width": 486,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "P2uaeUgvhXk5ERDFIncCR",
+    "type": "horizontal",
+    "position": {
+     "x": -715.1381872719935,
+     "y": 328.90074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 490,
+    "height": 20,
+    "measured": {
+     "width": 490,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "Wy2GlIVuf-R9gO8nVMqcH",
+    "type": "horizontal",
+    "position": {
+     "x": -715.1381872719935,
+     "y": 99.40074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 1061,
+    "height": 20,
+    "measured": {
+     "width": 1061,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "hJTqFZ1Ot21tzcUzmnOxo",
+    "type": "title",
+    "position": {
+     "x": -320.6381872719935,
+     "y": -45.09925177765109
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "API Security",
+     "style": {
+      "fontSize": 28,
+      "justifyContent": "flex-start",
+      "textAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 192,
+     "height": 68
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "eHTAipqvkeuViUWq6jByT",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 71,
+    "measured": {
+     "width": 20,
+     "height": 71
+    },
+    "dragging": false,
+    "resizing": true,
+    "focusable": true
+   },
+   {
+    "id": "yHmHXymPNWwu8p1vvqD3o",
+    "type": "paragraph",
+    "position": {
+     "x": -11.502815208049242,
+     "y": -143.15106699547107
+    },
+    "selected": false,
+    "data": {
+     "label": "Find the detailed version of this roadmap along with other similar roadmaps",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "left",
+      "borderColor": "#ffffff",
+      "backgroundColor": "#FFFFFf"
+     }
+    },
+    "zIndex": 999,
+    "width": 355,
+    "height": 143,
+    "positionAbsolute": {
+     "x": -14.502815208049242,
+     "y": -270.15106699547107
+    },
+    "dragging": false,
+    "selectable": true,
+    "focusable": true,
+    "style": {
+     "width": 355,
+     "height": 143
+    },
+    "resizing": false,
+    "measured": {
+     "width": 355,
+     "height": 143
+    }
+   },
+   {
+    "id": "2zqZkyVgigifcRS1H7F_b",
+    "type": "button",
+    "position": {
+     "x": 1.7005592047509026,
+     "y": -61.16550357772579
+    },
+    "selected": false,
+    "data": {
+     "label": "roadmap.sh",
+     "href": "https://roadmap.sh",
+     "color": "#000000",
+     "backgroundColor": "#e3e3e3",
+     "style": {
+      "fontSize": 17
+     }
+    },
+    "zIndex": 999,
+    "width": 330,
+    "height": 49,
+    "dragging": false,
+    "style": {
+     "width": 330,
+     "height": 49
+    },
+    "resizing": false,
+    "positionAbsolute": {
+     "x": -1.2994407952490974,
+     "y": -188.1655035777258
+    },
+    "selectable": true,
+    "focusable": true,
+    "measured": {
+     "width": 330,
+     "height": 49
+    }
+   },
+   {
+    "id": "ZgXLJ6JC806le9Z0x6l8R",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": 22.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 1458,
+    "measured": {
+     "width": 20,
+     "height": 1458
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "width": 569,
+    "height": 115,
+    "id": "0vLaVNJaJSHZ_bHli6Qzs",
+    "type": "paragraph",
+    "position": {
+     "x": -508.1652303063154,
+     "y": 1465.722404840582
+    },
+    "selected": false,
+    "data": {
+     "label": "Continue Learning with following relevant tracks",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "center",
+      "borderColor": "#000000",
+      "backgroundColor": "WHITe"
+     },
+     "oldId": "m9eO0jLGuR_9w2JJbe_g2"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -264.6944045771742,
+     "y": 2625.163242675726
+    },
+    "dragging": false,
+    "style": {
+     "width": 410,
+     "height": 119
+    },
+    "resizing": false,
+    "focusable": true,
+    "measured": {
+     "width": 569,
+     "height": 115
+    },
+    "selectable": true
+   },
+   {
+    "width": 21,
+    "height": 85,
+    "id": "RLtk1C3gofHnLJ17x3o5b",
+    "type": "vertical",
+    "position": {
+     "x": -233.46471968647995,
+     "y": 1586.3166568159672
+    },
+    "selected": false,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     },
+     "oldId": "ExXFPDHXtcOMcvZttzxvD"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -71.75829520557221,
+     "y": 2748.163242675726
+    },
+    "dragging": false,
+    "focusable": true,
+    "style": {
+     "width": 21,
+     "height": 85
+    },
+    "resizing": false,
+    "measured": {
+     "width": 21,
+     "height": 85
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "slf6jmim4p9ti6ZRHOZe_",
+    "type": "button",
+    "position": {
+     "x": -493.180711913688,
+     "y": 1519.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "Backend Roadmap",
+     "href": "https://roadmap.sh/backend",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "Df3nTlTvSQkMGzpufRo9q",
+    "type": "button",
+    "position": {
+     "x": -221.18071191368801,
+     "y": 1519.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "DevOps Roadmap",
+     "href": "https://roadmap.sh/devops",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "id": "yYvrBJrKs1b-gyEHyt7Ob",
+    "type": "checklist",
+    "position": {
+     "x": -732.1381872719935,
+     "y": 67.90074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Authentication",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "C6J0eqzxIYLdKlo28ZRYc",
+       "label": "Avoid \u2018Basic Authentication\u2019, use standard (e.g. JWT)"
+      },
+      {
+       "id": "SBK0hs0rux8-mqSKsqndr",
+       "label": "Do not reinvent the wheel in authentication mechanisms"
+      },
+      {
+       "id": "2ziT0ayzmngfebQq94PES",
+       "label": "Use \u2018Max Retry\u2019 and jail features in login"
+      },
+      {
+       "id": "DPDLmx-aVLDPfewdiMHuT",
+       "label": "Use encryption on all sensitive data"
+      }
+     ],
+     "oldId": "wNdI9wiFJQJKAOy6VcKJk"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 497,
+     "height": 229
+    },
+    "dragging": false,
+    "width": 497,
+    "height": 229,
+    "focusable": true
+   },
+   {
+    "id": "mcBf7BjmXsVZCAa5S4jc8",
+    "type": "checklist",
+    "position": {
+     "x": -732.1381872719935,
+     "y": 298
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Access Control",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "7JBV-oougmjFXkgIPhpx6",
+       "label": "Limit requests (throttling) to avoid DDoS / brute force"
+      },
+      {
+       "id": "fxvDFFc8dEC4sDnSIeZAx",
+       "label": "Use HTTPS on server side and secure ciphers"
+      },
+      {
+       "id": "-_4qiPzluJDGjcvSpMi6A",
+       "label": "Use HSTS header with SSL to avoid SSL strip attacks"
+      },
+      {
+       "id": "fdRJXqKiarlYf2v-Fqlcq",
+       "label": "Turn off directory listings"
+      },
+      {
+       "id": "zgsmv8Qi2V_8l-pBcCDwn",
+       "label": "Private APIs should only be accessible from safe-listed IPs"
+      }
+     ],
+     "oldId": "dG33P2LWb3vl-fUbpBC68"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 497,
+     "height": 261
+    },
+    "dragging": false,
+    "width": 497,
+    "height": 261,
+    "focusable": true
+   },
+   {
+    "id": "dRnLoQlAzdZdFta6oM2vT",
+    "type": "checklist",
+    "position": {
+     "x": -732.1381872719935,
+     "y": 565.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Input",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "9y-u2zM_xSTfmQ-h1xjH9",
+       "label": "Limit requests (throttling) to avoid DDoS / brute force"
+      },
+      {
+       "id": "mynveG_grVKfXxCRK1ly4",
+       "label": "Use HTTPS on server side and secure ciphers"
+      },
+      {
+       "id": "S7PPL3WfUyz9TFZG2RImx",
+       "label": "Use HSTS header with SSL to avoid SSL strip attacks"
+      },
+      {
+       "id": "rUl35oohzpnjG5gqp8Ub9",
+       "label": "Turn off directory listings"
+      },
+      {
+       "id": "M3-EUeZPJgFZVSisl3Vl3",
+       "label": "Private APIs should only be accessible from safe-listed IPs"
+      }
+     ],
+     "oldId": "dG33P2LWb3vl-fUbpBC68"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 497,
+     "height": 261
+    },
+    "dragging": false,
+    "width": 497,
+    "height": 261,
+    "focusable": true
+   },
+   {
+    "id": "N2kOrRMDdEasVaIOdPwBJ",
+    "type": "checklist",
+    "position": {
+     "x": -732.1381872719935,
+     "y": 830.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Output",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "5emeN8q_1J2Jev9PZyJmt",
+       "label": "Send X-Content-Type-Options: nosniff header"
+      },
+      {
+       "id": "jZQw6szag6kqnKMJcyMn4",
+       "label": "Send X-Frame-Options: deny header"
+      },
+      {
+       "id": "NpeUMIE6WHXtdLmrKsj06",
+       "label": "Send Content-Security-Policy: default-src 'none' header"
+      },
+      {
+       "id": "6S4sP7kSkU1egOYKWOhIb",
+       "label": "Remove fingerprinting headers (e.g. x-powered-by)"
+      },
+      {
+       "id": "sPbwEWGMrgkyRXNKndhIg",
+       "label": "Force content-type for your response"
+      },
+      {
+       "id": "c-K_qAC9pv8GcSXoGTJtz",
+       "label": "Avoid returning sensitive data (credentials, tokens, etc)"
+      },
+      {
+       "id": "MEjyUwXIEJcO76TUDGnt6",
+       "label": "Return proper response codes as per the operation"
+      }
+     ],
+     "oldId": "dG33P2LWb3vl-fUbpBC68"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 497,
+     "height": 325
+    },
+    "dragging": false,
+    "width": 497,
+    "height": 325,
+    "focusable": true
+   },
+   {
+    "id": "dG33P2LWb3vl-fUbpBC68",
+    "type": "checklist",
+    "position": {
+     "x": -732.1381872719935,
+     "y": 1159.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Monitoring",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "VdBbVmfQjExI0WSs_A6a4",
+       "label": "Use centralized logins for all services and components"
+      },
+      {
+       "id": "43zou39MEAZ2uOUnImff5",
+       "label": "Use agents to monitor all requests, responses, and errors"
+      },
+      {
+       "id": "D-35R8kaXn4u20zJ7Qf7i",
+       "label": "Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc"
+      },
+      {
+       "id": "1opNC_XCwX7Da3-GPVJ-O",
+       "label": "Ensure you aren\u2019t logging any sensitive data"
+      },
+      {
+       "id": "Nfo_auccXqjJx8VYQoGOo",
+       "label": "Use an IDS and/or IPS system to monitor everything"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 497,
+     "height": 261
+    },
+    "dragging": false,
+    "width": 497,
+    "height": 261,
+    "focusable": true
+   },
+   {
+    "id": "dv1lz30pSbWny_RDR2qWr",
+    "type": "checklist",
+    "position": {
+     "x": -218.1381872719935,
+     "y": 67.90074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "JSON Web Tokens (JWT)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "KMq_es7-52LFZTm6CYGRC",
+       "label": "Use good JWT Secret to make brute-force attacks difficult"
+      },
+      {
+       "id": "Z1l5h00cGn1wFrb8YUaI4",
+       "label": "Do not extract the algorithm from the header, use backend"
+      },
+      {
+       "id": "v_5nMiomMJ_1H-JvIEQPu",
+       "label": "Make token expiration (TTL, RTTL) as short as possible"
+      },
+      {
+       "id": "CMXBTH-WNtCbqhkV-3e_a",
+       "label": "Avoid storing sensitive data in JWT payload"
+      },
+      {
+       "id": "zawBF9V6faECF_XE9grFq",
+       "label": "Keep the payload small to reduce the size of the JWT"
+      }
+     ],
+     "oldId": "HdUBCNKET6_Clifl8FnWC"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 571,
+     "height": 261
+    },
+    "dragging": false,
+    "width": 571,
+    "height": 261,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "gUWPNJQggySy1LXelJlv4",
+    "type": "checklist",
+    "position": {
+     "x": -218.1381872719935,
+     "y": 332.90074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "OAuth",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "13SEAfogV7cGa9rjNrxQp",
+       "label": "Always validate redirect_uri on server-side"
+      },
+      {
+       "id": "DStd0pP_6tjfRmk4AYvcx",
+       "label": "Avoid response_type=token and try to exchange for code"
+      },
+      {
+       "id": "gDV5W2XEz_75jrhjY6rDO",
+       "label": "Use state parameter to prevent CSRF attacks"
+      },
+      {
+       "id": "c0D5ZxZ6QqfvS4ZinOXUC",
+       "label": "Have default scope, and validate scope for each application"
+      }
+     ],
+     "oldId": "HdUBCNKET6_Clifl8FnWC"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 571,
+     "height": 244
+    },
+    "dragging": false,
+    "width": 571,
+    "height": 244,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "iltiDQTdDdeIg_kFm0xLy",
+    "type": "checklist",
+    "position": {
+     "x": -218.1381872719935,
+     "y": 569
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Processing",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "WdENzArXVmP0SY5TkBide",
+       "label": "Check if all endpoints are protected behind authentication to avoid broken authentication process"
+      },
+      {
+       "id": "psyKbe6sem8cad4uCYT_b",
+       "label": "Avoid user\u2019s personal ID in resource URLs (e.g., users/242/orders)"
+      },
+      {
+       "id": "BQVO3ZBEa278bCnbrQYt_",
+       "label": "Prefer using UUID over auto-increment IDs"
+      },
+      {
+       "id": "rcaI-akUoZ6wx3g3kjRlu",
+       "label": "Disable entity parsing if parsing XML to avoid XXE attacks"
+      },
+      {
+       "id": "ewv239-PhmS0CfaSIsipK",
+       "label": "Disable entity expansion if using XML, YAML, or similar"
+      },
+      {
+       "id": "fJFqu_Qf83uU6bDzKIisx",
+       "label": "Use a CDN for file uploads"
+      },
+      {
+       "id": "9lTY_u6oWnIeINnr2rHAy",
+       "label": "Avoid HTTP blocking when handling large amounts of data"
+      },
+      {
+       "id": "roThiEYd4PmES9HBd4PoM",
+       "label": "Make sure debug mode is off in production"
+      },
+      {
+       "id": "NmNGwBGrdPfPzpUAnfLT2",
+       "label": "Use non-executable stacks when available"
+      }
+     ],
+     "oldId": "HdUBCNKET6_Clifl8FnWC"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 571,
+     "height": 416
+    },
+    "dragging": false,
+    "width": 571,
+    "height": 416,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "HdUBCNKET6_Clifl8FnWC",
+    "type": "checklist",
+    "position": {
+     "x": -218.1381872719935,
+     "y": 985.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "CI / CD",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "hU4GXxxS_bTckzbItQO-l",
+       "label": "Audit your design and implementation with unit/integration tests"
+      },
+      {
+       "id": "78z_CO8aLi6OZPVK_M9FN",
+       "label": "Use a code review process and disregard self-approval"
+      },
+      {
+       "id": "8QZQrxfFLRiyA9Gwcv5VQ",
+       "label": "Continuously run security analysis on your code"
+      },
+      {
+       "id": "09FVB7917BswySQlKnygg",
+       "label": "Check your dependencies for known vulnerabilities"
+      },
+      {
+       "id": "IZR0rllc_Ww6BM6HwDlXr",
+       "label": "Design a rollback solution for deployments"
+      }
+     ],
+     "oldId": "dG33P2LWb3vl-fUbpBC68"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 570,
+     "height": 272
+    },
+    "dragging": false,
+    "width": 570,
+    "height": 272,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "rOpClGNwVmWYV4aRtgRAz",
+    "type": "linksgroup",
+    "position": {
+     "x": -709.1381872719935,
+     "y": -143.15106699547107
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "",
+     "links": [
+      {
+       "id": "4gSiyJhGKu6QvLTNWl1uc",
+       "label": "API Design Roadmap",
+       "href": "",
+       "url": "https://roadmap.sh/api-design"
+      },
+      {
+       "id": "zrjv2y89aOpSczoZiJz7t",
+       "label": "Backend Roadmap",
+       "url": "https://roadmap.sh/backend"
+      },
+      {
+       "id": "hQCQwEs6ps4CBOgP9lgEg",
+       "label": "System Design Roadmap",
+       "url": "https://roadmap.sh/system-design"
+      },
+      {
+       "id": "r3gMupBPvbpbzNnLDEswk",
+       "label": "Backend Performance Roadmap",
+       "url": "https://roadmap.sh/backend-performance-best-practices"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 330,
+     "height": 156
+    },
+    "dragging": false,
+    "width": 330,
+    "height": 156,
+    "resizing": false,
+    "focusable": true
+   }
+  ],
+  "edges": [],
+  "draft": null,
+  "seo": {
+   "title": "API Security Best Practices",
+   "description": "Detailed list of best practices to make your APIs secure. Each best practice carries further details and how to implement that best practice.",
+   "keywords": [],
+   "_id": "691d96247c7d1fa20e765f87"
+  },
+  "type": "best-practice",
+  "dimensions": {
+   "height": 1814,
+   "width": 1085
+  },
+  "relatedRoadmaps": [
+   "backend",
+   "api-design",
+   "system-design",
+   "nodejs",
+   "golang",
+   "php"
+  ],
+  "openGraph": {
+   "image": "",
+   "_id": "691d96247c7d1fa20e765f88"
+  },
+  "courses": [],
+  "questions": [],
+  "createdAt": "2024-11-14T17:49:19.745Z",
+  "updatedAt": "2025-11-19T10:04:22.877Z",
+  "aiCourses": [
+   "API Authentication Methods",
+   "Input Validation and Sanitization",
+   "Rate Limiting Implementation",
+   "Secure API Communication",
+   "API Security Testing",
+   "Authorization Patterns",
+   "Handling Sensitive Data",
+   "API Logging for Security",
+   "CORS and Security Headers",
+   "API Vulnerability Prevention"
+  ]
+ },
+ "backend-performance-best-practices": {
+  "_id": "69179c907c7d1fa20e76539a",
+  "order": 4784128,
+  "title": {
+   "card": "Backend Performance",
+   "page": "Backend Performance",
+   "_id": "6917a8437c7d1fa20e765583"
+  },
+  "description": "Detailed list of best practices to improve your backend performance",
+  "slug": "backend-performance-best-practices",
+  "status": "published",
+  "nodes": [
+   {
+    "id": "xmsWB9YxKXV8ofn6bfrJP",
+    "type": "horizontal",
+    "position": {
+     "x": -224.18071191368801,
+     "y": 1405.8949122170754
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65,
+      "strokeDasharray": "0",
+      "strokeLinecap": "round"
+     },
+     "oldId": "iM-jONtIhwYCTYiam241l"
+    },
+    "zIndex": 999,
+    "width": 567,
+    "height": 20,
+    "measured": {
+     "width": 567,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "iM-jONtIhwYCTYiam241l",
+    "type": "horizontal",
+    "position": {
+     "x": -223.50281520804924,
+     "y": 1173.0828512267171
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65,
+      "strokeDasharray": "0",
+      "strokeLinecap": "round"
+     },
+     "oldId": "PQ8RM8Pze7-X2TN0MhtGn"
+    },
+    "zIndex": 999,
+    "width": 567,
+    "height": 20,
+    "measured": {
+     "width": 567,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "PQ8RM8Pze7-X2TN0MhtGn",
+    "type": "horizontal",
+    "position": {
+     "x": -711.180711913688,
+     "y": 1310.0688181627647
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65,
+      "strokeDasharray": "0",
+      "strokeLinecap": "round"
+     },
+     "oldId": "bvOhhYhhBcuV5jPUerWyw"
+    },
+    "zIndex": 999,
+    "width": 487,
+    "height": 20,
+    "measured": {
+     "width": 487,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "bvOhhYhhBcuV5jPUerWyw",
+    "type": "horizontal",
+    "position": {
+     "x": -711.180711913688,
+     "y": 1041.0935430849663
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65,
+      "strokeDasharray": "0",
+      "strokeLinecap": "round"
+     },
+     "oldId": "HQkLY-1JTJ2dZM7hvHMOS"
+    },
+    "zIndex": 999,
+    "width": 487,
+    "height": 20,
+    "measured": {
+     "width": 487,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "HQkLY-1JTJ2dZM7hvHMOS",
+    "type": "horizontal",
+    "position": {
+     "x": -223.50281520804924,
+     "y": 688.1262869008547
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65,
+      "strokeDasharray": "0",
+      "strokeLinecap": "round"
+     },
+     "oldId": "N4lBfWYA-867xtgCOpk8S"
+    },
+    "zIndex": 999,
+    "width": 567,
+    "height": 20,
+    "measured": {
+     "width": 567,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "N4lBfWYA-867xtgCOpk8S",
+    "type": "horizontal",
+    "position": {
+     "x": -224.18071191368801,
+     "y": 524.1409882059475
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65,
+      "strokeDasharray": "0",
+      "strokeLinecap": "round"
+     }
+    },
+    "zIndex": 999,
+    "width": 568,
+    "height": 20,
+    "measured": {
+     "width": 568,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": true,
+    "focusable": true
+   },
+   {
+    "id": "-dTpY5cMk9AtOPKGSsATO",
+    "type": "horizontal",
+    "position": {
+     "x": -710.6381872719935,
+     "y": 336.74364484559584
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "uqWc_Xclp-B0LXJbHNVka"
+    },
+    "zIndex": 999,
+    "width": 1059,
+    "height": 20,
+    "measured": {
+     "width": 1059,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "uqWc_Xclp-B0LXJbHNVka",
+    "type": "horizontal",
+    "position": {
+     "x": -710.6381872719935,
+     "y": 89.93292033751877
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 1059,
+    "height": 20,
+    "measured": {
+     "width": 1059,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "fq0wBtmVFHqwahp2SxQ5b",
+    "type": "linksgroup",
+    "position": {
+     "x": -710.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "",
+     "links": [
+      {
+       "id": "xKZE1zJjB9IWlR3FharWg",
+       "label": "Backend Roadmap",
+       "href": "",
+       "url": "https://roadmap.sh/backend"
+      },
+      {
+       "id": "pPRN4ocHcPw5_-wStKLIT",
+       "label": "System Design Roadmap",
+       "url": "https://roadmap.sh/system-design"
+      },
+      {
+       "id": "M_PsQN1QWwgfmehsfsRD9",
+       "label": "DevOps Roadmap",
+       "url": "https://roadmap.sh/devops"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 260,
+     "height": 124
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "hJTqFZ1Ot21tzcUzmnOxo",
+    "type": "title",
+    "position": {
+     "x": -385.6381872719935,
+     "y": -52.59925177765109
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Backend Performance",
+     "style": {
+      "fontSize": 28,
+      "justifyContent": "flex-start",
+      "textAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 322,
+     "height": 68
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "eHTAipqvkeuViUWq6jByT",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 71,
+    "measured": {
+     "width": 20,
+     "height": 71
+    },
+    "dragging": false,
+    "resizing": true,
+    "focusable": true
+   },
+   {
+    "id": "yHmHXymPNWwu8p1vvqD3o",
+    "type": "paragraph",
+    "position": {
+     "x": -11.502815208049242,
+     "y": -143.15106699547107
+    },
+    "selected": false,
+    "data": {
+     "label": "Find the detailed version of this roadmap along with other similar roadmaps",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "left",
+      "borderColor": "#ffffff",
+      "backgroundColor": "#FFFFFf"
+     }
+    },
+    "zIndex": 999,
+    "width": 355,
+    "height": 143,
+    "positionAbsolute": {
+     "x": -14.502815208049242,
+     "y": -270.15106699547107
+    },
+    "dragging": false,
+    "selectable": true,
+    "focusable": true,
+    "style": {
+     "width": 355,
+     "height": 143
+    },
+    "resizing": false,
+    "measured": {
+     "width": 355,
+     "height": 143
+    }
+   },
+   {
+    "id": "2zqZkyVgigifcRS1H7F_b",
+    "type": "button",
+    "position": {
+     "x": 1.7005592047509026,
+     "y": -61.16550357772579
+    },
+    "selected": false,
+    "data": {
+     "label": "roadmap.sh",
+     "href": "https://roadmap.sh",
+     "color": "#000000",
+     "backgroundColor": "#e3e3e3",
+     "style": {
+      "fontSize": 17
+     }
+    },
+    "zIndex": 999,
+    "width": 330,
+    "height": 49,
+    "dragging": false,
+    "style": {
+     "width": 330,
+     "height": 49
+    },
+    "resizing": false,
+    "positionAbsolute": {
+     "x": -1.2994407952490974,
+     "y": -188.1655035777258
+    },
+    "selectable": true,
+    "focusable": true,
+    "measured": {
+     "width": 330,
+     "height": 49
+    }
+   },
+   {
+    "id": "ZgXLJ6JC806le9Z0x6l8R",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": 22.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 1584,
+    "measured": {
+     "width": 20,
+     "height": 1584
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "width": 569,
+    "height": 115,
+    "id": "0vLaVNJaJSHZ_bHli6Qzs",
+    "type": "paragraph",
+    "position": {
+     "x": -508.1652303063154,
+     "y": 1600.722404840582
+    },
+    "selected": false,
+    "data": {
+     "label": "Continue Learning with following relevant tracks",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "center",
+      "borderColor": "#000000",
+      "backgroundColor": "WHITe"
+     },
+     "oldId": "m9eO0jLGuR_9w2JJbe_g2"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -264.6944045771742,
+     "y": 2625.163242675726
+    },
+    "dragging": false,
+    "style": {
+     "width": 410,
+     "height": 119
+    },
+    "resizing": false,
+    "focusable": true,
+    "measured": {
+     "width": 569,
+     "height": 115
+    },
+    "selectable": true
+   },
+   {
+    "width": 21,
+    "height": 85,
+    "id": "RLtk1C3gofHnLJ17x3o5b",
+    "type": "vertical",
+    "position": {
+     "x": -233.46471968647995,
+     "y": 1721.3166568159672
+    },
+    "selected": false,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     },
+     "oldId": "ExXFPDHXtcOMcvZttzxvD"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -71.75829520557221,
+     "y": 2748.163242675726
+    },
+    "dragging": false,
+    "focusable": true,
+    "style": {
+     "width": 21,
+     "height": 85
+    },
+    "resizing": false,
+    "measured": {
+     "width": 21,
+     "height": 85
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "slf6jmim4p9ti6ZRHOZe_",
+    "type": "button",
+    "position": {
+     "x": -493.180711913688,
+     "y": 1654.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "Backend Roadmap",
+     "href": "https://roadmap.sh/backend",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "Df3nTlTvSQkMGzpufRo9q",
+    "type": "button",
+    "position": {
+     "x": -221.18071191368801,
+     "y": 1654.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "DevOps Roadmap",
+     "href": "https://roadmap.sh/devops",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "id": "im1nMFkPRX-1kmsIpe40L",
+    "type": "checklist",
+    "position": {
+     "x": -732.6381872719935,
+     "y": 56.66264342678036
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Caching",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "v6NU0oVHDXAHmMsyuarQe",
+       "label": "Utilize caching mechanisms (HTTP, Server/Client, CDN)"
+      },
+      {
+       "id": "esHYpt1jW2UksqGi3MmyU",
+       "label": "Use cache-aside, write-through, or read-through caching patterns based on your application requirements"
+      },
+      {
+       "id": "tTZjy_KznzXUqCJNBKJYh",
+       "label": "Use proper cache-invalidation strategies to ensure data consistency and prevent stale content"
+      }
+     ],
+     "oldId": "T1utpBUbbzsaIliJn5OYg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 501,
+     "height": 234
+    },
+    "dragging": false,
+    "width": 501,
+    "height": 234,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "5B1NCOBg170dU9q3it7hB",
+    "type": "checklist",
+    "position": {
+     "x": -734.6381872719935,
+     "y": 306.40074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Databases",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "o_yM-il5MO7n_k9j-mKWx",
+       "label": "Use connection pooling to reduce connection overhead"
+      },
+      {
+       "id": "u5nkMzhx9wRSj3IQgU0AL",
+       "label": "Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion"
+      },
+      {
+       "id": "9TsTb9mwwd9rsMsYXzFr4",
+       "label": "Create efficient database indexes"
+      },
+      {
+       "id": "RtYqrZ4rsAoI_jJA35oOx",
+       "label": "Keep an eye on and fine-tune ORM queries"
+      },
+      {
+       "id": "93-4NKYCb3yr_xPRP_1zC",
+       "label": "Utilize lazy loading, eager loading, and batch processing to optimize data retrieval"
+      },
+      {
+       "id": "-O_XHp98vnGG2wx6l2C2_",
+       "label": "Implement efficient pagination for large datasets"
+      },
+      {
+       "id": "i0rK8QiLTR6p9qS69SvPt",
+       "label": "Avoid SELECT * queries and fetch only required columns"
+      },
+      {
+       "id": "tmAJ28B9bUO9E8nRqxDZ_",
+       "label": "Consider denormalizing schema for read-heavy workloads and reducing JOIN operations"
+      },
+      {
+       "id": "IU_YDe8sYyMdqbAdFapEz",
+       "label": "Optimize JOIN operations and avoid unnecessary joins"
+      },
+      {
+       "id": "7BoKMZiArN9lIYpDCZBu_",
+       "label": "Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries"
+      },
+      {
+       "id": "DMxySmdTq9TJalEIqMZf1",
+       "label": "Enable slow-query logging and monitor it"
+      },
+      {
+       "id": "5yWiMxl7cq-K1W-hdL2_K",
+       "label": "Set up database replication for redundancy and improved read performance"
+      },
+      {
+       "id": "kBIgN3xFiynb3nQ0PnS9N",
+       "label": "Use DB sharding for data distribution if required"
+      },
+      {
+       "id": "uSQyKsu-Vj5Ycdq4k-Nna",
+       "label": "Use profiling tools offered by your database"
+      }
+     ],
+     "oldId": "wJrT9PHgVurLUjgFUrZDg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 503,
+     "height": 702
+    },
+    "dragging": false,
+    "width": 503,
+    "height": 702,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "yqA9FsmYMmkb5qSyDasv-",
+    "type": "checklist",
+    "position": {
+     "x": -734.6381872719935,
+     "y": 1012.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Security",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "hN6qL8GY7ShptLoc0xi0p",
+       "label": "Keep your dependencies up to date"
+      },
+      {
+       "id": "QAHiyjLYP_DD3GtlZ7zfX",
+       "label": "Implement proper authentication and authorization to prevent unauthorized access"
+      },
+      {
+       "id": "VoPDfoxc5qgbVzG81tC64",
+       "label": "Implement request throttling and rate limiting"
+      },
+      {
+       "id": "cdJ0cHIWcVzvG-hxdBFTH",
+       "label": "Regularly audit and update security measures"
+      }
+     ],
+     "oldId": "wJrT9PHgVurLUjgFUrZDg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 501,
+     "height": 261
+    },
+    "dragging": false,
+    "width": 501,
+    "height": 261,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "wJrT9PHgVurLUjgFUrZDg",
+    "type": "checklist",
+    "position": {
+     "x": -734.6381872719935,
+     "y": 1277.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Network",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "Y3FWqBSKTcOKpD3bMrM1d",
+       "label": "Minimize network latency by hosting your backend close to your users"
+      },
+      {
+       "id": "HvgCoSpAO9Jqc4c9CSz-r",
+       "label": "Utilize HTTP keep-alive to reduce connection overhead"
+      },
+      {
+       "id": "SZnEr0xNgGj6Kg4yHUW01",
+       "label": "Use CDNs for static and frequently accessed assets"
+      },
+      {
+       "id": "bUVBdgXDSwFdtYOZ8VCpR",
+       "label": "Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 501,
+     "height": 338
+    },
+    "dragging": false,
+    "width": 501,
+    "height": 338,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "QTgJLewn79WOuEqR0Jk1-",
+    "type": "checklist",
+    "position": {
+     "x": -201.349271930253,
+     "y": 56.66264342678036
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Optimize API Response",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "8k1bqLu-aJXfYfEXK1-Ef",
+       "label": "Enforce reasonable payload size limits"
+      },
+      {
+       "id": "uhEobuJbm1Y0XIwjQyxqz",
+       "label": "Enable compression for responses"
+      },
+      {
+       "id": "V14-uK8RBOcPYfQPENRZz",
+       "label": "Implement efficient pagination for large datasets"
+      },
+      {
+       "id": "I1NlQf6FpwLfZoMgwrhSn",
+       "label": "Minimise unnecessary processing or expensive computation on the server."
+      }
+     ],
+     "oldId": "T1utpBUbbzsaIliJn5OYg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 535,
+     "height": 250
+    },
+    "dragging": false,
+    "width": 535,
+    "height": 250,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "bbctWQmEVPSeZ_WJ9dy5r",
+    "type": "checklist",
+    "position": {
+     "x": -201.349271930253,
+     "y": 306.40074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Asynchronism",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "jS9z85EPYBk9acZcibw03",
+       "label": "Offload heavy tasks to background jobs or queues"
+      },
+      {
+       "id": "unpUVm6N-YofbGg577MIy",
+       "label": "Utilize message brokers for asynchrnous communication between services."
+      }
+     ],
+     "oldId": "T1utpBUbbzsaIliJn5OYg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 535,
+     "height": 180
+    },
+    "dragging": false,
+    "width": 535,
+    "height": 180,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "bUEhIxYBXd0PStE0K6Aui",
+    "type": "checklist",
+    "position": {
+     "x": -201.349271930253,
+     "y": 494.6626434267804
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Load Balancing & Scaling",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "vQNWF8NFAvpj4qzmnbC2i",
+       "label": "Use Horizontal or Vertical scaling whatever appropriate"
+      },
+      {
+       "id": "TBzuwA6bHubh0cTdP9RYS",
+       "label": "Use load balancing to distribute traffic across servers"
+      }
+     ],
+     "oldId": "T1utpBUbbzsaIliJn5OYg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 535,
+     "height": 158
+    },
+    "dragging": false,
+    "width": 535,
+    "height": 158,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "vdVRO0pJRDdwh4kiRRxC-",
+    "type": "checklist",
+    "position": {
+     "x": -201.349271930253,
+     "y": 656.6626434267804
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Code Optimization",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "Tui1_AzUeZiLCD4cCHO8L",
+       "label": "Implement streaming of large requests/responses"
+      },
+      {
+       "id": "YBTvZiA3mDF7Xcq-M5xp6",
+       "label": "Profile your code to identify performance bottlenecks"
+      },
+      {
+       "id": "L-_M_pfpjNqChlawdQyFw",
+       "label": "Optimize algorithms and data structures used"
+      },
+      {
+       "id": "uGB4sxzblsgc-uP6pvoW0",
+       "label": "Identify and optimize critical paths or frequently accessed endpoints for overall system health."
+      },
+      {
+       "id": "74GQ3bCwJzxOzMjgcpKMZ",
+       "label": "Consider using compiled languages like Go or Rust for performance-critical parts of your backend."
+      },
+      {
+       "id": "xUkd2puPLlrjz4IKVUDSS",
+       "label": "Look into different architectural styles (SOA, Micro services) and decompose services if required."
+      },
+      {
+       "id": "_ceo4yRUXi1RdrXpLXT_H",
+       "label": "Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues"
+      },
+      {
+       "id": "kvL7deLtqoqycqU10S0xV",
+       "label": "Batch similar requests together to minimize overhead and reduce the number of round trips."
+      }
+     ],
+     "oldId": "T1utpBUbbzsaIliJn5OYg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 535,
+     "height": 485
+    },
+    "dragging": false,
+    "width": 535,
+    "height": 485,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "f_PG0zOizhzjnf0LxwhRk",
+    "type": "checklist",
+    "position": {
+     "x": -201.349271930253,
+     "y": 1141.6626434267805
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Monitoring and Logging",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "l77liqzk0p-HQ6Q8O051j",
+       "label": "Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues"
+      },
+      {
+       "id": "ijhZfnwa8dP-XI7Tz-AF7",
+       "label": "Use tools like Prometheus, Grafana, ELK stack."
+      },
+      {
+       "id": "PT-WM1d2TpTvjxe97R0uA",
+       "label": "Use asynchronous logging mechanisms to minimise the logging overhead."
+      }
+     ],
+     "oldId": "T1utpBUbbzsaIliJn5OYg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 535,
+     "height": 252
+    },
+    "dragging": false,
+    "width": 535,
+    "height": 252,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "T1utpBUbbzsaIliJn5OYg",
+    "type": "checklist",
+    "position": {
+     "x": -201.349271930253,
+     "y": 1373.6626434267805
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Performance Testing",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "PscZM6j7pTT4a1ruJ-zrw",
+       "label": "Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time"
+      }
+     ],
+     "oldId": "wJrT9PHgVurLUjgFUrZDg"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 535,
+     "height": 183
+    },
+    "dragging": false,
+    "width": 535,
+    "height": 183,
+    "resizing": false,
+    "focusable": true
+   }
+  ],
+  "edges": [],
+  "draft": null,
+  "seo": {
+   "title": "Backend Performance Best Practices",
+   "description": "Detailed list of best practices to improve the backend performance of your website. Each best practice carries further details and how to implement that best practice.",
+   "keywords": [],
+   "_id": "6917a8437c7d1fa20e765584"
+  },
+  "type": "best-practice",
+  "dimensions": {
+   "height": 1949,
+   "width": 1083
+  },
+  "relatedRoadmaps": [
+   "backend",
+   "api-design",
+   "system-design"
+  ],
+  "openGraph": {
+   "image": "",
+   "_id": "6917a8437c7d1fa20e765585"
+  },
+  "courses": [],
+  "questions": [],
+  "createdAt": "2024-11-14T21:18:08.345Z",
+  "updatedAt": "2025-11-14T22:08:05.149Z",
+  "aiCourses": [
+   "Database Query Optimization",
+   "Caching Strategies",
+   "Connection Pooling",
+   "Async Processing Patterns",
+   "Profiling and Bottleneck Detection",
+   "Memory Management",
+   "N+1 Query Problem Solutions",
+   "Load Testing Fundamentals",
+   "Resource Optimization",
+   "Performance Monitoring Setup"
+  ]
+ },
+ "frontend-performance-best-practices": {
+  "_id": "6917a59e7c7d1fa20e76546d",
+  "order": 4849664,
+  "title": {
+   "card": "Frontend Performance",
+   "page": "Frontend Performance",
+   "_id": "6918294c7c7d1fa20e76569e"
+  },
+  "description": "Detailed list of best practices to improve your frontend performance",
+  "slug": "frontend-performance-best-practices",
+  "status": "published",
+  "nodes": [
+   {
+    "id": "IbJ1bVwwhwSLG-ogFZqi2",
+    "type": "horizontal",
+    "position": {
+     "x": -711.180711913688,
+     "y": 90.90074822234897
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "P3vHS-pxZqNbogTEkjuSK"
+    },
+    "zIndex": 999,
+    "width": 1059,
+    "height": 20,
+    "measured": {
+     "width": 1059,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "z-2win8hIlb3BAdONC4rg",
+    "type": "horizontal",
+    "position": {
+     "x": -711.180711913688,
+     "y": 799.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "IbJ1bVwwhwSLG-ogFZqi2"
+    },
+    "zIndex": 999,
+    "width": 486,
+    "height": 20,
+    "measured": {
+     "width": 486,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "P3vHS-pxZqNbogTEkjuSK",
+    "type": "horizontal",
+    "position": {
+     "x": -223.18071191368801,
+     "y": 614.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 571,
+    "height": 20,
+    "measured": {
+     "width": 571,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "fq0wBtmVFHqwahp2SxQ5b",
+    "type": "linksgroup",
+    "position": {
+     "x": -710.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "",
+     "links": [
+      {
+       "id": "xKZE1zJjB9IWlR3FharWg",
+       "label": "Frontend Roadmap",
+       "href": "",
+       "url": "https://roadmap.sh/frontend"
+      },
+      {
+       "id": "pPRN4ocHcPw5_-wStKLIT",
+       "label": "JavaScript Roadmap",
+       "url": "https://roadmap.sh/javascript"
+      },
+      {
+       "id": "5vC1uZIZnRVqjDFbC3gvb",
+       "label": "React Roadmap",
+       "url": "https://roadmap.sh/react"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 260,
+     "height": 124
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "hJTqFZ1Ot21tzcUzmnOxo",
+    "type": "title",
+    "position": {
+     "x": -387.1381872719935,
+     "y": -45.09925177765109
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Frontend Performance",
+     "style": {
+      "fontSize": 28,
+      "justifyContent": "flex-start",
+      "textAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 325,
+     "height": 68
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "eHTAipqvkeuViUWq6jByT",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 71,
+    "measured": {
+     "width": 20,
+     "height": 71
+    },
+    "dragging": false,
+    "resizing": true,
+    "focusable": true
+   },
+   {
+    "id": "yHmHXymPNWwu8p1vvqD3o",
+    "type": "paragraph",
+    "position": {
+     "x": -11.502815208049242,
+     "y": -143.15106699547107
+    },
+    "selected": false,
+    "data": {
+     "label": "Find the detailed version of this roadmap along with other similar roadmaps",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "left",
+      "borderColor": "#ffffff",
+      "backgroundColor": "#FFFFFf"
+     }
+    },
+    "zIndex": 999,
+    "width": 355,
+    "height": 143,
+    "positionAbsolute": {
+     "x": -14.502815208049242,
+     "y": -270.15106699547107
+    },
+    "dragging": false,
+    "selectable": true,
+    "focusable": true,
+    "style": {
+     "width": 355,
+     "height": 143
+    },
+    "resizing": false,
+    "measured": {
+     "width": 355,
+     "height": 143
+    }
+   },
+   {
+    "id": "2zqZkyVgigifcRS1H7F_b",
+    "type": "button",
+    "position": {
+     "x": 1.7005592047509026,
+     "y": -61.16550357772579
+    },
+    "selected": false,
+    "data": {
+     "label": "roadmap.sh",
+     "href": "https://roadmap.sh",
+     "color": "#000000",
+     "backgroundColor": "#e3e3e3",
+     "style": {
+      "fontSize": 17
+     }
+    },
+    "zIndex": 999,
+    "width": 330,
+    "height": 49,
+    "dragging": false,
+    "style": {
+     "width": 330,
+     "height": 49
+    },
+    "resizing": false,
+    "positionAbsolute": {
+     "x": -1.2994407952490974,
+     "y": -188.1655035777258
+    },
+    "selectable": true,
+    "focusable": true,
+    "measured": {
+     "width": 330,
+     "height": 49
+    }
+   },
+   {
+    "id": "ZgXLJ6JC806le9Z0x6l8R",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": 22.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 1098,
+    "measured": {
+     "width": 20,
+     "height": 1098
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "width": 569,
+    "height": 115,
+    "id": "0vLaVNJaJSHZ_bHli6Qzs",
+    "type": "paragraph",
+    "position": {
+     "x": -282.1652303063154,
+     "y": 1111.722404840582
+    },
+    "selected": false,
+    "data": {
+     "label": "Continue Learning with following relevant tracks",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "center",
+      "borderColor": "#000000",
+      "backgroundColor": "WHITe"
+     },
+     "oldId": "m9eO0jLGuR_9w2JJbe_g2"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -264.6944045771742,
+     "y": 2625.163242675726
+    },
+    "dragging": false,
+    "style": {
+     "width": 410,
+     "height": 119
+    },
+    "resizing": false,
+    "focusable": true,
+    "measured": {
+     "width": 569,
+     "height": 115
+    },
+    "selectable": true
+   },
+   {
+    "width": 20,
+    "height": 53,
+    "id": "RLtk1C3gofHnLJ17x3o5b",
+    "type": "vertical",
+    "position": {
+     "x": -234.6381872719935,
+     "y": 1226.722404840582
+    },
+    "selected": false,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     },
+     "oldId": "ExXFPDHXtcOMcvZttzxvD"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -71.75829520557221,
+     "y": 2748.163242675726
+    },
+    "dragging": false,
+    "focusable": true,
+    "style": {
+     "width": 21,
+     "height": 85
+    },
+    "resizing": false,
+    "measured": {
+     "width": 20,
+     "height": 53
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "slf6jmim4p9ti6ZRHOZe_",
+    "type": "button",
+    "position": {
+     "x": -267.180711913688,
+     "y": 1165.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "Frontend Roadmap",
+     "href": "https://roadmap.sh/frontend",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "Df3nTlTvSQkMGzpufRo9q",
+    "type": "button",
+    "position": {
+     "x": 4.819288086311985,
+     "y": 1165.8680622736915
+    },
+    "selected": false,
+    "data": {
+     "label": "Full Stack Roadmap",
+     "href": "https://roadmap.sh/full-stack",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "id": "dk5oqYDVXzqB0tdIkU2A5",
+    "type": "checklist",
+    "position": {
+     "x": -710.6381872719935,
+     "y": 60.400748222348966
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "High Priority",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "27xsPpV4u4yezcEmGK5Xs",
+       "label": "Keep your page weight < 1500 KB (ideally < 500 kb)"
+      },
+      {
+       "id": "2XVQD0JZvsCYZVKraD54Y",
+       "label": "Keep your page load time < 3 seconds"
+      },
+      {
+       "id": "OXTHp9g-wyUbstyTGiO4L",
+       "label": "GZIP / Brotli compression is enabled"
+      },
+      {
+       "id": "KBHBLlfJjK-DukX_ASaXx",
+       "label": "Minimize HTTP Requests"
+      },
+      {
+       "id": "FFNZnHpnoYmr5VAxqaOyG",
+       "label": "Compress your images / keep the image count low"
+      },
+      {
+       "id": "zyjXRhKgI622BycKrze9N",
+       "label": "Set HTTP cache headers properly"
+      },
+      {
+       "id": "4xn27HOUWZl6qYrDvFB7h",
+       "label": "Keep the Time To First Byte < 1.3 seconds"
+      },
+      {
+       "id": "oAj3ozjnRvX1Z9OLwG4Qj",
+       "label": "Non Blocking JavaScript: Use async / defer"
+      },
+      {
+       "id": "tt4_fSVARFtL8A_f-yqw6",
+       "label": "Minify your JavaScript"
+      },
+      {
+       "id": "o7qz9TOpIENBWLo-hPaPn",
+       "label": "Minified CSS - Remove comments, whitespaces etc"
+      },
+      {
+       "id": "4il2KA0BOVH5fNuGdVU5V",
+       "label": "Inline the Critical CSS (above the fold CSS)"
+      },
+      {
+       "id": "nSq8qRH_fOWu2F5zXseZR",
+       "label": "CSS files are non-blocking"
+      },
+      {
+       "id": "hBke-ewWxXKTO16s3kwm1",
+       "label": "Use HTTPs on your website"
+      },
+      {
+       "id": "xk6RvctZbyMg8NUKLXvwj",
+       "label": "Choose your image format appropriately"
+      },
+      {
+       "id": "W5aW-t4WKiT2dMF6L9jqz",
+       "label": "Avoid requesting unreachable files (404)"
+      },
+      {
+       "id": "iSVL1c0WHtqVmoOeC7Wao",
+       "label": "Serve files from the same protocol"
+      },
+      {
+       "id": "oRlzwfGRj2Ey1ee1mgn7R",
+       "label": "Minimize number of iframes"
+      },
+      {
+       "id": "v0uy2c-ESk0MvGdEbfD1K",
+       "label": "Avoid the embedded / inline CSS"
+      },
+      {
+       "id": "x7TLvySdfd4KxSsfuADcY",
+       "label": "Analyse stylesheets complexity"
+      }
+     ],
+     "oldId": "-2h7Ffhvo4eivBq03U7Uf"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 453,
+     "height": 709
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "cTDSB0w4XaZGWxPBC69RB",
+    "type": "checklist",
+    "position": {
+     "x": -185.50281520804924,
+     "y": 60.400748222348966
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Medium Priority",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "YIV1H4LteziFGxiN6fAfK",
+       "label": "Minified HTML - Remove comments and whitespaces"
+      },
+      {
+       "id": "1g1AWj7aDQPqsRgrm4dRy",
+       "label": "Use Content Delivery Network"
+      },
+      {
+       "id": "V3RKW8b3RUzhPqprv-ErO",
+       "label": "Prefer using vector image rather than bitmap images"
+      },
+      {
+       "id": "nXvX3fKcqj32mDObwgR4W",
+       "label": "Set width and height attributes on images (aspect ratio)"
+      },
+      {
+       "id": "y-c2gBZykGJEuBNlYWpfN",
+       "label": "Avoid using Base64 images"
+      },
+      {
+       "id": "iESIaLdFIJIXarhDri4ye",
+       "label": "Offscreen images are loaded lazily"
+      },
+      {
+       "id": "IgmkgCEXi7NcUDWL-9YSu",
+       "label": "Ensure to serve images that are close to your display size"
+      },
+      {
+       "id": "4HDX6E1dZAugmzt4-ZSfY",
+       "label": "Avoid multiple inline JavaScript snippets <script>"
+      },
+      {
+       "id": "ROsYlaUYcyvCCFpbmidtU",
+       "label": "Keep your dependencies up to date"
+      },
+      {
+       "id": "kStE4xOYrwEyeDtDS-CmF",
+       "label": "Check for performance problems in your JavaScript files"
+      },
+      {
+       "id": "FqSrYYAghxmd_2qAOUOjg",
+       "label": "Service Workers for caching / performing heavy tasks"
+      },
+      {
+       "id": "A9U9PkO0YP5nisoTDicr7",
+       "label": "Cookie size should be less than 4096 bytes"
+      },
+      {
+       "id": "hRfYLGUWsIZ5xgIqgTzur",
+       "label": "Keep the cookie count less than 20"
+      }
+     ],
+     "oldId": "7yikZoLe7nZlowgJrDKVK"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 499,
+     "height": 517
+    },
+    "dragging": false,
+    "width": 499,
+    "height": 517,
+    "focusable": true
+   },
+   {
+    "id": "7yikZoLe7nZlowgJrDKVK",
+    "type": "checklist",
+    "position": {
+     "x": -185.50281520804924,
+     "y": 583.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Low Priority",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "BsI7vBm2YM8p0ufVUpTHJ",
+       "label": "Pre-load URLs where possible"
+      },
+      {
+       "id": "G9pGBRtF8zJVus_sIhYnL",
+       "label": "Concatenate CSS into a single file"
+      },
+      {
+       "id": "8Zm5d5oQ-kJmaJm4uBXmj",
+       "label": "Remove unused CSS"
+      },
+      {
+       "id": "xfrHv_2dFWv9QnS16WgWW",
+       "label": "Use WOFF2 font format"
+      },
+      {
+       "id": "Thlg_4D-wyZG4-6gFKfto",
+       "label": "Use preconnect to load your fonts faster"
+      },
+      {
+       "id": "XfyjsGw1Zkj3lFrWV9pAt",
+       "label": "Keep the web font size under 300kb"
+      },
+      {
+       "id": "YCxhG3YO3ruhsIEsB7kHb",
+       "label": "Prevent Flash or Invisible Text"
+      },
+      {
+       "id": "1kLQvHYItsbI7HAmAYAzt",
+       "label": "Keep an eye on the size of dependencies"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 499,
+     "height": 355
+    },
+    "dragging": false,
+    "width": 499,
+    "height": 355,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "BiexUh7V3auud68HHVeVs",
+    "type": "paragraph",
+    "position": {
+     "x": -585.180711913688,
+     "y": 783.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Performance Tools",
+     "style": {
+      "fontSize": 17,
+      "borderColor": "#000000",
+      "backgroundColor": "#feff00",
+      "color": "#000000",
+      "textAlign": "center",
+      "justifyContent": "center",
+      "padding": 16
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 234,
+     "height": 53
+    },
+    "dragging": false,
+    "width": 234,
+    "height": 53,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "XuMyPUGcVuQVnvsCwN2ma",
+    "type": "button",
+    "position": {
+     "x": -585.180711913688,
+     "y": 872.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Page Speed Insights",
+     "style": {
+      "fontSize": 17
+     },
+     "href": "https://pagespeed.web.dev/",
+     "color": "#ffffff",
+     "backgroundColor": "#4036d6",
+     "oldId": "dgujHqzZZRppxNMhNKOjs"
+    },
+    "zIndex": 999,
+    "width": 234,
+    "height": 49,
+    "measured": {
+     "width": 234,
+     "height": 49
+    },
+    "resizing": false,
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "N43mseTUE383_uanBupz-",
+    "type": "button",
+    "position": {
+     "x": -585.180711913688,
+     "y": 925.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Lighthouse",
+     "style": {
+      "fontSize": 17
+     },
+     "href": "https://developer.chrome.com/docs/lighthouse/overview/",
+     "color": "#ffffff",
+     "backgroundColor": "#4036D6",
+     "oldId": "dgujHqzZZRppxNMhNKOjs"
+    },
+    "zIndex": 999,
+    "width": 234,
+    "height": 49,
+    "measured": {
+     "width": 234,
+     "height": 49
+    },
+    "resizing": false,
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "pcxWsZmn5okylZRR1yIyo",
+    "type": "button",
+    "position": {
+     "x": -585.180711913688,
+     "y": 978.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "WebPageTest",
+     "style": {
+      "fontSize": 17
+     },
+     "href": "https://www.webpagetest.org/",
+     "color": "#ffffff",
+     "backgroundColor": "#4036D6",
+     "oldId": "dgujHqzZZRppxNMhNKOjs"
+    },
+    "zIndex": 999,
+    "width": 234,
+    "height": 49,
+    "measured": {
+     "width": 234,
+     "height": 49
+    },
+    "resizing": false,
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "40fTcMTkoTyCviOicCnGc",
+    "type": "button",
+    "position": {
+     "x": -585.180711913688,
+     "y": 1031.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Chrome DevTools",
+     "style": {
+      "fontSize": 17
+     },
+     "href": "https://developer.chrome.com/docs/devtools/",
+     "color": "#ffffff",
+     "backgroundColor": "#4036D6",
+     "oldId": "dgujHqzZZRppxNMhNKOjs"
+    },
+    "zIndex": 999,
+    "width": 234,
+    "height": 49,
+    "measured": {
+     "width": 234,
+     "height": 49
+    },
+    "resizing": false,
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "6PQ7nz95Q_iR7LRHoZdrr",
+    "type": "button",
+    "position": {
+     "x": -585.180711913688,
+     "y": 1084.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Bundlephobia",
+     "style": {
+      "fontSize": 17
+     },
+     "href": "https://bundlephobia.com/",
+     "color": "#ffffff",
+     "backgroundColor": "#4036D6",
+     "oldId": "dgujHqzZZRppxNMhNKOjs"
+    },
+    "zIndex": 999,
+    "width": 234,
+    "height": 49,
+    "measured": {
+     "width": 234,
+     "height": 49
+    },
+    "resizing": false,
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "dgujHqzZZRppxNMhNKOjs",
+    "type": "button",
+    "position": {
+     "x": -585.180711913688,
+     "y": 1137.400748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Squoosh.app",
+     "style": {
+      "fontSize": 17
+     },
+     "href": "https://squoosh.app/",
+     "color": "#ffffff",
+     "backgroundColor": "#4036D6"
+    },
+    "zIndex": 999,
+    "width": 234,
+    "height": 49,
+    "measured": {
+     "width": 234,
+     "height": 49
+    },
+    "resizing": false,
+    "dragging": false,
+    "focusable": true
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "strokeDasharray": "0.8 8",
+     "strokeLinecap": "round",
+     "strokeWidth": 3.5,
+     "stroke": "#2b78e4"
+    },
+    "source": "BiexUh7V3auud68HHVeVs",
+    "sourceHandle": "x2",
+    "target": "XuMyPUGcVuQVnvsCwN2ma",
+    "targetHandle": "w1",
+    "data": {
+     "edgeStyle": "dashed"
+    },
+    "id": "xy-edge__BiexUh7V3auud68HHVeVsx2-XuMyPUGcVuQVnvsCwN2maw1",
+    "selected": false,
+    "focusable": true,
+    "selectable": true
+   }
+  ],
+  "draft": null,
+  "seo": {
+   "title": "Frontend Performance Best Practices",
+   "description": "Detailed list of best practices to improve the frontend performance of your website. Each best practice carries further details and how to implement that best practice.",
+   "keywords": [],
+   "_id": "6918294c7c7d1fa20e76569f"
+  },
+  "type": "best-practice",
+  "dimensions": {
+   "height": 1423,
+   "width": 1059
+  },
+  "relatedRoadmaps": [
+   "frontend",
+   "javascript",
+   "react",
+   "vue",
+   "angular"
+  ],
+  "openGraph": {
+   "image": "",
+   "_id": "6918294c7c7d1fa20e7656a0"
+  },
+  "courses": [],
+  "questions": [],
+  "createdAt": "2024-11-14T21:56:46.553Z",
+  "updatedAt": "2025-11-15T07:18:38.172Z",
+  "aiCourses": [
+   "Minimizing Bundle Size",
+   "Image Optimization Techniques",
+   "Critical Rendering Path",
+   "Lazy Loading Strategies",
+   "Browser Caching Techniques",
+   "JavaScript Performance Optimization",
+   "CSS Performance Best Practices",
+   "Core Web Vitals Optimization",
+   "Network Request Optimization",
+   "Performance Measurement Tools"
+  ]
+ },
+ "code-review-best-practices": {
+  "_id": "6917a8c57c7d1fa20e7655dd",
+  "order": 4915200,
+  "title": {
+   "card": "Code Review",
+   "page": "Code Review",
+   "_id": "691b05fd7c7d1fa20e765a35"
+  },
+  "description": "Detailed list of best practices for effective code reviews and quality",
+  "slug": "code-review-best-practices",
+  "status": "published",
+  "nodes": [
+   {
+    "id": "S4Ps7jt26QNFBjQg3aty9",
+    "type": "horizontal",
+    "position": {
+     "x": -687.111574279002,
+     "y": 2964.9007482223487
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "J6P751JcxtS-9VbTf3uYB"
+    },
+    "zIndex": 999,
+    "width": 995,
+    "height": 20,
+    "measured": {
+     "width": 995,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "QBROTXCZliU1YygpPLz5q",
+    "type": "horizontal",
+    "position": {
+     "x": -686.9030413578564,
+     "y": 2665.9007482223487
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "J6P751JcxtS-9VbTf3uYB"
+    },
+    "zIndex": 999,
+    "width": 1004,
+    "height": 20,
+    "measured": {
+     "width": 1004,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "rj_WkR9uLE2ogT73YNYa-",
+    "type": "horizontal",
+    "position": {
+     "x": -686.9030413578564,
+     "y": 2373.9007482223487
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "J6P751JcxtS-9VbTf3uYB"
+    },
+    "zIndex": 999,
+    "width": 1004,
+    "height": 20,
+    "measured": {
+     "width": 1004,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "1TkJtmxMawLWTyKRgM_vx",
+    "type": "horizontal",
+    "position": {
+     "x": -686.9030413578564,
+     "y": 1848.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "J6P751JcxtS-9VbTf3uYB"
+    },
+    "zIndex": 999,
+    "width": 1004,
+    "height": 20,
+    "measured": {
+     "width": 1004,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "ih2evcit01XqDkNm1eUsm",
+    "type": "horizontal",
+    "position": {
+     "x": -687.5656605901643,
+     "y": 1456.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "J6P751JcxtS-9VbTf3uYB"
+    },
+    "zIndex": 999,
+    "width": 1004,
+    "height": 20,
+    "measured": {
+     "width": 1004,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "w4B7ct07F1cLuXto4OdE8",
+    "type": "horizontal",
+    "position": {
+     "x": -687.111574279002,
+     "y": 1127.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 996,
+    "height": 20,
+    "measured": {
+     "width": 996,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "D9ERhhoagPo_juZWowwsh",
+    "type": "horizontal",
+    "position": {
+     "x": -687.111574279002,
+     "y": 725.4514772542188
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 995,
+    "height": 20,
+    "measured": {
+     "width": 995,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "IcNod81pn3BKf8Rjie9U0",
+    "type": "horizontal",
+    "position": {
+     "x": -687.5656605901643,
+     "y": 105.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 470,
+    "height": 20,
+    "measured": {
+     "width": 470,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "fq0wBtmVFHqwahp2SxQ5b",
+    "type": "linksgroup",
+    "position": {
+     "x": -710.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "",
+     "links": [
+      {
+       "id": "xKZE1zJjB9IWlR3FharWg",
+       "label": "Engineering Manager Roadmap",
+       "href": "",
+       "url": "https://roadmap.sh/engineering-manager"
+      },
+      {
+       "id": "pPRN4ocHcPw5_-wStKLIT",
+       "label": "System Design Roadmap",
+       "url": "https://roadmap.sh/system-design"
+      },
+      {
+       "id": "5vC1uZIZnRVqjDFbC3gvb",
+       "label": "Software Architect Roadmap",
+       "url": "https://roadmap.sh/software-architect"
+      },
+      {
+       "id": "PgLwGut_vfF_uosWMTezm",
+       "label": "Software Design and Architecture",
+       "url": "https://roadmap.sh/software-design-architecture"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 318,
+     "height": 156
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "hJTqFZ1Ot21tzcUzmnOxo",
+    "type": "title",
+    "position": {
+     "x": -320.6381872719935,
+     "y": -45.09925177765109
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Code Reviews",
+     "style": {
+      "fontSize": 28,
+      "justifyContent": "flex-start",
+      "textAlign": "center"
+     }
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 222,
+     "height": 68
+    },
+    "dragging": false,
+    "focusable": true
+   },
+   {
+    "id": "eHTAipqvkeuViUWq6jByT",
+    "type": "vertical",
+    "position": {
+     "x": -219.6381872719935,
+     "y": -128.5992517776511
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 71,
+    "measured": {
+     "width": 20,
+     "height": 71
+    },
+    "dragging": false,
+    "resizing": true,
+    "focusable": true
+   },
+   {
+    "id": "yHmHXymPNWwu8p1vvqD3o",
+    "type": "paragraph",
+    "position": {
+     "x": -11.502815208049242,
+     "y": -143.15106699547107
+    },
+    "selected": false,
+    "data": {
+     "label": "Find the detailed version of this roadmap along with other similar roadmaps",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "left",
+      "borderColor": "#ffffff",
+      "backgroundColor": "#FFFFFf"
+     }
+    },
+    "zIndex": 999,
+    "width": 355,
+    "height": 143,
+    "positionAbsolute": {
+     "x": -14.502815208049242,
+     "y": -270.15106699547107
+    },
+    "dragging": false,
+    "selectable": true,
+    "focusable": true,
+    "style": {
+     "width": 355,
+     "height": 143
+    },
+    "resizing": false,
+    "measured": {
+     "width": 355,
+     "height": 143
+    }
+   },
+   {
+    "id": "2zqZkyVgigifcRS1H7F_b",
+    "type": "button",
+    "position": {
+     "x": 1.7005592047509026,
+     "y": -61.16550357772579
+    },
+    "selected": false,
+    "data": {
+     "label": "roadmap.sh",
+     "href": "https://roadmap.sh",
+     "color": "#000000",
+     "backgroundColor": "#e3e3e3",
+     "style": {
+      "fontSize": 17
+     }
+    },
+    "zIndex": 999,
+    "width": 330,
+    "height": 49,
+    "dragging": false,
+    "style": {
+     "width": 330,
+     "height": 49
+    },
+    "resizing": false,
+    "positionAbsolute": {
+     "x": -1.2994407952490974,
+     "y": -188.1655035777258
+    },
+    "selectable": true,
+    "focusable": true,
+    "measured": {
+     "width": 330,
+     "height": 49
+    }
+   },
+   {
+    "id": "1uKWxMu6VRfF99p77Hyqe",
+    "type": "vertical",
+    "position": {
+     "x": -219.6381872719935,
+     "y": 22.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "ZgXLJ6JC806le9Z0x6l8R"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 98,
+    "measured": {
+     "width": 20,
+     "height": 98
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "width": 569,
+    "height": 115,
+    "id": "0vLaVNJaJSHZ_bHli6Qzs",
+    "type": "paragraph",
+    "position": {
+     "x": -435.9132228505957,
+     "y": 3194.089585220312
+    },
+    "selected": false,
+    "data": {
+     "label": "Continue Learning with following relevant tracks",
+     "style": {
+      "fontSize": 17,
+      "justifyContent": "flex-start",
+      "textAlign": "center",
+      "borderColor": "#000000",
+      "backgroundColor": "WHITe"
+     },
+     "oldId": "m9eO0jLGuR_9w2JJbe_g2"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -264.6944045771742,
+     "y": 2625.163242675726
+    },
+    "dragging": false,
+    "style": {
+     "width": 410,
+     "height": 119
+    },
+    "resizing": false,
+    "focusable": true,
+    "measured": {
+     "width": 569,
+     "height": 115
+    },
+    "selectable": true
+   },
+   {
+    "width": 20,
+    "height": 53,
+    "id": "RLtk1C3gofHnLJ17x3o5b",
+    "type": "vertical",
+    "position": {
+     "x": -161.41322285059564,
+     "y": 3309.089585220312
+    },
+    "selected": false,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "strokeDasharray": "0.8 8",
+      "strokeLinecap": "round",
+      "strokeWidth": 3.5,
+      "stroke": "#2B78E4"
+     },
+     "oldId": "ExXFPDHXtcOMcvZttzxvD"
+    },
+    "zIndex": 999,
+    "positionAbsolute": {
+     "x": -71.75829520557221,
+     "y": 2748.163242675726
+    },
+    "dragging": false,
+    "focusable": true,
+    "style": {
+     "width": 21,
+     "height": 85
+    },
+    "resizing": false,
+    "measured": {
+     "width": 20,
+     "height": 53
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "slf6jmim4p9ti6ZRHOZe_",
+    "type": "button",
+    "position": {
+     "x": -420.9287044579683,
+     "y": 3248.2352426534217
+    },
+    "selected": false,
+    "data": {
+     "label": "Software Design",
+     "href": "https://roadmap.sh/software-design",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "width": 263,
+    "height": 49,
+    "id": "Df3nTlTvSQkMGzpufRo9q",
+    "type": "button",
+    "position": {
+     "x": -148.92870445796828,
+     "y": 3248.2352426534217
+    },
+    "selected": false,
+    "data": {
+     "label": "Engineering Manager",
+     "href": "https://roadmap.sh/engineering-manager",
+     "color": "#FFFFFf",
+     "backgroundColor": "#4136D6",
+     "style": {
+      "fontSize": 17
+     },
+     "borderColor": "#4136D6",
+     "oldId": "-sFboM4eFUMVq1tlPl-fV"
+    },
+    "zIndex": 999,
+    "dragging": false,
+    "positionAbsolute": {
+     "x": 11.058722960661697,
+     "y": 2679.3089001088356
+    },
+    "style": {
+     "width": 120,
+     "height": 49
+    },
+    "focusable": true,
+    "resizing": false,
+    "measured": {
+     "width": 263,
+     "height": 49
+    },
+    "selectable": true
+   },
+   {
+    "id": "zIe8oVwRPkMiAelRCGnMX",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 77.70256106464302
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Team Wide Practices",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "T7MVfQ83t6BE9vmpzaUht",
+       "label": "Document and standardize the code review process."
+      },
+      {
+       "id": "ehE5l_WqbJLxsgWdEl0x4",
+       "label": "Ensure that the purpose of code reviews is clear to everyone."
+      },
+      {
+       "id": "rVSsMoYYzA-J1WR7Lg4rL",
+       "label": "Ensure that \"Definition of Done\" is documented and clear to everyone"
+      },
+      {
+       "id": "LS_8tF9jxSMV9_kINuzUD",
+       "label": "Encourage team members to participate in code reviews."
+      },
+      {
+       "id": "CZL7lE5eY6fWdJzoxGeFj",
+       "label": "Define a process for conflict resolution in code reviews."
+      },
+      {
+       "id": "AL9JjC7FBmTEL29IEh01n",
+       "label": "Have a definitive style guide for style preferences."
+      },
+      {
+       "id": "dGIXxZsVqmjOj1zTxSLJP",
+       "label": "Use automation to speed up the code reviews (linting, sniffing etc)"
+      },
+      {
+       "id": "jDlN3ur6BBPu-3ekxr60Z",
+       "label": "Set clear expectations for code review turnaround times."
+      },
+      {
+       "id": "c1jaEaau4bwUa9YJY5Dkt",
+       "label": "Provide adequate time for code reviews and ensure that it is a priority."
+      },
+      {
+       "id": "0qLP7W7xUjQQW_tfGCKvK",
+       "label": "Use code reviews as an opportunity for knowledge sharing and learning."
+      },
+      {
+       "id": "R4VvLERznwaGfobSzE7HH",
+       "label": "Encourage reviewing code in unknown-areas for cross-functional knowledge."
+      },
+      {
+       "id": "mVgyN-QcnzKf3NnOH0s9v",
+       "label": "Constantly monitor and improve code review process."
+      },
+      {
+       "id": "3tWwh57PzrchYxImA15jr",
+       "label": "Recognition and rewards for those with track record of quality feedback."
+      },
+      {
+       "id": "EiBsJq0itHNmEBUWIlN6n",
+       "label": "Encourage communication/collaboration; avoid treating code reviews as a one-way process."
+      },
+      {
+       "id": "AzuffOsYr4G0lC7TWCpxT",
+       "label": "Hold regular code review sessions to discuss broader trends or issues that arise during the review process."
+      },
+      {
+       "id": "UkTIpoE_E_D-hKUnVVusF",
+       "label": "Encourage authors to seek feedback during development before submitting a formal code review.Retry"
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 613
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 613,
+    "focusable": true
+   },
+   {
+    "id": "dR2FyZHi8vWnF-yeqLCSW",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 694.7025610646431
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Development (Author)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "0iZnwFroy9r4hFLRVO4xr",
+       "label": "Follow the coding standards and any other team guidelines."
+      },
+      {
+       "id": "rUj9Rg-OWzLhIz3TeB_8f",
+       "label": "Stay consistent with the overall project design and architecture."
+      },
+      {
+       "id": "SUTP4c43Pg2jFCiB_a-oC",
+       "label": "Write a failing test if the change is for a bug fix."
+      },
+      {
+       "id": "Xr0gIYZjvRrsYe988ZICH",
+       "label": "Break down complex tasks into smaller easily manageable PRs."
+      },
+      {
+       "id": "7CbtJ8k96rgFgVyLZc3KJ",
+       "label": "Consider the impact of the change on other parts of the system."
+      },
+      {
+       "id": "1_A2vQO4vYrX6r4hhdgpp",
+       "label": "Take notes on any questions or concerns about the change to discuss them during the review."
+      },
+      {
+       "id": "KUSuhknTQleWBdo5IX532",
+       "label": "Write the automated tests."
+      },
+      {
+       "id": "PlW1xJD3QlTZvne6D8YDE",
+       "label": "Write the documentation for the feature or changes if required."
+      },
+      {
+       "id": "R_GA5FmJQENr36LH08mSm",
+       "label": "Update any documentation that may have made obsolete through the changes."
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 399
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 399,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "IDizJtnubM_XEF4BEdr9Z",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 1097.702561064643
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Post Development (Author)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "fjdsrCF8MmSvv5D53yKRC",
+       "label": "Review your code before submitting for review."
+      },
+      {
+       "id": "aiMf2dPA8muhDS6l0lrQo",
+       "label": "Ensure that the changes are complete and ready for review, including all necessary tests and documentation."
+      },
+      {
+       "id": "m76WiT-GpbZzFb9jXQabt",
+       "label": "Verify that the code change has been properly tested in a development environment."
+      },
+      {
+       "id": "qBOld8wsz0uVFKzswghNk",
+       "label": "Double-check that the code adheres to the project's coding standards and best practices."
+      },
+      {
+       "id": "XX9R8nAH7WmxjRY5DC9D2",
+       "label": "Identify any potential performance, security, or scalability concerns and note them for discussion during the review."
+      },
+      {
+       "id": "HyV5NfOeXxp8A6tPEC6-z",
+       "label": "Make sure to add proper title, description, any screenshots, relevant links, configuration changes etc in the PR."
+      },
+      {
+       "id": "GI4xxRUcO4uySlwEVZC78",
+       "label": "Approach the review process with an open mind, and be willing to learn from and collaborate with other team members."
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 325
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 325,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "4J4GzUP0AMCOd4PD_W8KU",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 1426.702561064643
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "Before Review (Reviewer)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "7qo_yXWXfaqdAix5ICpx8",
+       "label": "Understand the requirements and the context in which change was made."
+      },
+      {
+       "id": "TW4WR6k4OxND9vSxSZVhn",
+       "label": "Based on the requirements, prepare a list of items that should have been covered in the changes."
+      },
+      {
+       "id": "FfQCEQzNHV8T6A0sJ5OAH",
+       "label": "Ensure that you understand the codebase and its architecture."
+      },
+      {
+       "id": "FylLalihY6WSxOL7TshPE",
+       "label": "Review any documentation or design specifications related to the change."
+      },
+      {
+       "id": "ykKaoI3dbHH5eQ25qDlxX",
+       "label": "Make list of any potential risks or issues that could arise with the change."
+      },
+      {
+       "id": "2rq1Y0vgBNejGx6ZCBAs2",
+       "label": "Approach the process with an open mind, be willing to provide constructive feedback and collaborate to improve code quality"
+      },
+      {
+       "id": "z1-pBoaED78ag1EuZa9Aw",
+       "label": "Consider the overall quality of the code, including readability, maintainability, and scalability."
+      },
+      {
+       "id": "zfkRUBbiMEX6ArR5T6QVj",
+       "label": "Determine the appropriate level of review needed based on the scope and impact of the code change."
+      },
+      {
+       "id": "B4V3lRYoJiMiy5WUDRPAw",
+       "label": "Be willing to collaborate with the author to resolve any issues or concerns that arise during the review process.Retry"
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 389
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 389,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "CUwj117WQa4ulAyViX3sW",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 1819.702561064643
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "During Review (Reviewer)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "D46ofUOkbJfOEngyrFtou",
+       "label": "Be respectful and professional in your feedback, avoiding personal attacks or derogatory comments."
+      },
+      {
+       "id": "bLhOoyfOgQA12RIIMTKrD",
+       "label": "Provide clear and actionable feedback, including specific suggestions for improvement and explanations of any concerns."
+      },
+      {
+       "id": "UluUhUOjICjdzVe8S6abp",
+       "label": "Identify any potential performance, security, or scalability concerns, and discuss them with the author."
+      },
+      {
+       "id": "htZEWfHMr6lAe8os4BdC-",
+       "label": "Prioritize your feedback, focusing on the most important issues first."
+      },
+      {
+       "id": "_ikL6fwrVtQYinUrCAJW_",
+       "label": "Review any tests included with the code change to verify that they adequately cover the functionality and edge cases."
+      },
+      {
+       "id": "3Mh3By6sRGyxoAkrNn0rX",
+       "label": "Ensure that the code change adheres to the project's coding standards and best practices."
+      },
+      {
+       "id": "cz4OLM06-yszCBrdYjYX1",
+       "label": "Ensure that the relevant documentation has been updated."
+      },
+      {
+       "id": "S4y-DPpW4_jNkAkajiR0b",
+       "label": "Team wide styleguide is the absolute authority styling. Verify changes against those instead of personal preferences"
+      },
+      {
+       "id": "L4O2FnOwkQdZQnasKea3U",
+       "label": "Leave comments to suggest improvements, but prefix it with \"Nit\" if it's not critical to meeting the standards"
+      },
+      {
+       "id": "UuGrZZKtMAglBtkjz4ghy",
+       "label": "Seek continuous improvement, not perfection."
+      },
+      {
+       "id": "re_QIKOxzNrdjEbFbHA08",
+       "label": "Keep the short-term and long-term considerations in mind."
+      },
+      {
+       "id": "U7bXFRcG-0_wBSYJjmpKe",
+       "label": "Consider using pair programming as an alternative or supplement to code reviews."
+      },
+      {
+       "id": "B4MNj1KETlm_3DLvCOdn6",
+       "label": "Provide positive feedback in addition to constructive criticism, to reinforce good practices and boost team morale."
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 517
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 517,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "o1W6YQx36_CWpvAmgLzam",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 2340.7025610646433
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "After Review (Author)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "3C7qvM9nnaog9QrwiJq98",
+       "label": "Address all the feedback received, including any concerns or questions raised."
+      },
+      {
+       "id": "NdJBdFOnyuFdpWdQyyA4u",
+       "label": "Implement the suggested changes and provide explanations where needed."
+      },
+      {
+       "id": "20a8C__CZIpuY0AmA-VZ5",
+       "label": "Run the tests and ensure that they all pass after making changes"
+      },
+      {
+       "id": "c2X-AymI9QlHtcXuhsFat",
+       "label": "Update any documentation or code comments affected by the changes."
+      },
+      {
+       "id": "LEPwXv2XRoCukQTVeQ01Y",
+       "label": "Seek feedback from other team members if you are unsure about the changes."
+      },
+      {
+       "id": "8TwmrtYcAuSUEWvE8-bsl",
+       "label": "Submit the updated code for a second review if needed."
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 293
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 293,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "L2PBkQobjXnRRc_bgMbA_",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 2637.7025610646433
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "After Review (Reviewer)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "jMXefJ4qvXBknpXOSHmmT",
+       "label": "Resolve conflicting opinions in a timely manner; don't let a PR sit around due to disagreement."
+      },
+      {
+       "id": "GlaFNI2pk_2NOvh71XLUK",
+       "label": "Verify that all the feedback has been addressed by the author."
+      },
+      {
+       "id": "1iU6B5-zHLTyC5aUs_3Id",
+       "label": "Review the updated code and ensure that the suggested changes have been implemented as expected."
+      },
+      {
+       "id": "cFxmzADuKKHkqlguwiIKE",
+       "label": "Run the tests again and ensure that they all pass."
+      },
+      {
+       "id": "zxcbsL5mOlaEqNtmjw3J0",
+       "label": "Address any questions or concerns that the author may have."
+      },
+      {
+       "id": "Zp9kVAgYxYttSwBhO0ciC",
+       "label": "Be open to feedback from the author and be willing to make adjustments to your feedback if necessary.Retry"
+      }
+     ],
+     "oldId": "wlrqUL0nTe1q4wE3ejAUe"
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 293
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 293,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "wlrqUL0nTe1q4wE3ejAUe",
+    "type": "checklist",
+    "position": {
+     "x": -676.9030413578564,
+     "y": 2934.7025610646433
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "After Approval (Both)",
+     "style": {
+      "labelAlign": "center"
+     },
+     "checklists": [
+      {
+       "id": "7C9SweJUbAGHL6XLUt1nK",
+       "label": "Merge the approved code change into the main/feature branch."
+      },
+      {
+       "id": "0U8a0lfCizq7TXX5WWf8x",
+       "label": "Verify that the code change is functioning as expected in the production environment."
+      },
+      {
+       "id": "XYKhLc-rZNrwrQQcgaxkH",
+       "label": "Monitor the performance and functionality of the code change and address any issues that arise."
+      },
+      {
+       "id": "8aintb8b62TR1ssqn6uGH",
+       "label": "Celebrate the successful completion of the code change!Retry"
+      }
+     ]
+    },
+    "zIndex": 999,
+    "measured": {
+     "width": 974,
+     "height": 229
+    },
+    "dragging": false,
+    "width": 974,
+    "height": 229,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "9ID7l7h_rYtcmkQ6A5cyS",
+    "type": "vertical",
+    "position": {
+     "x": -697.5656605901643,
+     "y": 113.90074822234891
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "AJw5HPF8WGiTMpZYrMPVA"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 623,
+    "measured": {
+     "width": 20,
+     "height": 623
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "egDAtiii9qaX97ICS4vDF",
+    "type": "vertical",
+    "position": {
+     "x": 297.0969586421436,
+     "y": 733.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "ZgXLJ6JC806le9Z0x6l8R"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 406,
+    "measured": {
+     "width": 20,
+     "height": 406
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "wt1zwBGzBQwqAfHy2R62j",
+    "type": "vertical",
+    "position": {
+     "x": -696.9030413578564,
+     "y": 1135.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "AJw5HPF8WGiTMpZYrMPVA"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 332,
+    "measured": {
+     "width": 20,
+     "height": 332
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "HqfvzHB13U5pwp86VhWpV",
+    "type": "vertical",
+    "position": {
+     "x": 307.0969586421436,
+     "y": 1464.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "ZgXLJ6JC806le9Z0x6l8R"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 396,
+    "measured": {
+     "width": 20,
+     "height": 396
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "RZdfDb2J1QR2xQkuGRt7_",
+    "type": "vertical",
+    "position": {
+     "x": -696.9030413578564,
+     "y": 1856.900748222349
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "AJw5HPF8WGiTMpZYrMPVA"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 529,
+    "measured": {
+     "width": 20,
+     "height": 529
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "6wIjZkMLdDNDLzuRQ0rzn",
+    "type": "vertical",
+    "position": {
+     "x": 307.0969586421436,
+     "y": 2381.9007482223487
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "ZgXLJ6JC806le9Z0x6l8R"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 296,
+    "measured": {
+     "width": 20,
+     "height": 296
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "AJw5HPF8WGiTMpZYrMPVA",
+    "type": "vertical",
+    "position": {
+     "x": -697.5656605901643,
+     "y": 2673.9007482223487
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     },
+     "oldId": "ZgXLJ6JC806le9Z0x6l8R"
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 302,
+    "measured": {
+     "width": 20,
+     "height": 302
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "ZgXLJ6JC806le9Z0x6l8R",
+    "type": "vertical",
+    "position": {
+     "x": 296.43433940983573,
+     "y": 2975.9007482223487
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "vertical node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 20,
+    "height": 284,
+    "measured": {
+     "width": 20,
+     "height": 284
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   },
+   {
+    "id": "J6P751JcxtS-9VbTf3uYB",
+    "type": "horizontal",
+    "position": {
+     "x": 132.0969586421436,
+     "y": 3248.2352426534217
+    },
+    "selected": false,
+    "selectable": true,
+    "draggable": true,
+    "deletable": true,
+    "data": {
+     "label": "horizontal node",
+     "style": {
+      "stroke": "#2B78E4",
+      "strokeWidth": 3.65
+     }
+    },
+    "zIndex": 999,
+    "width": 175,
+    "height": 20,
+    "measured": {
+     "width": 175,
+     "height": 20
+    },
+    "dragging": false,
+    "resizing": false,
+    "focusable": true
+   }
+  ],
+  "edges": [],
+  "draft": null,
+  "seo": {
+   "title": "Code Review Best Practices",
+   "description": "Discover the essential best practices for effective code review and improve the quality of your software development. From establishing clear objectives to providing constructive feedback, this interactive guide covers everything you need to know to optimize your code review process and ensure the delivery of high-quality code.",
+   "keywords": [],
+   "_id": "691b05fd7c7d1fa20e765a36"
+  },
+  "type": "best-practice",
+  "dimensions": {
+   "height": 3505,
+   "width": 1054
+  },
+  "relatedRoadmaps": [
+   "code-review",
+   "frontend",
+   "backend",
+   "system-design",
+   "software-architect",
+   "engineering-manager"
+  ],
+  "courses": [],
+  "questions": [],
+  "createdAt": "2024-11-14T22:10:13.456Z",
+  "updatedAt": "2025-11-17T13:15:14.497Z",
+  "openGraph": {
+   "image": "",
+   "_id": "691b05fd7c7d1fa20e765a37"
+  },
+  "aiCourses": [
+   "Effective Code Review Processes",
+   "Balancing Speed and Thoroughness",
+   "Automated Review Tools",
+   "Reviewing for Security",
+   "Building a Review Culture",
+   "Feedback That Drives Improvement",
+   "Review Metrics and Goals",
+   "Large PR Review Strategies",
+   "Documentation Review",
+   "Continuous Improvement in Reviews"
+  ]
+ }
+}

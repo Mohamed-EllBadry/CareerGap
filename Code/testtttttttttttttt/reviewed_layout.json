@@ -1,0 +1,42 @@
+{
+ "frontend": {
+  "sections": {
+   "frontend-ai-practices": "AI practices"
+  },
+  "choose_one": ["eXezX7CVNyC1RuyU_I4yP", "Cxspmb14_0i1tfw-ZLxEu"],
+  "children": {
+   "MXnFhZlNB1zTsBFDyni9H": ["qmTVMJDsEhNIkiwE_UTYu", "zIoSJMX3cuzCgDYHjgbEh"],
+   "IqvS1V-98cxko3e9sBQgP": ["ib_FHinhrw8VuSet-xMF7", "SLxA5qJFp_28TRzr1BjxZ", "yrq3nOwFREzl-9EKnpU-e", "j2H1qGosbveayviOCVkUs"],
+   "eXezX7CVNyC1RuyU_I4yP": ["tG5v3O4lNIFc2uCnacPak", "ERAdwL1G9M1bnx-fOm5ZA", "-bHFIiXnoUQSov64WI9yo", "ZR-qZ2Lcbu3FtqaMd3wM4", "DxOSKnqAjZOPP-dq_U7oP"],
+   "M56-ufyFSwaQYPISuwUcj": ["UTupdqjOyLh7-56_0SXJ8", "frontend-ai-practices"],
+   "UTupdqjOyLh7-56_0SXJ8": ["yKNdBbahm_h81xdMDT-qx", "IZKl6PxbvgNkryAkdy3-p", "Nx7mjvYgqLpmJ0_iSx5of"],
+   "frontend-ai-practices": ["0TMdly8yiqnNR8sx36iqc", "EYT2rTLZ8tUW2u8DOnAWF", "q7NpwqQXUp4wt2to-yFiP"],
+   "9VcGfDBBD8YcKatj4VcH1": ["zbkpu_gvQ4mgCiZKzS1xv", "NFjsI712_qP0IOmjuqXar", "UvCVChB6NZ_yUg0RdIJ2o"],
+   "hkSc_1x09m7-7BO7WzlDT": ["0Awx3zEI5_gYEIrD7IVX6", "4W7UXfdKIUsm1bUrjdTVT", "h26uS3muFCabe6ekElZcI", "sCjErk7rfWAUvhl8Kfm3n", "NS-hwaWa5ebSmNNRoxFDp", "hE-DbpBpYrfB8tmBEjTnG"],
+   "igg4_hb3XE3vuvY8ufV-4": ["hVQ89f6G0LXEgHIOKHDYq", "jramLk8FGuaEH4YpHIyZT", "g5itUjgRXd9vs9ujHezFl", "DaynCz5RR26gjT6N6gTDL"],
+   "RDWbG3Iui6IPgp0shvXtg": ["AfH2zCbqzw0Nisg1yyISS", "uum7vOhOUR38vLuGZy8Oa", "rmcm0CZbtNVC9LZ14-H6h", "JanR7I_lNnUCXhCMGLdn-"],
+   "Cxspmb14_0i1tfw-ZLxEu": ["SGDf_rbfmFSHlxI-Czzlz", "3TE_iYvbklXK0be-5f2M7", "k6rp6Ua9qUEW_DA_fOg5u", "OL8I6nOZ8hGGWmtxg_Mv8"],
+   "SGDf_rbfmFSHlxI-Czzlz": ["zNFYAJaSq0YZXL5Rpx1NX", "f9zlP6lGhfe6HBHVYiySu", "KJRkrFZIihCUBrOf579EU", "wA2fSYsbBYU02VJXAvUz8"],
+   "3TE_iYvbklXK0be-5f2M7": ["BBsXxkbbEG-gnbM1xXKrj"],
+   "OL8I6nOZ8hGGWmtxg_Mv8": ["P4st_telfCwKLSAU2WsQP"],
+   "n0q32YhWEIAUwbGXexoqV": ["iUxXq7beg55y76dkwhM13", "V70884VcuXkfrfHyLGtUg", "XWJxV42Dpu2D3xDK10Pn3", "CMrss8E2W0eA6DVEqtPjT", "io0RHJWIcVxDhcYkV9d38"],
+   "A1ZUy16cVRYqmHxoCtUb0": ["vpzh9bNXCxgdDFQLsot2_", "kPJ0jZo5AbOzvZgv0zwp0", "_Uh-UFNe2wP2TV0x2lKY_", "o8GstE5gxcGByh-D7lwqT", "wfGz8pshGQARZ7qStGoSD", "PJRsqg5Vx9gQTodxaeZfz"],
+   "VOGKiG2EZVfCBAaa7Df0W": ["dsTegXTyupjS8iU6I7Xiv", "dIQXjFEUAJAGxxfAYceHU", "Pxyk3nBlWbgmMjsA93E70"]
+  }
+ },
+ "docker": {
+  "children": {
+   "jrH1qE6EnFXL4fTyYU8gR": ["BvV8VCX39wRB-g8WvGF1g", "fRl4EfNwlBiidzn3IV34-", "vEUfw_vobshuZI0-q8RZo"],
+   "uUPYXmwu27SBPqKZx6U_q": ["086zZYjtzdCaDHm-MkSqg", "woemCQmWTR-hIoWAci3d5", "wZcCW1ojGzUakHCv2AaI1"],
+   "z2eeBXPzo-diQ67Fcfyhc": ["mAaEz-bwB5DLaBbOSYGMn", "jjA9E0J8N2frfeJCNtA1m", "6eu5NRA1sJuaHTlHtNurc"],
+   "78YFahP3Fg-c27reLkuK4": ["M5UG-ZcyhBPbksZd0ZdNt", "vYug8kcwrMoWf8ft4UDNI"],
+   "b-LwyYiegbF0jIrn7HYRv": ["3Nsg-F3wMKEzEsXw1MBZv", "jhwe-xfVc-C7qy8YuS5dZ", "eHtVLB6v3h7hatJb-9cZK", "w5QjzvOaciK2rotOkjvjQ"],
+   "qXOGqORi3EdqwsP9Uhi9m": ["r1eJZDZYouUjnGwAtRbyU", "ks6PFN-0Z9zH7gtWaWgxz", "RqXpX2XabtHYVjgg1EZR_", "PP_RRBo_pThe2mgf6xzMP"]
+  }
+ },
+  "backend": {
+   "children": {
+    "r45b461NxLN6wBODJ5CNP": ["MOLAXgs0CMCT7o84L0EaK"]
+   }
+  }
+ }
