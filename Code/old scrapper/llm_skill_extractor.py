@@ -29,7 +29,7 @@ DEFAULT_TIMEOUT_SECONDS = int(os.environ.get("CAREERGAP_OLLAMA_TIMEOUT", "60"))
 
 # Path to the v3 ordered roadmaps catalog
 CODE_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_V3_ROADMAPS_FILE = CODE_DIR / "testtttttttttttttt" / "generated" / "ordered_roadmaps.json"
+DEFAULT_V3_ROADMAPS_FILE = CODE_DIR / "Roadmaps" / "generated" / "ordered_roadmaps.json"
 
 # Fallback tech keywords (used only when Ollama is unavailable or disabled)
 FALLBACK_TECH_KEYWORDS = [
