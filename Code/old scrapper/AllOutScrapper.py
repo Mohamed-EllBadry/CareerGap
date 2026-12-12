@@ -9,6 +9,13 @@ import shutil
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from jobspy import scrape_jobs
+from llm_skill_extractor import (
+    DEFAULT_OLLAMA_MODEL,
+    check_ollama_available,
+    extract_job_intelligence,
+    extract_skills_regex,
+    get_roadmap_catalog,
+)
 
 OUTPUT_JSON_FILE = Path(__file__).with_name("jobs_data.json")
 OUTPUT_CSV_FILE = Path(__file__).with_name("jobs_data.csv")
@@ -66,6 +73,11 @@ LINKEDIN_RESULTS_PER_QUERY = 15
 VERIFY_ACTIVE_LINKS = True
 # VERIFY_ACTIVE_LINKS = False
 
+# Local LLM extraction (Ollama) + v3 roadmap bridging
+USE_LLM_EXTRACTION = True
+OLLAMA_MODEL = DEFAULT_OLLAMA_MODEL
+_LLM_ACTIVE = USE_LLM_EXTRACTION
+
 # Hard coded part to get the tech keywords from the job description and skills
 TECH_KEYWORDS = [
     "Python", "C++", "C#", "C", "Java", "JavaScript", "TypeScript", "Go", "Golang",
@@ -103,17 +115,8 @@ def clean_html(raw_html: str) -> str:
     return "\n".join(lines)
 
 def extract_skills(text: str, extra_skills=None) -> list:
-    """Extracts tech skills from text and merges with any platform tags."""
-    found = set()
-    if extra_skills and isinstance(extra_skills, list):
-        found.update(extra_skills)
-    
-    if text:
-        for skill in TECH_KEYWORDS:
-            pattern = r'\b' + re.escape(skill) + r'\b'
-            if re.search(pattern, text, re.IGNORECASE):
-                found.add(skill)
-    return sorted(list(found))
+    """Extracts tech skills via fixed boundary regex (handles C++, C#, .NET cleanly)."""
+    return extract_skills_regex(text, extra_skills)
 
 def extract_experience(text: str) -> dict:
     """Extracts minimum and maximum years of experience from text."""
@@ -392,9 +395,16 @@ def scrape_wuzzuf(existing_jobs: dict, url_registry: dict) -> list:
                     apply_on_platform = False
                     company_apply_url = redirect_url
 
-                # Skills
-                skills = [k.get('name') for k in job_attr.get('keywords', []) if isinstance(k, dict) and k.get('name')]
-                skills = extract_skills(description_text, skills)
+                # Skills + v3 Roadmap Bridge (local LLM with fixed-regex fallback)
+                platform_keywords = [k.get('name') for k in job_attr.get('keywords', []) if isinstance(k, dict) and k.get('name')]
+                intel = extract_job_intelligence(
+                    title=title,
+                    description=description_text,
+                    extra_skills=platform_keywords,
+                    use_llm=_LLM_ACTIVE,
+                    model=OLLAMA_MODEL,
+                )
+                skills = intel["skills_and_tools"]
 
                 # Experience & Education
                 exp_data = job_attr.get('workExperienceYears') or {}
@@ -438,7 +448,12 @@ def scrape_wuzzuf(existing_jobs: dict, url_registry: dict) -> list:
                     "country": COUNTRY_CODE,
                     "workplace": workplace,
                     "seniority_level": seniority,
+                    "is_tech_job": intel["is_tech_job"],
                     "skills_and_tools": skills,
+                    "matched_tracks": intel["matched_tracks"],
+                    "matched_skill_tracks": intel["matched_skill_tracks"],
+                    "roadmap_skill_links": intel["roadmap_skill_links"],
+                    "skills_source": intel["skills_source"],
                     "years_of_experience": exp_years,
                     "education_level": education,
                     "salary": salary_info,
@@ -501,7 +516,16 @@ def _build_job_record(row, existing_jobs: dict) -> dict | None:
     else:
         workplace = "On-site"
 
-    skills = extract_skills(description, row.get("skills"))
+    raw_skills = row.get("skills")
+    extra_skills = raw_skills if isinstance(raw_skills, list) else None
+    intel = extract_job_intelligence(
+        title=title,
+        description=description,
+        extra_skills=extra_skills,
+        use_llm=_LLM_ACTIVE,
+        model=OLLAMA_MODEL,
+    )
+    skills = intel["skills_and_tools"]
     exp_years = extract_experience(description)
     education = extract_education(description)
     seniority = extract_seniority(title, row.get("job_level"))
@@ -522,7 +546,12 @@ def _build_job_record(row, existing_jobs: dict) -> dict | None:
         "country": COUNTRY_CODE,
         "workplace": workplace,
         "seniority_level": seniority,
+        "is_tech_job": intel["is_tech_job"],
         "skills_and_tools": skills,
+        "matched_tracks": intel["matched_tracks"],
+        "matched_skill_tracks": intel["matched_skill_tracks"],
+        "roadmap_skill_links": intel["roadmap_skill_links"],
+        "skills_source": intel["skills_source"],
         "years_of_experience": exp_years,
         "education_level": education,
         "salary": {
@@ -652,7 +681,18 @@ def main():
 
     initial_count = len(existing_jobs)
 
-    # 2. Load persistent scraper state (Indeed offsets, etc.)
+    # 2. Load persistent scraper state (Indeed offsets, etc.) & verify LLM/roadmap bridge
+    global _LLM_ACTIVE
+    catalog = get_roadmap_catalog()
+    print(f"Roadmap v3 catalog loaded: {len(catalog.role_tracks)} role tracks, {len(catalog.skill_tracks)} skill tracks.")
+    if USE_LLM_EXTRACTION:
+        ok, msg = check_ollama_available(model=OLLAMA_MODEL)
+        _LLM_ACTIVE = ok
+        print(f"Skill Extraction: {'LLM (' + OLLAMA_MODEL + ')' if ok else 'Regex fallback (' + msg + ')'}")
+    else:
+        _LLM_ACTIVE = False
+        print("Skill Extraction: Regex fallback (USE_LLM_EXTRACTION=False)")
+
     scraper_state = load_scraper_state()
 
     if ENABLE_WUZZUF: scrape_wuzzuf(existing_jobs, url_registry)
@@ -707,7 +747,11 @@ def main():
                 "Min Exp (Years)": exp.get("min"),
                 "Max Exp (Years)": exp.get("max"),
                 "Education": j.get("education_level", ""),
+                "Is Tech Job": j.get("is_tech_job", True),
+                "Matched Tracks": ", ".join(j.get("matched_tracks") or []),
+                "Matched Skill Tracks": ", ".join(j.get("matched_skill_tracks") or []),
                 "Skills": ", ".join(j.get("skills_and_tools") or []),
+                "Skills Source": j.get("skills_source", ""),
                 "Salary Min": sal.get("min"),
                 "Salary Max": sal.get("max"),
                 "Salary Currency": sal.get("currency"),
