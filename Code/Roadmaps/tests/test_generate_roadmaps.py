@@ -164,3 +164,7 @@ class RoadmapGenerationTests(unittest.TestCase):
         kept, dropped = generator.break_cycles({("b", "a"): ["heading"], ("a", "b"): []})
         self.assertEqual(kept, [("a", "b")])
         self.assertEqual(dropped, [("b", "a")])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
